@@ -1,0 +1,152 @@
+{
+  "action_bounds": [
+    [
+      0.056323375552892685,
+      0.056323375552892685
+    ],
+    [
+      0.2966828942298889,
+      0.2966828942298889
+    ]
+  ],
+  "algorithm": {
+    "deque_size": 10,
+    "eval_batch_size": 10,
+    "horizon": 40,
+    "prior_info": {
+      "prior_prop": null,
+      "prior_prop_rand_info": null,
+      "randomize_prior_prop": false
+    },
+    "q_mpc": [
+      5.0,
+      0.1,
+      5.0,
+      0.1,
+      0.1,
+      0.1
+    ],
+    "r_mpc": [
+      0.1,
+      0.1
+    ],
+    "solver": "qrqp",
+    "use_prev_start": true,
+    "warmstart": true
+  },
+  "calibration": {
+    "controls_per_round": 12,
+    "drives": [
+      "hover",
+      "alternating differential .004N after two hover steps"
+    ],
+    "jobs": 40,
+    "layouts": [
+      "single",
+      "controller_first",
+      "plant_first"
+    ],
+    "original_endpoint_tolerance": 1e-08,
+    "raw_substep_h": 0.001,
+    "reset_rounds": 2,
+    "rules": [
+      "Controller model connected but never reset in order comparison; matches frozen TIME lifecycle",
+      "Original controller-first zero-damping failure is expected negative control, not corrected-physics success",
+      "No damping measurement claimed from getDynamicsInfo",
+      "Each job fresh subprocess, repeated resets are within-job checks",
+      "Do not alter old runs, sources or confirmation cohort",
+      "Strict calibration gate before nine original-development known controller episodes",
+      "Original controller-first negative control: hard gate on actual wrong target and first two zero-torque controls per reset reproducing default .04 damping and failing zero damping. Forced damped residual remains diagnostic, not assumed exact physics. Patched all driven endpoints retain strict original1e-8 gate."
+    ],
+    "sentinel": "Other client damping explicitly set .07; resetting plant must preserve other and clear only plant",
+    "tau_s": [
+      0,
+      0.02,
+      0.06
+    ],
+    "urdf_lever": 0.028,
+    "variants": [
+      "original",
+      "patched"
+    ]
+  },
+  "calibration_initial": [
+    0,
+    0,
+    1.3,
+    0,
+    0.05,
+    0.1
+  ],
+  "compute_semantics": "At tickk pending2=[physicalFIFO,compute-slot future]. On-time result publish at k+1 (20ms compute slot) then physical transport20ms -> applyk+2. Every real selection wall time enters deadline check; >20ms resultdiscard, lastsenthold, rollback solution cache, busy no selection until ceil(modeledcompute/dt); engine continues. overrun41 min modeled41ms at job trigger only, declared synthetic stress; no sleep or OS realtime claim.",
+  "design": "36 factorial diagnostic processes +2 sentinel +2 tau0 regression; each ordinary calibration process 2x12 controls. After PASS, original3 development initials x known tau0/20/60 for 9x300 controls; no new confirmation.",
+  "episodes": {
+    "calibration_processes": 40,
+    "conditional_known_episodes": 9
+  },
+  "initial_cases": [
+    {
+      "name": "dev_01",
+      "state": [
+        -0.07870638926249707,
+        -0.010013549088256538,
+        1.2320105939898114,
+        -0.03502608225427899,
+        0.01488512671936787,
+        0.031461010216199986
+      ]
+    },
+    {
+      "name": "dev_02",
+      "state": [
+        0.6401054120855245,
+        -0.04745828955124276,
+        1.0571907284731719,
+        0.04356609433770808,
+        -0.13483800059793627,
+        -0.0361714016898889
+      ]
+    },
+    {
+      "name": "dev_03",
+      "state": [
+        0.6137902380296416,
+        -0.047540443071536154,
+        1.0475889520628674,
+        0.046778489038112825,
+        0.023019298247526854,
+        0.06861856635365224
+      ]
+    }
+  ],
+  "modes": [
+    "known"
+  ],
+  "optimization": "One parametric uncondensed CasADi verification template percontroller atstartup; fixed Ac/Bc substep basis budgeted atstartup; unknown tau updates only numericalmodel/condensing. No true-tau model cache. Q/R/T40/physicalboxes/fallback/tolerances unchanged. Additional queue to represent actual compute interval, not original model equivalence claim for delay2.",
+  "parameters": {
+    "Iyy": 1.4e-05,
+    "arm": 0.0397,
+    "control_dt": 0.02,
+    "gravity": 9.8,
+    "kf": 3.16e-10,
+    "mass": 0.027,
+    "primary_dt": 0.001,
+    "pwm_const": 4070.3,
+    "pwm_max": 65535.0,
+    "pwm_min": 20000.0,
+    "pwm_scale": 0.2685,
+    "rotor_x": [
+      0.028,
+      -0.028,
+      -0.028,
+      0.028
+    ],
+    "sensitivity_dt": 0.0005,
+    "symbolic_lever": 0.028072139213105935,
+    "urdf_lever": 0.028
+  },
+  "purpose": "Calibrate explicit-client zero-damping physics before corrected known-controller validation",
+  "update_semantics": "Known controller only, frozen TIME true-tau observer/history implementation; no unknown-tau fitting in this module.",
+  "upstream_commit": "6b5391d014f36fdfa0f9d22d92c77387e5274308",
+  "version": 1
+}

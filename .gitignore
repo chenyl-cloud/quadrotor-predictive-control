@@ -1,0 +1,35 @@
+# Python environments and build products
+.venv/
+.venvs/
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.pytest_cache/
+.coverage
+.mypy_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+
+# Local data, third-party working trees and experiment outputs
+.upstream/
+data/external/
+models/weights/
+scratch/
+*.tar.gz
+*.zip
+*.pt
+*.ckpt
+*.safetensors
+*.log
+
+# Developer configuration
+.env
+.env.*
+*.key
+*.pem
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

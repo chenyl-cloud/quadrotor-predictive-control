@@ -1,0 +1,229 @@
+{
+  "clocks": {
+    "controlled_ticks": [
+      0,
+      1,
+      2,
+      5,
+      10
+    ],
+    "debit": "Public observations, queue and forecast, candidate bank, batch of scored scenarios plus representative as needed, selection, host delivery and device synchronization.",
+    "events": "settle completion and existing slot, admit idle request, immediate zero-delay publication, issue, advance",
+    "fallback": "Ten hard ticks, then replaceable representative zero-feedforward SE3 to request+50 exclusive. Exhaustion uses equal HOVER_SPEED on every motor, separately counted; apply frozen physical boundaries and retained cost.",
+    "final_partial": "count outstanding/partially issued blocks at end separately; score exactly through tick 1100",
+    "initial_ns": {
+      "dob": 25016516,
+      "dob_gate__ar4": 36289214,
+      "dob_gate__nominal": 33013645,
+      "dob_gate__random": 34022081,
+      "dob_gate__relative_extended": 43035410,
+      "fixed": 24823621
+    },
+    "late": "retire if ready>slot; late jobs occupy worker through ready; include their duration only after completion",
+    "measured_hardware": "NVIDIA RTX 5060 Laptop GPU, WSL Ubuntu-22.04, torch 2.8.0+cu128; one serial worker, Torch/OMP/MKL/OpenBLAS one thread, float64 physics, TF32 off, deterministic, AC power",
+    "ready": "k+ceil(perf_counter_ns duration/tick); controlled and paused use injected delay",
+    "request_period_ticks": 10,
+    "reservation": "max(active hard end, k+clip(ceil(estimate_ns/10000000),1,20)); initial role budget = round((calibration full-backend P95_ms + 5.0)*1000000) ns; then max(last five completed)+5000000 ns. Consecutive on-time acceptances preserve or raise phase; a skipped request permits lower phase.",
+    "startup": "Common public x at k=80; zero-wind plan through k=129 paid in advance, usable only from max(100,80+ceil(startup_ns/tick)).",
+    "tick_ns": 10000000,
+    "warmup": "identical role-specific cold setup on development-only inputs before timing; record setup, device, clocks, driver, load, start/end time; prewarm all applicable delay kernels"
+  },
+  "design": {
+    "coefficient_target_rms_m_s": 0.5,
+    "conditions": [
+      "paused/fixed",
+      "paused/dob",
+      "paused/dob_gate__nominal",
+      "paused/dob_gate__ar4",
+      "paused/dob_gate__relative_extended",
+      "paused/dob_gate__random",
+      "measured/fixed",
+      "measured/dob",
+      "measured/dob_gate__nominal",
+      "measured/dob_gate__ar4",
+      "measured/dob_gate__relative_extended",
+      "measured/dob_gate__random",
+      "d1/aligned/dob_gate__ar4",
+      "d1/aligned/dob_gate__relative_extended",
+      "d1/stale/dob_gate__ar4",
+      "d1/stale/dob_gate__relative_extended",
+      "d2/aligned/dob_gate__ar4",
+      "d2/aligned/dob_gate__relative_extended",
+      "d2/stale/dob_gate__ar4",
+      "d2/stale/dob_gate__relative_extended",
+      "d5/aligned/dob_gate__ar4",
+      "d5/aligned/dob_gate__relative_extended",
+      "d5/stale/dob_gate__ar4",
+      "d5/stale/dob_gate__relative_extended",
+      "d10/aligned/dob_gate__ar4",
+      "d10/aligned/dob_gate__relative_extended",
+      "d10/stale/dob_gate__ar4",
+      "d10/stale/dob_gate__relative_extended"
+    ],
+    "distinct_episodes": {
+      "controlled_nonzero": 768,
+      "measured": 288,
+      "paused": 288,
+      "total": 1344
+    },
+    "dryden_dt_s": 0.01,
+    "forecast_horizon_ticks": 50,
+    "methods": [
+      "fixed",
+      "dob",
+      "dob_gate__nominal",
+      "dob_gate__ar4",
+      "dob_gate__relative_extended",
+      "dob_gate__random"
+    ],
+    "order": "ascending run_order; measured in measured_order, then paused and controlled in condition-list order",
+    "population": "Lissajous; tau .25/.50 s; signed angles -30/0/30 degrees; offsets +/-.15 m; width .15 m",
+    "reference_warm_prefix_ticks": 100,
+    "request_noise_key": "410000000 + 1000*manifest.index + absolute_tick//10; Torch CUDA generator for S16; NumPy SeedSequence([key,4177]) for random",
+    "root_manifest": "BLIND_ROOTS.json",
+    "roots": 48,
+    "scoring_physical_ticks": [
+      100,
+      1100
+    ],
+    "strata": 12,
+    "table_s": 11.5,
+    "units_per_stratum": 4,
+    "warmup_s": 20,
+    "zero_controlled_alias": "both alignment modes use the same paused episode for that role"
+  },
+  "policy": {
+    "action_weight": 0.01,
+    "alignment_mean": {
+      "ar4": "frozen AR(4) local forecast",
+      "dob": "zero",
+      "fixed": "zero",
+      "nominal": "zero",
+      "random": "zero",
+      "relative_extended": "analytic network field mean"
+    },
+    "ar_fit": "configs/phase06/fit.json",
+    "cap_rad_s": 35.77101085224325,
+    "default_index": 0,
+    "gain_threshold": 9.6e-06,
+    "levels_m_s2": [
+      0.0,
+      -0.2540495648097638,
+      -0.19053717360732286,
+      -0.1270247824048819,
+      -0.06351239120244095,
+      0.06351239120244095,
+      0.1270247824048819,
+      0.19053717360732286,
+      0.2540495648097638
+    ],
+    "matched_role": "dob_gate__relative_extended",
+    "max_halvings": 6,
+    "random_draw": "uniform eligible nonzero",
+    "random_eligibility_rate": 0.8475,
+    "representative": "One deterministic field for S1; for S16 an extra analytic mean branch, excluded from cost average. Stale picks on request state; delivered plan uses actual prefix.",
+    "selection": "first minimum among finite feasible; strict gain over index zero",
+    "shape": "normalized raised cosine A1",
+    "tail": "per-scenario zero-feedforward SE3; 10-tick virtual blocks; truncate at request+50",
+    "world": {
+      "family": "relative",
+      "id": "P7-relative_extended-seed7101",
+      "origin": "E",
+      "scientific_protocol_sha256": "86034c7d42bf3fb11f9cc21c8d43b15907e15498bb666ffe3bd347618da31aaa",
+      "seed": 7101,
+      "selected_logical_step": 4700,
+      "type": "world",
+      "weight_file": "relative-seed7101 (source checkpoint digest; see model registry)",
+      "weight_sha256": "1ad3886e2758123ed5083f6f07dddfdf8d01de1e5b5ccb99c6f3d4454827abbc"
+    },
+    "world_scenarios": 16
+  },
+  "record_type": "published experimental design",
+  "source_sha256": "6340eef8e332d850fa67319913db62ebe39c2b8c6496655291619c10fb3a26cd",
+  "statistics": {
+    "alpha_two_sided": 0.05,
+    "bit_generator": "PCG64",
+    "constant_within_strata": "describe; p=1 for multiplicity and no inferential interval",
+    "covariate_shift": "Diagnostic hypothesis, on-policy histories and frozen model. Compare specified time horizon, public inferred wind, rotor speed and commands. No causal attribution from feature substitution alone.",
+    "covariate_shift_measures": {
+      "horizon": "Distinguish RMSE pooled across the first ten intervals from RMSE at interval index 9; report available windows and sampling units.",
+      "input_sensitivity": "Report original, history-only, current-only and joint substitutions at interval index 9, plus complete fixed inputs scored at the same learned location and a natural fixed-trajectory reference. Give per-root SSE, window counts and pooled RMSE.",
+      "interpretation": "Descriptive joint sensitivity of the frozen model to history channels 0..32 and normalized current state on matched roots and ticks. Hold inferred wind, position feature, geometry and scoring location on the evaluated trajectory.",
+      "normalization": "Apply the spatial model training statistics history_mean/history_std. For rotor channels 13..16 and issued commands 17..20 report per-channel mean z, mean absolute z, and matched absolute z differences to fixed at the same root and tick.",
+      "scope": "Offline descriptive diagnostic on frozen-policy public input histories, grouped by root and policy; report available paired requests and missing windows.",
+      "wind": "Feature 33 is public inverse-estimated local x-wind (m/s). Truth for retrospective errors is the saved field at the realized left-end position."
+    },
+    "decision": "favorable primary with CI excluding zero and p<=.05; then apply Holm to all seven two-sided secondaries; publish all regardless",
+    "draws_per_stratum_with_replacement": 3,
+    "endpoints": [
+      "J_total",
+      "J_position",
+      "J_velocity",
+      "J_action",
+      "stage_cap",
+      "terminal",
+      "failure_fill",
+      "penalty",
+      "position_RMSE_valid",
+      "effective_duration",
+      "failures",
+      "reaction_ms_p50_p95_p99",
+      "late_rate_by_launched",
+      "over100ms_by_launched",
+      "busy_by_scheduled",
+      "eligible_recommended_accepted_executed",
+      "actual_lag",
+      "end_censored",
+      "hard_ticks",
+      "soft_ticks",
+      "startup_ticks",
+      "starvation_ticks",
+      "startup_duration_ns"
+    ],
+    "estimand": "mean left minus right over equally weighted strata, lower favors left",
+    "interval": "symmetric root-bootstrap interval with critical |centered mean| at zero-based order statistic 19000",
+    "local_diagnostics": "k=200,600,1000 paused and measured AR4 and learned: post-hoc true-wind candidate regret, gain, executed intervention and coverage; root is analysis unit",
+    "missing": "incomplete technical cells defer finite-matrix inference; prefix failure all 28 cells J=1110",
+    "p": "(1+count(|bootstrap centered difference| >= |observed mean|))/(20000+1)",
+    "prediction_diagnostics": "at admitted scorer requests, 10/20/50 future ticks under actual issued commands: position, velocity and local x-wind RMSE; S16 point = sample mean, central empirical 90% pointwise coverage; record surviving windows; no future data at request",
+    "primary": [
+      "measured/dob_gate__ar4",
+      "measured/fixed"
+    ],
+    "resamples": 20000,
+    "root_unit": "one 10 s paired root cost for each condition; no event-level replication",
+    "secondaries_in_Holm_order": [
+      [
+        "measured/dob_gate__ar4",
+        "measured/dob"
+      ],
+      [
+        "measured/dob_gate__relative_extended",
+        "measured/dob_gate__ar4"
+      ],
+      [
+        "measured/dob_gate__relative_extended",
+        "measured/dob_gate__nominal"
+      ],
+      [
+        "measured/dob_gate__relative_extended",
+        "measured/dob_gate__random"
+      ],
+      [
+        "d10/aligned/dob_gate__ar4",
+        "d10/stale/dob_gate__ar4"
+      ],
+      [
+        "d10/aligned/dob_gate__relative_extended",
+        "d10/stale/dob_gate__relative_extended"
+      ],
+      [
+        "paused/dob_gate__ar4",
+        "paused/dob_gate__nominal"
+      ]
+    ],
+    "seed": 2026112703,
+    "sensitivity": "stratified analytic standard error and Welch-Satterthwaite 95% interval"
+  },
+  "version": "1.2"
+}

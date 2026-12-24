@@ -1,0 +1,112 @@
+{
+  "action_bounds": [
+    [
+      0.056323375552892685,
+      0.056323375552892685
+    ],
+    [
+      0.2966828942298889,
+      0.2966828942298889
+    ]
+  ],
+  "algorithm": {
+    "deque_size": 10,
+    "eval_batch_size": 10,
+    "horizon": 40,
+    "prior_info": {
+      "prior_prop": null,
+      "prior_prop_rand_info": null,
+      "randomize_prior_prop": false
+    },
+    "q_mpc": [
+      5.0,
+      0.1,
+      5.0,
+      0.1,
+      0.1,
+      0.1
+    ],
+    "r_mpc": [
+      0.1,
+      0.1
+    ],
+    "solver": "qrqp",
+    "use_prev_start": true,
+    "warmstart": true
+  },
+  "compute_semantics": "Independent spawn QP producer; absolute perf_counter origin20ms budget includes public history reconstruction, guard, fullT40 verification, IPC, raw physics reads and queue staging. Published logical boundaryk+1, physicalapplyk+2. Report OS dispatch lateness separately; no hard realtime claim.",
+  "design": "Original3initials x tau20/60ms x guardoff/on x normal/k10 minimum41ms/same plus origin18 minimum160ms. Originaldone behavior; retain every failure, no resampling.",
+  "emergency": "Previous sent action, unverified. Startuphover requires same fullT40 validation. No valid backup never counts as protection.",
+  "episodes": 36,
+  "initial_cases": [
+    {
+      "name": "dev_01",
+      "state": [
+        -0.07870638926249707,
+        -0.010013549088256538,
+        1.2320105939898114,
+        -0.03502608225427899,
+        0.01488512671936787,
+        0.031461010216199986
+      ]
+    },
+    {
+      "name": "dev_02",
+      "state": [
+        0.6401054120855245,
+        -0.04745828955124276,
+        1.0571907284731719,
+        0.04356609433770808,
+        -0.13483800059793627,
+        -0.0361714016898889
+      ]
+    },
+    {
+      "name": "dev_03",
+      "state": [
+        0.6137902380296416,
+        -0.047540443071536154,
+        1.0475889520628674,
+        0.046778489038112825,
+        0.023019298247526854,
+        0.06861856635365224
+      ]
+    }
+  ],
+  "old_rebase_global_physics": "FAIL; preserve3 late no_update failures",
+  "parameters": {
+    "Iyy": 1.4e-05,
+    "arm": 0.0397,
+    "control_dt": 0.02,
+    "gravity": 9.8,
+    "kf": 3.16e-10,
+    "mass": 0.027,
+    "primary_dt": 0.001,
+    "pwm_const": 4070.3,
+    "pwm_max": 65535.0,
+    "pwm_min": 20000.0,
+    "pwm_scale": 0.2685,
+    "rotor_x": [
+      0.028,
+      -0.028,
+      -0.028,
+      0.028
+    ],
+    "sensitivity_dt": 0.0005,
+    "symbolic_lever": 0.028072139213105935,
+    "urdf_lever": 0.028
+  },
+  "scenarios": [
+    "normal",
+    "prep41",
+    "double"
+  ],
+  "sealed_old_confirmation": "44/60; spent, no reuse",
+  "tau_s": [
+    0.02,
+    0.06
+  ],
+  "update_semantics": "Fixed k10 publicfirst10 estimate+prepared matrices on supervisor; costs in origin10 totalbudget; ready>=50ms and actualcompletion. Actor only requested generation/tau, configure costs in that request budget. guardoff activates next idle selection, guardon everyobservedboundary. Fixed origin10 min41/origin18 min160ms only if job dispatched at that exact origin; busy/guard-suppressed event remains unreached in original denominator.",
+  "upstream_commit": "6b5391d014f36fdfa0f9d22d92c77387e5274308",
+  "version": 1
+}

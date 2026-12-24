@@ -1,0 +1,18 @@
+include README.md README.zh-CN.md LICENSE CITATION.cff THIRD_PARTY_NOTICES.md CHANGELOG.md CONTRIBUTING.md
+graft src
+graft docs
+graft examples
+graft constraints
+graft configs
+graft results
+graft tests
+graft scripts
+graft reference
+graft third_party
+include SECURITY.md
+graft artifacts
+recursive-include data *.md *.json *.npz LICENSE
+recursive-include models *.md *.json
+prune data/external
+prune models/weights
+global-exclude __pycache__ *.py[cod] *.egg-info

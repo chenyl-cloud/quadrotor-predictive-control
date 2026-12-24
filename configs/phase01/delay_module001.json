@@ -1,0 +1,72 @@
+{
+  "budgets": "each worker timeout120s; preserve all failed outputs; no more than two bug repair attempts before reassessing; no constraint relaxation",
+  "candidates": [
+    "unaware_patched",
+    "queue_aware"
+  ],
+  "constraint_tol": 1e-08,
+  "controls": "zero-delay original patched vs queue class d0, one episode each, recorded initial",
+  "dt_s": 0.02,
+  "environment_delay_steps": 1,
+  "fairness": "same physical model, initial state, environment delay/queue fill, constraints, Q/R, horizon, reference, solver and fallback; differ only prediction delay model",
+  "horizon_steps": 40,
+  "initial_cases": [
+    {
+      "name": "recorded_initial",
+      "state": [
+        -0.3062683376344474,
+        -0.0031652560496469714,
+        0.7941072603657806,
+        0.007967424656101242,
+        -0.29612482848028626,
+        -0.005451770659899578
+      ]
+    },
+    {
+      "name": "near_hover",
+      "state": [
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "offset_tilt",
+      "state": [
+        0.25,
+        0,
+        1.1,
+        0,
+        0.1,
+        0
+      ]
+    }
+  ],
+  "objective": "equal 40-step physical horizon; same Q/R cost on physical state and newly issued command, terminal physical Q; no terminal queue cost",
+  "planned_duration_s": 6,
+  "predeclared_acceptance": {
+    "metadata_exact": true,
+    "queue_mapping_exact": true,
+    "zero_array_atol": 1e-10,
+    "zero_array_rtol": 0
+  },
+  "q": [
+    5,
+    0.1,
+    5,
+    0.1,
+    0.1,
+    0.1
+  ],
+  "r": [
+    0.1,
+    0.1
+  ],
+  "scope": "three predeclared development cases, one paired episode per method/case; not held-out statistics, no tuning/training",
+  "seed": 1337,
+  "soft_constraints": false,
+  "solver": "qrqp"
+}

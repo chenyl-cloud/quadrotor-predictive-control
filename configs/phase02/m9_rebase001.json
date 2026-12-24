@@ -1,0 +1,118 @@
+{
+  "action_bounds": [
+    [
+      0.056323375552892685,
+      0.056323375552892685
+    ],
+    [
+      0.2966828942298889,
+      0.2966828942298889
+    ]
+  ],
+  "algorithm": {
+    "deque_size": 10,
+    "eval_batch_size": 10,
+    "horizon": 40,
+    "prior_info": {
+      "prior_prop": null,
+      "prior_prop_rand_info": null,
+      "randomize_prior_prop": false
+    },
+    "q_mpc": [
+      5.0,
+      0.1,
+      5.0,
+      0.1,
+      0.1,
+      0.1
+    ],
+    "r_mpc": [
+      0.1,
+      0.1
+    ],
+    "solver": "qrqp",
+    "use_prev_start": true,
+    "warmstart": true
+  },
+  "compute_semantics": "At tickk pending2=[physicalFIFO,compute-slot future]. On-time result publish at k+1 (20ms compute slot) then physical transport20ms -> applyk+2. Every real selection wall time enters deadline check; >20ms resultdiscard, lastsenthold, rollback solution cache, busy no selection until ceil(modeledcompute/dt); engine continues. overrun41 min modeled41ms at job trigger only, declared synthetic stress; no sleep or OS realtime claim.",
+  "design": "All original3development initials x tau20/60ms x causal50/no_update/overrun41, new calibrated-client+FK substrate. Each freshprocess; keep failures, no replacement. Reuse known9, no known resampling.",
+  "episodes": 18,
+  "initial_cases": [
+    {
+      "name": "dev_01",
+      "state": [
+        -0.07870638926249707,
+        -0.010013549088256538,
+        1.2320105939898114,
+        -0.03502608225427899,
+        0.01488512671936787,
+        0.031461010216199986
+      ]
+    },
+    {
+      "name": "dev_02",
+      "state": [
+        0.6401054120855245,
+        -0.04745828955124276,
+        1.0571907284731719,
+        0.04356609433770808,
+        -0.13483800059793627,
+        -0.0361714016898889
+      ]
+    },
+    {
+      "name": "dev_03",
+      "state": [
+        0.6137902380296416,
+        -0.047540443071536154,
+        1.0475889520628674,
+        0.046778489038112825,
+        0.023019298247526854,
+        0.06861856635365224
+      ]
+    }
+  ],
+  "known_reference": {
+    "clean": 9,
+    "episodes": 9,
+    "steps": 2700,
+    "summary": "known_summary.json",
+    "usage": "Previously calibrated known baseline; no new known episodes"
+  },
+  "modes": [
+    "causal50",
+    "no_update",
+    "overrun41"
+  ],
+  "optimization": "One parametric uncondensed CasADi verification template percontroller atstartup; fixed Ac/Bc substep basis budgeted atstartup; unknown tau updates only numericalmodel/condensing. No true-tau model cache. Q/R/T40/physicalboxes/fallback/tolerances unchanged. Additional queue to represent actual compute interval, not original model equivalence claim for delay2.",
+  "parameters": {
+    "Iyy": 1.4e-05,
+    "arm": 0.0397,
+    "control_dt": 0.02,
+    "gravity": 9.8,
+    "kf": 3.16e-10,
+    "mass": 0.027,
+    "primary_dt": 0.001,
+    "pwm_const": 4070.3,
+    "pwm_max": 65535.0,
+    "pwm_min": 20000.0,
+    "pwm_scale": 0.2685,
+    "rotor_x": [
+      0.028,
+      -0.028,
+      -0.028,
+      0.028
+    ],
+    "sensitivity_dt": 0.0005,
+    "symbolic_lever": 0.028072139213105935,
+    "urdf_lever": 0.028
+  },
+  "prefix_tau_precision_s": 1e-06,
+  "tau_s": [
+    0.02,
+    0.06
+  ],
+  "update_semantics": "Unknown prior tau0. Trigger firstdecisionk>=10 using only x0..10/appliedu0..9; public first10 prefix estimate, causal ready max50ms/measuredprepare, switch futuredecision with all actual history. No_update neverfits. pressure trigger min modeled41ms, labelled synthetic.",
+  "upstream_commit": "6b5391d014f36fdfa0f9d22d92c77387e5274308",
+  "version": 1
+}

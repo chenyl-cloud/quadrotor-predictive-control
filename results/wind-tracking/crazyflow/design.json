@@ -1,0 +1,219 @@
+{
+  "design": {
+    "checked_previous_registries": 127,
+    "coefficient_dt_s": 0.01,
+    "coefficient_duration_s": 11.5,
+    "coefficient_seed_base": [
+      4201000000,
+      4211000000
+    ],
+    "coefficient_target_rms_m_s": 0.5,
+    "dryden_shape": "w_x=c0+c1*tanh((normal dot position-offset)/0.15); c0,c1 use the same prescribed Dryden filter settings at each tau and independent innovations",
+    "dryden_warmup_s": 20,
+    "episodes": 192,
+    "identity_rule": "zero-based i=4*stratum+replicate; a4-ext-{i:03d}; two NumPy RandomState (MT19937) streams with distinct seeds base[0]+i and base[1]+i; same wind file for all four methods; run i ascending and roles in method_order",
+    "method_order": [
+      "fixed",
+      "dob",
+      "dob_gate__nominal",
+      "dob_gate__ar4"
+    ],
+    "reference": "frozen Lissajous z=1 m, yaw=0",
+    "replicates_per_stratum": 4,
+    "roles_per_root": 4,
+    "scored_ticks_inclusive_start_exclusive_end": [
+      100,
+      1100
+    ],
+    "start": "At t=0 reference position and velocity, identity quaternion, zero body rate, the physical hover RPM, native controller integrator defaults. Common fixed reference with zero extra feedforward up to tick 100.",
+    "strata": [
+      {
+        "normal_angle_deg": -30,
+        "offset_m": -0.15,
+        "tau_s": 0.25
+      },
+      {
+        "normal_angle_deg": -30,
+        "offset_m": 0.15,
+        "tau_s": 0.25
+      },
+      {
+        "normal_angle_deg": 0,
+        "offset_m": -0.15,
+        "tau_s": 0.25
+      },
+      {
+        "normal_angle_deg": 0,
+        "offset_m": 0.15,
+        "tau_s": 0.25
+      },
+      {
+        "normal_angle_deg": 30,
+        "offset_m": -0.15,
+        "tau_s": 0.25
+      },
+      {
+        "normal_angle_deg": 30,
+        "offset_m": 0.15,
+        "tau_s": 0.25
+      },
+      {
+        "normal_angle_deg": -30,
+        "offset_m": -0.15,
+        "tau_s": 0.5
+      },
+      {
+        "normal_angle_deg": -30,
+        "offset_m": 0.15,
+        "tau_s": 0.5
+      },
+      {
+        "normal_angle_deg": 0,
+        "offset_m": -0.15,
+        "tau_s": 0.5
+      },
+      {
+        "normal_angle_deg": 0,
+        "offset_m": 0.15,
+        "tau_s": 0.5
+      },
+      {
+        "normal_angle_deg": 30,
+        "offset_m": -0.15,
+        "tau_s": 0.5
+      },
+      {
+        "normal_angle_deg": 30,
+        "offset_m": 0.15,
+        "tau_s": 0.5
+      }
+    ],
+    "tests": 48,
+    "width_m": 0.15
+  },
+  "engine": {
+    "clock": "Pause the simulation during selection. Computational wall time has no effect on physical time. 0 added dispatch delay for all groups. No delay spectrum or learned model in the registered design.",
+    "commit": "c95f69bc54f830e859fee4ac5734bf571acd81f3",
+    "control": "state",
+    "drone": "cf21B_500",
+    "dynamics": "first_principles",
+    "frames": "SI ENU-style right-handed world z up; body x/y/z, body to world quaternion xyzw, angular velocity in body rad/s, motor command and measured speed in RPM",
+    "hover_rpm": 15899.876687344424,
+    "integrator": "euler",
+    "jax": "0.12.1",
+    "jax_x64": true,
+    "license": "MIT",
+    "license_sha256": "acd0e99a6506c0e02f9b4b544bf543b1c025d9b4643ec4e570b292746bc9ceb0",
+    "mujoco": "4.0.1",
+    "native_attitude_and_mixer_hz": 500,
+    "native_controller_mass_kg": 0.0393,
+    "native_dynamics_hz": 500,
+    "native_state_control_hz": 100,
+    "observer": "Public initial state and the first completed 2 ms transition of each 10 ms slot. Derive acceleration in world x, subtract native still-air gravity/thrust/drag and divide by (-R D R^T)_xx/m. The four most recent completed estimates feed frozen AR(4) at 100 Hz.",
+    "plant_mass_kg": 0.0434,
+    "platform": "WSL2 Ubuntu-22.04, Linux x86_64 CPU",
+    "python": "3.12.12",
+    "release": "0.4.0",
+    "repo": "https://github.com/learnsyslab/crazyflow",
+    "requirements_sha256": "4a6e334e8ab079f3acd092cfd2e3812eb98cbaad9807203452cd745baa788553",
+    "rotor_limits_rpm": [
+      7326.615849488047,
+      21660.71783311243
+    ],
+    "verified_installed_source_files": 107,
+    "wind": "Piecewise-constant 100 Hz Dryden coefficients, field evaluated at each 2 ms left-end position. World force F_ext=-R D R^T [w_x,0,0]^T on center of mass before native integration. Native still-air drag remains active. No added external torque or ground-effect plugin."
+  },
+  "measurement": {
+    "action_reference_rpm": "0.05 * native hover RPM",
+    "action_weight": 0.01,
+    "cost": "dt*sum(min(position_sq_norm + 0.1*velocity_sq_norm + 0.01*mean(normalized_motor_delta^2),100)) + 0.1*min(last_position_sq_norm,100), with fixed-horizon failure handling.",
+    "failure_checks": "Every native 2 ms endpoint. Nonfinite state, z<0, position error>3 m, speed>10 m/s or body rate>30 rad/s. Save first violated native step, stop usable physical trajectory there, and fill the containing 10 ms bin and all following bins at cost rate 100. Terminal contribution 10 and penalty 100. Shared prefix failure yields J=1110 in all four cells.",
+    "horizon_s": 10,
+    "required_auxiliary": [
+      "root and role cost components",
+      "valid position RMSE and duration",
+      "first native failure step and cause",
+      "candidate-eligibility and intervention counts",
+      "trace of public wind estimates, issued references, native rotor RPM commands and states"
+    ],
+    "sampling": "Endpoints every 10 ms for tracking and first native clipped RPM vector of each 10 ms bin for differences. Link the first action to the last prefix sample.",
+    "terminal_weight": 0.1,
+    "tracking_position_scale_m": 0.25,
+    "tracking_velocity_scale_m_s": 0.5,
+    "velocity_weight": 0.1
+  },
+  "policy": {
+    "ar4": "identical candidate bank, tail and score; deterministic AR(4) local wind held per 10 ms in the forecast",
+    "ar4_coefficients": [
+      1.7179078980617741,
+      -1.2292524277923915,
+      0.7372147766837257,
+      -0.2480538041331274
+    ],
+    "candidate_acceleration_levels_m_s2": [
+      0.0,
+      -0.2540495648097638,
+      -0.19053717360732286,
+      -0.1270247824048819,
+      -0.06351239120244095,
+      0.06351239120244095,
+      0.1270247824048819,
+      0.19053717360732286,
+      0.2540495648097638
+    ],
+    "candidate_period_ticks": 10,
+    "candidate_rule": "Preview every candidate's first 100 ms in native still air. Compare all 50 mixer ticks to the zero-pulse DOB anchor. At any saturation, nonfinite command, cap violation or identical commands, halve all nonzero levels together. If anchor saturated or no bank passes, use anchor. Otherwise score on the 50-tick shared end with native state/attitude feedback and zero additional acceleration in the 40-tick tail. First finite minimum wins if strict improvement over anchor exceeds threshold.",
+    "clock_hz": 100,
+    "dob": "use -F_per_mps(current)*latest_completed_wind/m as a world feedforward vector for this 100 ms block",
+    "fixed": "native state feedback with frozen reference acceleration and zero additional feedforward",
+    "horizon_ticks": 50,
+    "information": "Only public state, controller memory, prior issued commands, already completed observations, reference and geometry reach the chooser. Wind coefficients, seeds and future realized states are private to physical stepping/audit.",
+    "maximum_halvings": 6,
+    "model": "frozen fitted deterministic local AR(4), S=1, no refit",
+    "nominal": "DOB anchor plus prospective local-x pulse, score nine options with zero-wind native feedback tail",
+    "raised_cosine_samples": [
+      0.0,
+      0.12061475842818324,
+      0.4260220477604618,
+      0.7733184030943224,
+      1.0,
+      1.0,
+      0.7733184030943228,
+      0.42602204776046204,
+      0.12061475842818335,
+      0.0
+    ],
+    "relative_motor_cap": 0.02,
+    "threshold": 9.6e-06
+  },
+  "question": "Does the closed-loop cost improvement of DOB-anchored AR(4) candidate selection versus fixed transfer to native Crazyflow state control?",
+  "record_type": "published experimental design",
+  "source_sha256": "f5eddc64ba8ae34d4d6561ced88ca79571f6241046470cc3abaff3402b25e432",
+  "statistics": {
+    "analytic_sensitivity": "frozen stratified variance and Welch-Satterthwaite t interval",
+    "bootstrap": "Centered stratified resampling with 20000 PCG64 replicates at seed 2026112703, three of four roots sampled within each stratum; 95% two-sided pointwise CI with absolute-deviation order statistic 19000; plus-one Monte Carlo p",
+    "contrast": "left minus right; 48 paired wind roots, equal weighting across 12 strata, lower favors left",
+    "decision": "Primary transfer requires upper CI<0 and two-sided p<=.05. Then Holm-adjust the three secondary p values as one family. For each directional confirmation require upper CI<0 and Holm p<=.05. Confirm the full AR(4)<DOB<fixed chain only if primary and both relevant secondaries qualify. Report all results.",
+    "missing_or_degenerate": "Defer all primary/secondary inference until every registered cell is complete and finite. Retain physical failures with their locked score, resume technical stops at the same identity, no replacements. Within-stratum variance zero in all strata gives no inferential CI and p=1.",
+    "primary": [
+      "dob_gate__ar4",
+      "fixed"
+    ],
+    "secondaries": [
+      [
+        "dob_gate__ar4",
+        "dob"
+      ],
+      [
+        "dob",
+        "fixed"
+      ],
+      [
+        "dob_gate__ar4",
+        "dob_gate__nominal"
+      ]
+    ],
+    "synthetic_qualification": true
+  },
+  "version": "1.0"
+}

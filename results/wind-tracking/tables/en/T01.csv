@@ -1,0 +1,6 @@
+Study,Fields,Observations,Use
+Trajectory replay,3,18 snapshots,Implementation
+Action and continuation,12,36 shared origins,Development
+Policy calibration,12,324 episodes,Development
+RotorPy-derived plant,48,"1,344 episodes",Internal test
+Crazyflow,48,192 episodes,External test

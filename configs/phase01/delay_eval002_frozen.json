@@ -1,0 +1,512 @@
+{
+  "alpha": 0.05,
+  "bit_generator": "PCG64",
+  "bootstrap_replicates": 10000,
+  "bootstrap_seed": 2026101803,
+  "completion_difference_ci": "Conservative95%: subtract simultaneous97.5%CP intervals for SLSQP-only and QRQP-only paired events; Bonferroni",
+  "delay_steps": 1,
+  "dt_s": 0.02,
+  "failure_policy": "Preserve physical failures. Distinguish simulation failures from process timeouts or software exceptions.",
+  "fixed_parameters": "Both methods queue-aware, same physical model/Q/R/horizon40/boxes/copy fix/fallback/FIFO/reference; original QRQP vs frozen SLSQP+NNLS+acceptance gate",
+  "initial_cases": [
+    {
+      "method_order": [
+        "qrqp",
+        "slsqp"
+      ],
+      "name": "fresh_001",
+      "state": [
+        -0.42843928173176704,
+        0.09731969436813465,
+        1.0492195187416673,
+        -0.03239272353223381,
+        -0.12653596780469326,
+        0.00885881440189254
+      ]
+    },
+    {
+      "method_order": [
+        "qrqp",
+        "slsqp"
+      ],
+      "name": "fresh_002",
+      "state": [
+        0.4943932056250515,
+        -0.08535203622176635,
+        1.1549007303142953,
+        -0.027783560858183787,
+        -0.034823004264112056,
+        0.004126151318891408
+      ]
+    },
+    {
+      "method_order": [
+        "slsqp",
+        "qrqp"
+      ],
+      "name": "fresh_003",
+      "state": [
+        -0.10772568239895786,
+        -0.03887186149636233,
+        1.4357142834080285,
+        0.034064724307573485,
+        0.06765174878307384,
+        0.0029777168805620036
+      ]
+    },
+    {
+      "method_order": [
+        "qrqp",
+        "slsqp"
+      ],
+      "name": "fresh_004",
+      "state": [
+        -0.9482780522795227,
+        0.023022660387927135,
+        1.0164012611192028,
+        0.08940612526274935,
+        0.15412542512105615,
+        -0.014243227825040547
+      ]
+    },
+    {
+      "method_order": [
+        "qrqp",
+        "slsqp"
+      ],
+      "name": "fresh_005",
+      "state": [
+        0.18393052242553654,
+        0.0242193439903841,
+        1.0095290161519455,
+        0.0385584455204081,
+        0.1999039658180885,
+        0.09611823535298206
+      ]
+    },
+    {
+      "method_order": [
+        "qrqp",
+        "slsqp"
+      ],
+      "name": "fresh_006",
+      "state": [
+        0.8340548098655372,
+        -0.069484840934878,
+        0.6150135708864696,
+        0.006070958128658516,
+        -0.0416177989628545,
+        -0.0829323360145619
+      ]
+    },
+    {
+      "method_order": [
+        "qrqp",
+        "slsqp"
+      ],
+      "name": "fresh_007",
+      "state": [
+        0.4286658907650487,
+        0.006026982275851703,
+        0.7962453576530566,
+        0.009594053589462304,
+        0.020722755066185317,
+        0.02673230244457575
+      ]
+    },
+    {
+      "method_order": [
+        "qrqp",
+        "slsqp"
+      ],
+      "name": "fresh_008",
+      "state": [
+        -0.07882795486265048,
+        0.024757412868124135,
+        1.370190914797119,
+        -0.07119604827866262,
+        0.05547008317845009,
+        0.03588563002515491
+      ]
+    },
+    {
+      "method_order": [
+        "slsqp",
+        "qrqp"
+      ],
+      "name": "fresh_009",
+      "state": [
+        0.592406538243883,
+        0.06723481524805652,
+        1.0784245435320106,
+        0.01166907491293541,
+        -0.03606821543248903,
+        0.029419446418040174
+      ]
+    },
+    {
+      "method_order": [
+        "slsqp",
+        "qrqp"
+      ],
+      "name": "fresh_010",
+      "state": [
+        -0.6603355402891213,
+        0.032647497097383016,
+        1.3019519162973245,
+        0.03472545112666134,
+        0.07165518198174403,
+        0.06638403898898546
+      ]
+    },
+    {
+      "method_order": [
+        "slsqp",
+        "qrqp"
+      ],
+      "name": "fresh_011",
+      "state": [
+        0.5462945126244005,
+        0.037774201639708294,
+        1.2316866754424445,
+        0.002450108090398917,
+        0.037372620187652084,
+        0.09790872272082565
+      ]
+    },
+    {
+      "method_order": [
+        "slsqp",
+        "qrqp"
+      ],
+      "name": "fresh_012",
+      "state": [
+        -0.6900099975342759,
+        0.07648588337246334,
+        1.4497782636757417,
+        -0.056592772191308365,
+        0.09012459525009359,
+        -0.07923128703234346
+      ]
+    },
+    {
+      "method_order": [
+        "qrqp",
+        "slsqp"
+      ],
+      "name": "fresh_013",
+      "state": [
+        -0.6277571701796534,
+        -0.019307769669981933,
+        1.39720064740035,
+        -0.005687787892675239,
+        0.07855671151409316,
+        -0.049164600741363
+      ]
+    },
+    {
+      "method_order": [
+        "qrqp",
+        "slsqp"
+      ],
+      "name": "fresh_014",
+      "state": [
+        0.6613353528076902,
+        0.09584513016439919,
+        1.184328984654286,
+        -0.06219099040370333,
+        -0.04039658882776204,
+        -0.061843284364751595
+      ]
+    },
+    {
+      "method_order": [
+        "slsqp",
+        "qrqp"
+      ],
+      "name": "fresh_015",
+      "state": [
+        -0.18703129085232506,
+        -0.021126657336838314,
+        0.7580436165989537,
+        -0.09873577030500942,
+        0.1567027410185507,
+        0.08603026144329792
+      ]
+    },
+    {
+      "method_order": [
+        "slsqp",
+        "qrqp"
+      ],
+      "name": "fresh_016",
+      "state": [
+        -0.10410920849104,
+        0.04019378295560455,
+        0.8136469781187081,
+        -0.04684825062375584,
+        0.057426354908840516,
+        -0.06911929009597471
+      ]
+    },
+    {
+      "method_order": [
+        "slsqp",
+        "qrqp"
+      ],
+      "name": "fresh_017",
+      "state": [
+        0.4598709727191679,
+        -0.06269791472868552,
+        0.5954229984101623,
+        0.05062892962054508,
+        0.06397452630967315,
+        0.09879268936604912
+      ]
+    },
+    {
+      "method_order": [
+        "qrqp",
+        "slsqp"
+      ],
+      "name": "fresh_018",
+      "state": [
+        0.3202248696765193,
+        0.08813059244944835,
+        0.5654714358546014,
+        -0.008530571849496016,
+        -0.19032307033344892,
+        -0.0783650032304779
+      ]
+    },
+    {
+      "method_order": [
+        "qrqp",
+        "slsqp"
+      ],
+      "name": "fresh_019",
+      "state": [
+        0.8390567358919636,
+        -0.0854673740463551,
+        1.156354866775098,
+        -0.05048772488322284,
+        0.02938600319608109,
+        -0.08555152162521876
+      ]
+    },
+    {
+      "method_order": [
+        "qrqp",
+        "slsqp"
+      ],
+      "name": "fresh_020",
+      "state": [
+        -0.3233906114235994,
+        -0.09817993686999223,
+        1.3499629578683496,
+        0.04347331236434618,
+        -0.029888999025888985,
+        0.09103086526738241
+      ]
+    },
+    {
+      "method_order": [
+        "qrqp",
+        "slsqp"
+      ],
+      "name": "fresh_021",
+      "state": [
+        0.7239589164168392,
+        0.007806582544823665,
+        0.947393685471739,
+        -0.05276548595412472,
+        0.17553107741371093,
+        -0.09372836845284001
+      ]
+    },
+    {
+      "method_order": [
+        "slsqp",
+        "qrqp"
+      ],
+      "name": "fresh_022",
+      "state": [
+        -0.14016099498668644,
+        0.07525847624503332,
+        0.9068336961701114,
+        0.00556431645096897,
+        -0.04460234338556704,
+        0.06778569214798905
+      ]
+    },
+    {
+      "method_order": [
+        "slsqp",
+        "qrqp"
+      ],
+      "name": "fresh_023",
+      "state": [
+        0.6492160532378559,
+        -0.0689240078836672,
+        1.2097444671005761,
+        -0.05743882464672519,
+        -0.018988325782212406,
+        -0.06417600251430353
+      ]
+    },
+    {
+      "method_order": [
+        "slsqp",
+        "qrqp"
+      ],
+      "name": "fresh_024",
+      "state": [
+        0.4153383797294965,
+        -0.03052011681194429,
+        1.4371621548876443,
+        0.09547619611784988,
+        -0.1422801056464043,
+        -0.09256968518472475
+      ]
+    },
+    {
+      "method_order": [
+        "slsqp",
+        "qrqp"
+      ],
+      "name": "fresh_025",
+      "state": [
+        -0.5973447852398472,
+        0.02639152828679464,
+        0.5176622371807803,
+        0.049176907467729125,
+        0.008095253581633072,
+        0.0836532798311449
+      ]
+    },
+    {
+      "method_order": [
+        "slsqp",
+        "qrqp"
+      ],
+      "name": "fresh_026",
+      "state": [
+        0.6713755826265477,
+        -0.0673465462135254,
+        0.9823639986176735,
+        -0.029721981334472167,
+        0.0084192499661985,
+        -0.06923682064077166
+      ]
+    },
+    {
+      "method_order": [
+        "slsqp",
+        "qrqp"
+      ],
+      "name": "fresh_027",
+      "state": [
+        0.43731009317726866,
+        -0.015847943408265716,
+        0.6948104374035525,
+        -0.07734226011728687,
+        -0.10799399611584551,
+        0.023952542664920418
+      ]
+    },
+    {
+      "method_order": [
+        "qrqp",
+        "slsqp"
+      ],
+      "name": "fresh_028",
+      "state": [
+        0.36240984362074613,
+        -0.03602495708092712,
+        1.1988907249709269,
+        0.003017732644043078,
+        0.14537311390896018,
+        0.08133522435213097
+      ]
+    },
+    {
+      "method_order": [
+        "qrqp",
+        "slsqp"
+      ],
+      "name": "fresh_029",
+      "state": [
+        -0.8726369943801893,
+        -0.06071355474182978,
+        1.1578609363867858,
+        -0.028926953609837033,
+        0.06658801313095475,
+        -0.07425131986009906
+      ]
+    },
+    {
+      "method_order": [
+        "slsqp",
+        "qrqp"
+      ],
+      "name": "fresh_030",
+      "state": [
+        0.36880342112537323,
+        -0.07639851906007739,
+        1.0116832169038652,
+        0.03211096518300724,
+        -0.05357297490787369,
+        -0.08615416299831785
+      ]
+    }
+  ],
+  "initial_distribution": {
+    "high": [
+      1,
+      0.1,
+      1.5,
+      0.1,
+      0.2,
+      0.1
+    ],
+    "kind": "independent uniform by component",
+    "low": [
+      -1,
+      -0.1,
+      0.5,
+      -0.1,
+      -0.2,
+      -0.1
+    ],
+    "source": "same ranges as upstream quadrotor_2D_track init_state_randomization_info; explicit frozen init with randomized_init=false"
+  },
+  "initial_state_rng_seed": 2026101801,
+  "limits": "Fresh iid stated initial box, deterministic plant/20ms only; no noise/model/delay variation, no hard realtime or global safety claim, no tuning/training/new dependency/push/Mac transfer",
+  "n_pairs": 30,
+  "no_selection": "all 30 generated cases used, no resampling/rejection/early stop based on outcomes; no controller tuning on heldout states",
+  "order_policy": "case order ascending; independent seed permutes 15 QRQP-first and15 SLSQP-first",
+  "order_rng_seed": 2026101802,
+  "per_method_ci": "95% two-sided Clopper-Pearson binomial interval, sampling uncertainty over stated initial distribution only",
+  "planned_steps": 300,
+  "primary_endpoint": "300 control steps and no final x/z/theta bound-triggered termination; report other state violations separately",
+  "primary_test": "two-sided exact McNemar on discordant SLSQP-vs-QRQP paired completions",
+  "protocol_frozen_utc": "2026-10-18T02:27:42.328244+00:00",
+  "sample_size_reason": "30 iid initial states chosen for bounded CPU cost, no target-effect power calculation; report exact interval width",
+  "secondary_endpoints": [
+    "constraint-clean completion",
+    "any full-six-state violation by episode",
+    "solver rejection/failure and clipping",
+    "common-prefix RMSE SLSQP minus QRQP case-bootstrap95% mean CI; exclude k0; variable windows reported",
+    "jointly complete full6s RMSE only conditional",
+    "selection time p50/95/99/max and >20ms calls/episodes, correlated calls; measured compute does not add simulated delay"
+  ],
+  "simulation_seed": 1337,
+  "state_labels": [
+    "x",
+    "x_dot",
+    "z",
+    "z_dot",
+    "theta",
+    "theta_dot"
+  ]
+}

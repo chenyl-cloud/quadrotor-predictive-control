@@ -1,0 +1,11 @@
+--- a/safe_control_gym/controllers/mpc/linear_mpc.py
++++ b/safe_control_gym/controllers/mpc/linear_mpc.py
+@@ -249,7 +249,7 @@
+ 
+         # Take first one from solved action sequence
+         if u_val.ndim > 1:
+-            action = u_val[:, 0]
++            action = u_val[:, 0].copy()
+         else:
+             action = np.array([u_val[0]])
+         action += self.U_EQ

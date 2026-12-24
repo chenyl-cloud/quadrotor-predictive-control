@@ -1,0 +1,318 @@
+{
+  "format": "NPZ, one array per state-dict key",
+  "models": [
+    {
+      "id": "delay/seed_2026101806",
+      "parameter_arrays": 6,
+      "parameters": 5126,
+      "path": "models/delay/seed_2026101806.npz",
+      "sha256": "272edd46d30407b15872f070ed8ebd93fa35d0281e0448ba567cc9636ccba4df",
+      "source_sha256": "6ff88c9627f1cd782f70c7fdfec85ef59b2ae05b01fed11670245fd002ddac1a"
+    },
+    {
+      "id": "delay/seed_2026101807",
+      "parameter_arrays": 6,
+      "parameters": 5126,
+      "path": "models/delay/seed_2026101807.npz",
+      "sha256": "15859c45b8536f694b73cd7174f79b004f71e133e68c5a7b0bf575cbe9a0a754",
+      "source_sha256": "2b7812ac6827e03ed84003e886736eb6be747c46b4404ea41ea7ab1817cf3777"
+    },
+    {
+      "id": "delay/seed_2026101808",
+      "parameter_arrays": 6,
+      "parameters": 5126,
+      "path": "models/delay/seed_2026101808.npz",
+      "sha256": "3281a77f8c39c6e358ce641e211d03f3d7cad87c6fe454179f85c65d9e92010f",
+      "source_sha256": "9ea40781541988f0c16b7ed31ee3ade16f583644243b448c7198ccc8347faf70"
+    },
+    {
+      "id": "spatial-i/absolute-seed7101",
+      "parameter_arrays": 14,
+      "parameters": 140171,
+      "path": "models/spatial-i/absolute-seed7101.npz",
+      "sha256": "45df012edf90116fd2e84dfa7b728171107d702049f1391aa18d895ae358d732",
+      "source_sha256": "88df28fd3dae5668693e1b9bdde3b1b71e747d306cffe2df9024e98ffdfdf209"
+    },
+    {
+      "id": "spatial-i/absolute-seed7102",
+      "parameter_arrays": 14,
+      "parameters": 140171,
+      "path": "models/spatial-i/absolute-seed7102.npz",
+      "sha256": "92ea7c7a70611725989543f333da25ba0edd88521a5d164b9ceb1956e1ce7b59",
+      "source_sha256": "474f705d5e10945db399cd993deb1ced724a85a4ea898d010eeab57cd0197e1f"
+    },
+    {
+      "id": "spatial-i/absolute-seed7103",
+      "parameter_arrays": 14,
+      "parameters": 140171,
+      "path": "models/spatial-i/absolute-seed7103.npz",
+      "sha256": "262ad6aa6028350790979ae783f6cd162012e88a2b0eb881d713edc17823f13a",
+      "source_sha256": "e52a4a70ca2ffd42c1e0f165ea44e80525cb402be5a1492b6ddbf4567910e498"
+    },
+    {
+      "id": "spatial-i/anchor-seed7101",
+      "parameter_arrays": 14,
+      "parameters": 140171,
+      "path": "models/spatial-i/anchor-seed7101.npz",
+      "sha256": "18a353c4aebaf12b009ea80ed76afe89f8483770a9e58f05d59312e539ecf62f",
+      "source_sha256": "a6ed2415bfe36d57f428d7d70cbb0979cc1353341bb3049f34f6de5973721850"
+    },
+    {
+      "id": "spatial-i/anchor-seed7102",
+      "parameter_arrays": 14,
+      "parameters": 140171,
+      "path": "models/spatial-i/anchor-seed7102.npz",
+      "sha256": "6c810ba29fddd74eedfd05b4bee9f5a5d9b634138d1077ab3822f6c2d416e044",
+      "source_sha256": "2274a441d5537b8774ea3be00124438c4e9dab1dabdc20bf2a73b7b948e0cc5d"
+    },
+    {
+      "id": "spatial-i/anchor-seed7103",
+      "parameter_arrays": 14,
+      "parameters": 140171,
+      "path": "models/spatial-i/anchor-seed7103.npz",
+      "sha256": "78fdc8c2a46ba2efec0bb6eeb6fcb19ded585f48f0a057b8a321bc99aba1420e",
+      "source_sha256": "94d3a7d0b55e9b75058c1c686ff230de2dc81851e62699d4d25f989ff3608c8d"
+    },
+    {
+      "id": "spatial-i/direct-seed7101",
+      "parameter_arrays": 14,
+      "parameters": 140171,
+      "path": "models/spatial-i/direct-seed7101.npz",
+      "sha256": "e67e5a944bfae109182df4bfd74fc1586edcfec2521f5d305f384f04f4fd7527",
+      "source_sha256": "23be41c2d43ce3e3cfc529aa62374138cc18b283430f5f8345eba0b76d9517c8"
+    },
+    {
+      "id": "spatial-i/direct-seed7102",
+      "parameter_arrays": 14,
+      "parameters": 140171,
+      "path": "models/spatial-i/direct-seed7102.npz",
+      "sha256": "4eb362a58df88e444ef18d2ac1298fa7dad1e424e252a78d9e6b3f7c9fda04f5",
+      "source_sha256": "7503ba2d32f6f17b3b932b79262df86e7c675b5b7592ae97814c9551627f6b60"
+    },
+    {
+      "id": "spatial-i/direct-seed7103",
+      "parameter_arrays": 14,
+      "parameters": 140171,
+      "path": "models/spatial-i/direct-seed7103.npz",
+      "sha256": "8538db51bff0aafc60e84dbcab35402e29cd3b7c4c699bdd2f49ec02b67a6105",
+      "source_sha256": "69ad0a93cd66822eed73c1b4578e8958b04ea85a7e5a6c7284fe6cde1606bd4a"
+    },
+    {
+      "id": "spatial-i/relative-seed7101",
+      "parameter_arrays": 14,
+      "parameters": 140171,
+      "path": "models/spatial-i/relative-seed7101.npz",
+      "sha256": "4a4b759974acb8ff48fd09429e890f2c905101b933b2b4a1c7d6f58e66f719bf",
+      "source_sha256": "3494c73d264403377acb6d8a2bfa474560360303bd71718bdaf3e7351a63062e"
+    },
+    {
+      "id": "spatial-i/relative-seed7102",
+      "parameter_arrays": 14,
+      "parameters": 140171,
+      "path": "models/spatial-i/relative-seed7102.npz",
+      "sha256": "463700d998feff7e08ee744eb585e72161f4792f847c9a14bd0854bc6f3400c5",
+      "source_sha256": "39c19b9cbe832c8d5744c126caca5bd13151afd869d0ba2ad64e4291f85dda35"
+    },
+    {
+      "id": "spatial-i/relative-seed7103",
+      "parameter_arrays": 14,
+      "parameters": 140171,
+      "path": "models/spatial-i/relative-seed7103.npz",
+      "sha256": "17748a5dcf5422468a3458120fa49dcbb4dc55feee15f07256e96d6adc89e1fe",
+      "source_sha256": "4877ab43209a2f37c527d6d7e1b831ab5af861290b5b601122d8a164bb935ed4"
+    },
+    {
+      "id": "ablation/independent_candidates-seed7101",
+      "parameter_arrays": 14,
+      "parameters": 140171,
+      "path": "models/ablation/independent_candidates-seed7101.npz",
+      "sha256": "dc59e0cda9a47fd6f0afe9fd9de2a7877acb0a8fa7fec731f0d661f375a4f46d",
+      "source_sha256": "73782f59a8d2a253f390cf0e4d056a9355e5afeebe9b6a027db17f6e3291738c"
+    },
+    {
+      "id": "ablation/independent_candidates-seed7102",
+      "parameter_arrays": 14,
+      "parameters": 140171,
+      "path": "models/ablation/independent_candidates-seed7102.npz",
+      "sha256": "32b3684854d0fe861a1e7af03fb67e1bbf5f785641613415c9b57aa18f60e235",
+      "source_sha256": "ead4a5595ea99c905f3e4e22df84c4e81f3b51c8d297e2defb3a986a9c98fe8f"
+    },
+    {
+      "id": "ablation/independent_candidates-seed7103",
+      "parameter_arrays": 14,
+      "parameters": 140171,
+      "path": "models/ablation/independent_candidates-seed7103.npz",
+      "sha256": "3fd40e3394aec8fe853823bdedbc5ba4a4456b7f2a82fb69467e7f0e5a3596e0",
+      "source_sha256": "468eae6fc4377e65716888cd1758d2691660206a1069f4b5068af19859dc5f08"
+    },
+    {
+      "id": "ablation/no_history-seed7101",
+      "parameter_arrays": 14,
+      "parameters": 140171,
+      "path": "models/ablation/no_history-seed7101.npz",
+      "sha256": "6c0b41e2acac7ef8f32a7b4ce4c1219add328d58b361d59db6c19962b1e8ae6f",
+      "source_sha256": "819dc1dbfdd8e23d903292e6cba172518a3b8aa52efd9a2e0ccff6734952edb6"
+    },
+    {
+      "id": "ablation/no_history-seed7102",
+      "parameter_arrays": 14,
+      "parameters": 140171,
+      "path": "models/ablation/no_history-seed7102.npz",
+      "sha256": "1425e4c18a962122ce97213fc6e02843cdee80a23c15e0a4acee66eeaa36dc63",
+      "source_sha256": "e14bc715547766f307e06e52bce023c68adc452e503b8217674bbd120638557b"
+    },
+    {
+      "id": "ablation/no_history-seed7103",
+      "parameter_arrays": 14,
+      "parameters": 140171,
+      "path": "models/ablation/no_history-seed7103.npz",
+      "sha256": "c21cdba739ea71829ca9c801b0f0c72342dcfeff612c71d1f06528b337f4af56",
+      "source_sha256": "23a7315cea34a9fc2d669e55c9780f40dc9af08056a29f30e298a865b0c843ce"
+    },
+    {
+      "id": "ablation/no_probability-seed7101",
+      "parameter_arrays": 14,
+      "parameters": 140171,
+      "path": "models/ablation/no_probability-seed7101.npz",
+      "sha256": "b9ad458cae53a9042452738d83ef89499b2cea5781a08d521de6eda49ce707e2",
+      "source_sha256": "fc68c7530820e0dc0af85a811b661a9ffae281daf347b6ec51afcc86d7c85518"
+    },
+    {
+      "id": "ablation/no_probability-seed7102",
+      "parameter_arrays": 14,
+      "parameters": 140171,
+      "path": "models/ablation/no_probability-seed7102.npz",
+      "sha256": "0e44ccd06f6d16b21d7ade1b16cba3275cb37498f7edd6891d46ad2674ea1289",
+      "source_sha256": "092d9b7e89f3bf653f7086b5d68d24ded12831175b716090dbba2c3beda78c42"
+    },
+    {
+      "id": "ablation/no_probability-seed7103",
+      "parameter_arrays": 14,
+      "parameters": 140171,
+      "path": "models/ablation/no_probability-seed7103.npz",
+      "sha256": "7232ab2877f349290e8d159727e1423827dc455bc53a906fb4cadc0098925432",
+      "source_sha256": "8ef7b611e13f61a4b1e1ee0f02b0b80c59a3b5258fb7d5b6032504cb65a59db2"
+    },
+    {
+      "id": "spatial-ii/absolute-seed7101",
+      "parameter_arrays": 14,
+      "parameters": 140171,
+      "path": "models/spatial-ii/absolute-seed7101.npz",
+      "sha256": "2cd68d29b8e55d2564707b944ee88412490648dda798669b958e80a4bd7181d3",
+      "source_sha256": "9d5852e037ce83a2cba3e623b7ae460eef7c9014638914c2ca6427a965459f19"
+    },
+    {
+      "id": "spatial-ii/absolute-seed7102",
+      "parameter_arrays": 14,
+      "parameters": 140171,
+      "path": "models/spatial-ii/absolute-seed7102.npz",
+      "sha256": "9fe3c43473c248055c6c004eebb0da37f74676184b8d0e20f5f1087dbcb8d68e",
+      "source_sha256": "b14b08925ab9b17b21e5e4f6c923adc9922eb9d876871b18198c460efe396567"
+    },
+    {
+      "id": "spatial-ii/absolute-seed7103",
+      "parameter_arrays": 14,
+      "parameters": 140171,
+      "path": "models/spatial-ii/absolute-seed7103.npz",
+      "sha256": "cc509b9516841bdbeb5b7ce8cbe32eed8b687bc2f64bbd0f12e78d6e0f939ee2",
+      "source_sha256": "5edfcaf5c3784b2d196bfaae1bdc98c54ff2cc21f09221dc8a79d192574ddc9d"
+    },
+    {
+      "id": "spatial-ii/anchor-seed7101",
+      "parameter_arrays": 14,
+      "parameters": 140171,
+      "path": "models/spatial-ii/anchor-seed7101.npz",
+      "sha256": "18b88f091077e6d409e02d70fa3101ac5e606ee15901d330323b9ed01c777c60",
+      "source_sha256": "036c83091aea415cf7a0533a4d230bbb6499906c2c554054e6a50a8ba6011cd4"
+    },
+    {
+      "id": "spatial-ii/anchor-seed7102",
+      "parameter_arrays": 14,
+      "parameters": 140171,
+      "path": "models/spatial-ii/anchor-seed7102.npz",
+      "sha256": "84f401467bf8e27e39e360a949f3800911c4c5d0331fecd03b4f9fa90c01b6ab",
+      "source_sha256": "561975bc919e9d7a3816807f225a5039d37762e5ccf7fbab8e5c925be3e86f3a"
+    },
+    {
+      "id": "spatial-ii/anchor-seed7103",
+      "parameter_arrays": 14,
+      "parameters": 140171,
+      "path": "models/spatial-ii/anchor-seed7103.npz",
+      "sha256": "a7331610d264fd71e27d0ced6e89b52b6d8924065ae3d2fc422b723a743e9ef2",
+      "source_sha256": "2f9934fc3162d98fed0b9d11db588e6b3e6092f7eff41984a75ad9a69b924563"
+    },
+    {
+      "id": "spatial-ii/direct-seed7101",
+      "parameter_arrays": 14,
+      "parameters": 140171,
+      "path": "models/spatial-ii/direct-seed7101.npz",
+      "sha256": "6a9a2434591e6bc567e581b6bb9bf7139a5ab4b0dcca3e9f3b856ae8224841d4",
+      "source_sha256": "f0b55ee100c37963ee79ae1dcbf87cc2ef3218be77f59968df173075f01df2f0"
+    },
+    {
+      "id": "spatial-ii/direct-seed7102",
+      "parameter_arrays": 14,
+      "parameters": 140171,
+      "path": "models/spatial-ii/direct-seed7102.npz",
+      "sha256": "4b4caab9db53c353362eaae2816a3d84896c5ebf8664b6bb2bfc6a91d46ddc49",
+      "source_sha256": "d6c4263ac06751d33a0cdae98058d7daecbcfb97161b45db737b6c27dad9eaff"
+    },
+    {
+      "id": "spatial-ii/direct-seed7103",
+      "parameter_arrays": 14,
+      "parameters": 140171,
+      "path": "models/spatial-ii/direct-seed7103.npz",
+      "sha256": "8538db51bff0aafc60e84dbcab35402e29cd3b7c4c699bdd2f49ec02b67a6105",
+      "source_sha256": "7580f018ad28f3058f80a0dd3c67d1809e25c065c9947ba0e0e014b21734fec1"
+    },
+    {
+      "id": "spatial-ii/relative-seed7101",
+      "parameter_arrays": 14,
+      "parameters": 140171,
+      "path": "models/spatial-ii/relative-seed7101.npz",
+      "sha256": "134cbd4e38f98fcd84eefb522b87bad0a0deeeb4936437e64169ddb813f3cd70",
+      "source_sha256": "1ad3886e2758123ed5083f6f07dddfdf8d01de1e5b5ccb99c6f3d4454827abbc"
+    },
+    {
+      "id": "spatial-ii/relative-seed7102",
+      "parameter_arrays": 14,
+      "parameters": 140171,
+      "path": "models/spatial-ii/relative-seed7102.npz",
+      "sha256": "8e1af36f199fa71b8de60083876701b129310bc2bf11a86b649ca437039b120c",
+      "source_sha256": "b5614e24492c8a8f7ec38016bb41fd933750295d3e6bb5104c12c68b4c4a4467"
+    },
+    {
+      "id": "spatial-ii/relative-seed7103",
+      "parameter_arrays": 14,
+      "parameters": 140171,
+      "path": "models/spatial-ii/relative-seed7103.npz",
+      "sha256": "3a6c64b60cb9079b8d06309da599f9deb958440b1051a39b20363f07f8819fd5",
+      "source_sha256": "d8f9920fb7c4ed151292dbde15c5e4a0226826fd1118e8619354d5d58ec804b6"
+    },
+    {
+      "id": "direct-trained/direct-seed7101",
+      "parameter_arrays": 14,
+      "parameters": 140171,
+      "path": "models/direct-trained/direct-seed7101.npz",
+      "sha256": "6a9a2434591e6bc567e581b6bb9bf7139a5ab4b0dcca3e9f3b856ae8224841d4",
+      "source_sha256": "d575acf35c83e521d066ed15b4d9b30a315bbd8fc6d9f06ebf37779327a1bbd4"
+    },
+    {
+      "id": "direct-trained/direct-seed7102",
+      "parameter_arrays": 14,
+      "parameters": 140171,
+      "path": "models/direct-trained/direct-seed7102.npz",
+      "sha256": "4b4caab9db53c353362eaae2816a3d84896c5ebf8664b6bb2bfc6a91d46ddc49",
+      "source_sha256": "a8983830023b745229eb2ae05061ca26b8589ea0eedd3b70f7b063a8111f496c"
+    },
+    {
+      "id": "direct-trained/direct-seed7103",
+      "parameter_arrays": 14,
+      "parameters": 140171,
+      "path": "models/direct-trained/direct-seed7103.npz",
+      "sha256": "addd5ec6d119b0b302a7c5fda81f50a7d447be85e50d5a85d32489d503838090",
+      "source_sha256": "693eb167e565f3db2977ce46ddb236923eea765817104293bec1082c0f1dfc9f"
+    }
+  ],
+  "version": "1.0.0"
+}

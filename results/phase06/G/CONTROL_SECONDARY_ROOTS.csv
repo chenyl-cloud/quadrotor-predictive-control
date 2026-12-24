@@ -1,0 +1,127 @@
+role,condition,root,case,method,cost,same_role_offlineS16_cost,reaction_p95,cycle_over100ms_fraction
+predeclared E-relative-seed7101,offline-S4,p6-dev-000,E-relative-seed7101--p6-dev-000--S4--argmin--r10--offline,E-relative-seed7101,0.07898413927896693,0.07921971607311765,0.20050183054918308,1.0
+predeclared E-relative-seed7101,offline-S4,p6-dev-001,E-relative-seed7101--p6-dev-001--S4--argmin--r10--offline,E-relative-seed7101,0.07126363496471926,0.06953218417293244,0.20073882964970835,1.0
+predeclared E-relative-seed7101,offline-S4,p6-dev-002,E-relative-seed7101--p6-dev-002--S4--argmin--r10--offline,E-relative-seed7101,0.07533838858467416,0.07299471960461985,0.19785246740138973,1.0
+predeclared E-relative-seed7101,offline-S4,p6-dev-003,E-relative-seed7101--p6-dev-003--S4--argmin--r10--offline,E-relative-seed7101,0.05648992925690678,0.05643107742022534,0.199351559644856,1.0
+predeclared E-relative-seed7101,offline-S4,p6-dev-004,E-relative-seed7101--p6-dev-004--S4--argmin--r10--offline,E-relative-seed7101,0.07821654190917403,0.0777733457518317,0.19758926809809055,1.0
+predeclared E-relative-seed7101,offline-S4,p6-dev-005,E-relative-seed7101--p6-dev-005--S4--argmin--r10--offline,E-relative-seed7101,0.10469944616076335,0.1061243981296243,0.19595835989530314,1.0
+predeclared E-relative-seed7101,offline-adaptive,p6-dev-000,E-relative-seed7101--p6-dev-000--adaptive4to16--argmin--r10--offline,E-relative-seed7101,0.07921971607311765,0.07921971607311765,0.207594567355045,1.0
+predeclared E-relative-seed7101,offline-adaptive,p6-dev-001,E-relative-seed7101--p6-dev-001--adaptive4to16--argmin--r10--offline,E-relative-seed7101,0.06953218417293244,0.06953218417293244,0.20589006035261265,1.0
+predeclared E-relative-seed7101,offline-adaptive,p6-dev-002,E-relative-seed7101--p6-dev-002--adaptive4to16--argmin--r10--offline,E-relative-seed7101,0.07299471960461985,0.07299471960461985,0.21070692050234358,1.0
+predeclared E-relative-seed7101,offline-adaptive,p6-dev-003,E-relative-seed7101--p6-dev-003--adaptive4to16--argmin--r10--offline,E-relative-seed7101,0.05643107742022534,0.05643107742022534,0.20607103620022826,1.0
+predeclared E-relative-seed7101,offline-adaptive,p6-dev-004,E-relative-seed7101--p6-dev-004--adaptive4to16--argmin--r10--offline,E-relative-seed7101,0.0777733457518317,0.0777733457518317,0.20841352500392532,1.0
+predeclared E-relative-seed7101,offline-adaptive,p6-dev-005,E-relative-seed7101--p6-dev-005--adaptive4to16--argmin--r10--offline,E-relative-seed7101,0.1061243981296243,0.1061243981296243,0.20612338199971417,1.0
+predeclared E-relative-seed7101,offline-smooth,p6-dev-000,E-relative-seed7101--p6-dev-000--S16--near-best-smooth--r10--offline,E-relative-seed7101,0.0766344145246106,0.07921971607311765,0.13207494214548204,1.0
+predeclared E-relative-seed7101,offline-smooth,p6-dev-001,E-relative-seed7101--p6-dev-001--S16--near-best-smooth--r10--offline,E-relative-seed7101,0.06849948630384152,0.06953218417293244,0.12398232505183841,1.0
+predeclared E-relative-seed7101,offline-smooth,p6-dev-002,E-relative-seed7101--p6-dev-002--S16--near-best-smooth--r10--offline,E-relative-seed7101,0.07131326167114684,0.07299471960461985,0.12715687754680402,1.0
+predeclared E-relative-seed7101,offline-smooth,p6-dev-003,E-relative-seed7101--p6-dev-003--S16--near-best-smooth--r10--offline,E-relative-seed7101,0.04399330328159613,0.05643107742022534,0.1260313569524442,1.0
+predeclared E-relative-seed7101,offline-smooth,p6-dev-004,E-relative-seed7101--p6-dev-004--S16--near-best-smooth--r10--offline,E-relative-seed7101,0.07368409926261613,0.0777733457518317,0.12951980094621832,1.0
+predeclared E-relative-seed7101,offline-smooth,p6-dev-005,E-relative-seed7101--p6-dev-005--S16--near-best-smooth--r10--offline,E-relative-seed7101,0.09779161729534958,0.1061243981296243,0.12791123530223555,1.0
+predeclared E-relative-seed7101,offline-reuse20,p6-dev-000,E-relative-seed7101--p6-dev-000--S16--argmin--r20--offline,E-relative-seed7101,0.14487187551280167,0.07921971607311765,0.2030195209033991,1.0
+predeclared E-relative-seed7101,offline-reuse20,p6-dev-001,E-relative-seed7101--p6-dev-001--S16--argmin--r20--offline,E-relative-seed7101,0.12757836350411328,0.06953218417293244,0.19789504230029703,1.0
+predeclared E-relative-seed7101,offline-reuse20,p6-dev-002,E-relative-seed7101--p6-dev-002--S16--argmin--r20--offline,E-relative-seed7101,0.13019760271680372,0.07299471960461985,0.20111243374922197,1.0
+predeclared E-relative-seed7101,offline-reuse20,p6-dev-003,E-relative-seed7101--p6-dev-003--S16--argmin--r20--offline,E-relative-seed7101,0.11292967151464259,0.05643107742022534,0.20226597755026887,1.0
+predeclared E-relative-seed7101,offline-reuse20,p6-dev-004,E-relative-seed7101--p6-dev-004--S16--argmin--r20--offline,E-relative-seed7101,0.14318265224807708,0.0777733457518317,0.1997054829025728,1.0
+predeclared E-relative-seed7101,offline-reuse20,p6-dev-005,E-relative-seed7101--p6-dev-005--S16--argmin--r20--offline,E-relative-seed7101,0.18336196661822238,0.1061243981296243,0.17777681645129623,1.0
+predeclared E-relative-seed7101,delay-S4,p6-dev-000,E-relative-seed7101--p6-dev-000--S4--argmin--r10--measured_delay,E-relative-seed7101,928.94464768313,0.07921971607311765,0.19530020599995623,1.0
+predeclared E-relative-seed7101,delay-S4,p6-dev-001,E-relative-seed7101--p6-dev-001--S4--argmin--r10--measured_delay,E-relative-seed7101,989.3275315426163,0.06953218417293244,0.19809794060056446,1.0
+predeclared E-relative-seed7101,delay-S4,p6-dev-002,E-relative-seed7101--p6-dev-002--S4--argmin--r10--measured_delay,E-relative-seed7101,971.2378674934645,0.07299471960461985,0.18454294080293038,1.0
+predeclared E-relative-seed7101,delay-S4,p6-dev-003,E-relative-seed7101--p6-dev-003--S4--argmin--r10--measured_delay,E-relative-seed7101,970.8856966572357,0.05643107742022534,0.18463217379903651,1.0
+predeclared E-relative-seed7101,delay-S4,p6-dev-004,E-relative-seed7101--p6-dev-004--S4--argmin--r10--measured_delay,E-relative-seed7101,895.1527637519555,0.0777733457518317,0.20453433480251987,1.0
+predeclared E-relative-seed7101,delay-S4,p6-dev-005,E-relative-seed7101--p6-dev-005--S4--argmin--r10--measured_delay,E-relative-seed7101,939.4578559236646,0.1061243981296243,0.20156450189424505,1.0
+predeclared E-relative-seed7101,delay-S16,p6-dev-000,E-relative-seed7101--p6-dev-000--S16--argmin--r10--measured_delay,E-relative-seed7101,928.94464768313,0.07921971607311765,0.15957096249985625,1.0
+predeclared E-relative-seed7101,delay-S16,p6-dev-001,E-relative-seed7101--p6-dev-001--S16--argmin--r10--measured_delay,E-relative-seed7101,989.3275315426163,0.06953218417293244,0.1815424744985648,1.0
+predeclared E-relative-seed7101,delay-S16,p6-dev-002,E-relative-seed7101--p6-dev-002--S16--argmin--r10--measured_delay,E-relative-seed7101,971.2378674934645,0.07299471960461985,0.19736068235288257,1.0
+predeclared E-relative-seed7101,delay-S16,p6-dev-003,E-relative-seed7101--p6-dev-003--S16--argmin--r10--measured_delay,E-relative-seed7101,970.8856966572357,0.05643107742022534,0.18431230765090728,1.0
+predeclared E-relative-seed7101,delay-S16,p6-dev-004,E-relative-seed7101--p6-dev-004--S16--argmin--r10--measured_delay,E-relative-seed7101,895.1527637519555,0.0777733457518317,0.1553314427976146,1.0
+predeclared E-relative-seed7101,delay-S16,p6-dev-005,E-relative-seed7101--p6-dev-005--S16--argmin--r10--measured_delay,E-relative-seed7101,939.4578559236646,0.1061243981296243,0.16748039815356597,1.0
+predeclared E-relative-seed7101,delay-adaptive,p6-dev-000,E-relative-seed7101--p6-dev-000--adaptive4to16--argmin--r10--measured_delay,E-relative-seed7101,928.94464768313,0.07921971607311765,0.22452877999967313,1.0
+predeclared E-relative-seed7101,delay-adaptive,p6-dev-001,E-relative-seed7101--p6-dev-001--adaptive4to16--argmin--r10--measured_delay,E-relative-seed7101,989.3275315426163,0.06953218417293244,0.21904029724464635,1.0
+predeclared E-relative-seed7101,delay-adaptive,p6-dev-002,E-relative-seed7101--p6-dev-002--adaptive4to16--argmin--r10--measured_delay,E-relative-seed7101,971.2378674934645,0.07299471960461985,0.2519665168434585,1.0
+predeclared E-relative-seed7101,delay-adaptive,p6-dev-003,E-relative-seed7101--p6-dev-003--adaptive4to16--argmin--r10--measured_delay,E-relative-seed7101,970.8856966572357,0.05643107742022534,0.22135016085085224,1.0
+predeclared E-relative-seed7101,delay-adaptive,p6-dev-004,E-relative-seed7101--p6-dev-004--adaptive4to16--argmin--r10--measured_delay,E-relative-seed7101,895.1527637519555,0.0777733457518317,0.20166962800503824,1.0
+predeclared E-relative-seed7101,delay-adaptive,p6-dev-005,E-relative-seed7101--p6-dev-005--adaptive4to16--argmin--r10--measured_delay,E-relative-seed7101,939.4578559236646,0.1061243981296243,0.2049092117958935,1.0
+development-selected classic,offline-S4,p6-dev-000,classic-nominal--p6-dev-000--effectiveS1--argmin--r10--offline,classic-nominal,0.07749272426933136,0.07749272426933136,0.18599660214822505,1.0
+development-selected classic,offline-S4,p6-dev-001,classic-nominal--p6-dev-001--effectiveS1--argmin--r10--offline,classic-nominal,0.0697066156024132,0.0697066156024132,0.18537416210147056,1.0
+development-selected classic,offline-S4,p6-dev-002,classic-nominal--p6-dev-002--effectiveS1--argmin--r10--offline,classic-nominal,0.07295957492236126,0.07295957492236126,0.18711372139950982,1.0
+development-selected classic,offline-S4,p6-dev-003,classic-nominal--p6-dev-003--effectiveS1--argmin--r10--offline,classic-nominal,0.056688206269001395,0.056688206269001395,0.1862612035976781,0.99
+development-selected classic,offline-S4,p6-dev-004,classic-nominal--p6-dev-004--effectiveS1--argmin--r10--offline,classic-nominal,0.0775641466069957,0.0775641466069957,0.18540636020170495,1.0
+development-selected classic,offline-S4,p6-dev-005,classic-nominal--p6-dev-005--effectiveS1--argmin--r10--offline,classic-nominal,0.10369070957018807,0.10369070957018807,0.18437453459864628,0.99
+development-selected classic,offline-adaptive,p6-dev-000,classic-nominal--p6-dev-000--effectiveS1--argmin--r10--offline,classic-nominal,0.07749272426933136,0.07749272426933136,0.18599660214822505,1.0
+development-selected classic,offline-adaptive,p6-dev-001,classic-nominal--p6-dev-001--effectiveS1--argmin--r10--offline,classic-nominal,0.0697066156024132,0.0697066156024132,0.18537416210147056,1.0
+development-selected classic,offline-adaptive,p6-dev-002,classic-nominal--p6-dev-002--effectiveS1--argmin--r10--offline,classic-nominal,0.07295957492236126,0.07295957492236126,0.18711372139950982,1.0
+development-selected classic,offline-adaptive,p6-dev-003,classic-nominal--p6-dev-003--effectiveS1--argmin--r10--offline,classic-nominal,0.056688206269001395,0.056688206269001395,0.1862612035976781,0.99
+development-selected classic,offline-adaptive,p6-dev-004,classic-nominal--p6-dev-004--effectiveS1--argmin--r10--offline,classic-nominal,0.0775641466069957,0.0775641466069957,0.18540636020170495,1.0
+development-selected classic,offline-adaptive,p6-dev-005,classic-nominal--p6-dev-005--effectiveS1--argmin--r10--offline,classic-nominal,0.10369070957018807,0.10369070957018807,0.18437453459864628,0.99
+development-selected classic,offline-smooth,p6-dev-000,classic-nominal--p6-dev-000--effectiveS1--near-best-smooth--r10--offline,classic-nominal,0.06721589296556885,0.07749272426933136,0.19207296989879977,1.0
+development-selected classic,offline-smooth,p6-dev-001,classic-nominal--p6-dev-001--effectiveS1--near-best-smooth--r10--offline,classic-nominal,0.05975532199880926,0.0697066156024132,0.20409070459827489,1.0
+development-selected classic,offline-smooth,p6-dev-002,classic-nominal--p6-dev-002--effectiveS1--near-best-smooth--r10--offline,classic-nominal,0.06297332197516026,0.07295957492236126,0.203140896556215,1.0
+development-selected classic,offline-smooth,p6-dev-003,classic-nominal--p6-dev-003--effectiveS1--near-best-smooth--r10--offline,classic-nominal,0.04399330328159613,0.056688206269001395,0.20430487299781816,1.0
+development-selected classic,offline-smooth,p6-dev-004,classic-nominal--p6-dev-004--effectiveS1--near-best-smooth--r10--offline,classic-nominal,0.06628960255130563,0.0775641466069957,0.2081921781955316,1.0
+development-selected classic,offline-smooth,p6-dev-005,classic-nominal--p6-dev-005--effectiveS1--near-best-smooth--r10--offline,classic-nominal,0.09776390561126949,0.10369070957018807,0.2042372975003673,1.0
+development-selected classic,offline-reuse20,p6-dev-000,classic-nominal--p6-dev-000--effectiveS1--argmin--r20--offline,classic-nominal,0.13612935963777587,0.07749272426933136,0.2029156149514165,1.0
+development-selected classic,offline-reuse20,p6-dev-001,classic-nominal--p6-dev-001--effectiveS1--argmin--r20--offline,classic-nominal,0.12417422109067983,0.0697066156024132,0.20598315420174912,1.0
+development-selected classic,offline-reuse20,p6-dev-002,classic-nominal--p6-dev-002--effectiveS1--argmin--r20--offline,classic-nominal,0.13019760271680372,0.07295957492236126,0.20490458225067412,1.0
+development-selected classic,offline-reuse20,p6-dev-003,classic-nominal--p6-dev-003--effectiveS1--argmin--r20--offline,classic-nominal,0.11292967151464259,0.056688206269001395,0.20367499590211083,1.0
+development-selected classic,offline-reuse20,p6-dev-004,classic-nominal--p6-dev-004--effectiveS1--argmin--r20--offline,classic-nominal,0.14318265224807708,0.0775641466069957,0.20290152140369172,1.0
+development-selected classic,offline-reuse20,p6-dev-005,classic-nominal--p6-dev-005--effectiveS1--argmin--r20--offline,classic-nominal,0.18205891985172715,0.10369070957018807,0.20566735365136993,1.0
+development-selected classic,delay-S4,p6-dev-000,classic-nominal--p6-dev-000--effectiveS1--argmin--r10--measured_delay,classic-nominal,928.94464768313,0.07749272426933136,0.2034726819500065,1.0
+development-selected classic,delay-S4,p6-dev-001,classic-nominal--p6-dev-001--effectiveS1--argmin--r10--measured_delay,classic-nominal,989.3275315426163,0.0697066156024132,0.1892117028997745,1.0
+development-selected classic,delay-S4,p6-dev-002,classic-nominal--p6-dev-002--effectiveS1--argmin--r10--measured_delay,classic-nominal,971.2378674934645,0.07295957492236126,0.18294810520346796,1.0
+development-selected classic,delay-S4,p6-dev-003,classic-nominal--p6-dev-003--effectiveS1--argmin--r10--measured_delay,classic-nominal,905.4131110601455,0.056688206269001395,0.18151901519740926,0.9230769230769231
+development-selected classic,delay-S4,p6-dev-004,classic-nominal--p6-dev-004--effectiveS1--argmin--r10--measured_delay,classic-nominal,895.1527637519555,0.0775641466069957,0.20985244039984535,1.0
+development-selected classic,delay-S4,p6-dev-005,classic-nominal--p6-dev-005--effectiveS1--argmin--r10--measured_delay,classic-nominal,939.4578559236646,0.10369070957018807,0.19954613669906393,1.0
+development-selected classic,delay-S16,p6-dev-000,classic-nominal--p6-dev-000--effectiveS1--argmin--r10--measured_delay,classic-nominal,928.94464768313,0.07749272426933136,0.2034726819500065,1.0
+development-selected classic,delay-S16,p6-dev-001,classic-nominal--p6-dev-001--effectiveS1--argmin--r10--measured_delay,classic-nominal,989.3275315426163,0.0697066156024132,0.1892117028997745,1.0
+development-selected classic,delay-S16,p6-dev-002,classic-nominal--p6-dev-002--effectiveS1--argmin--r10--measured_delay,classic-nominal,971.2378674934645,0.07295957492236126,0.18294810520346796,1.0
+development-selected classic,delay-S16,p6-dev-003,classic-nominal--p6-dev-003--effectiveS1--argmin--r10--measured_delay,classic-nominal,905.4131110601455,0.056688206269001395,0.18151901519740926,0.9230769230769231
+development-selected classic,delay-S16,p6-dev-004,classic-nominal--p6-dev-004--effectiveS1--argmin--r10--measured_delay,classic-nominal,895.1527637519555,0.0775641466069957,0.20985244039984535,1.0
+development-selected classic,delay-S16,p6-dev-005,classic-nominal--p6-dev-005--effectiveS1--argmin--r10--measured_delay,classic-nominal,939.4578559236646,0.10369070957018807,0.19954613669906393,1.0
+development-selected classic,delay-adaptive,p6-dev-000,classic-nominal--p6-dev-000--effectiveS1--argmin--r10--measured_delay,classic-nominal,928.94464768313,0.07749272426933136,0.2034726819500065,1.0
+development-selected classic,delay-adaptive,p6-dev-001,classic-nominal--p6-dev-001--effectiveS1--argmin--r10--measured_delay,classic-nominal,989.3275315426163,0.0697066156024132,0.1892117028997745,1.0
+development-selected classic,delay-adaptive,p6-dev-002,classic-nominal--p6-dev-002--effectiveS1--argmin--r10--measured_delay,classic-nominal,971.2378674934645,0.07295957492236126,0.18294810520346796,1.0
+development-selected classic,delay-adaptive,p6-dev-003,classic-nominal--p6-dev-003--effectiveS1--argmin--r10--measured_delay,classic-nominal,905.4131110601455,0.056688206269001395,0.18151901519740926,0.9230769230769231
+development-selected classic,delay-adaptive,p6-dev-004,classic-nominal--p6-dev-004--effectiveS1--argmin--r10--measured_delay,classic-nominal,895.1527637519555,0.0775641466069957,0.20985244039984535,1.0
+development-selected classic,delay-adaptive,p6-dev-005,classic-nominal--p6-dev-005--effectiveS1--argmin--r10--measured_delay,classic-nominal,939.4578559236646,0.10369070957018807,0.19954613669906393,1.0
+nominal,offline-S4,p6-dev-000,classic-nominal--p6-dev-000--effectiveS1--argmin--r10--offline,classic-nominal,0.07749272426933136,0.07749272426933136,0.18599660214822505,1.0
+nominal,offline-S4,p6-dev-001,classic-nominal--p6-dev-001--effectiveS1--argmin--r10--offline,classic-nominal,0.0697066156024132,0.0697066156024132,0.18537416210147056,1.0
+nominal,offline-S4,p6-dev-002,classic-nominal--p6-dev-002--effectiveS1--argmin--r10--offline,classic-nominal,0.07295957492236126,0.07295957492236126,0.18711372139950982,1.0
+nominal,offline-S4,p6-dev-003,classic-nominal--p6-dev-003--effectiveS1--argmin--r10--offline,classic-nominal,0.056688206269001395,0.056688206269001395,0.1862612035976781,0.99
+nominal,offline-S4,p6-dev-004,classic-nominal--p6-dev-004--effectiveS1--argmin--r10--offline,classic-nominal,0.0775641466069957,0.0775641466069957,0.18540636020170495,1.0
+nominal,offline-S4,p6-dev-005,classic-nominal--p6-dev-005--effectiveS1--argmin--r10--offline,classic-nominal,0.10369070957018807,0.10369070957018807,0.18437453459864628,0.99
+nominal,offline-adaptive,p6-dev-000,classic-nominal--p6-dev-000--effectiveS1--argmin--r10--offline,classic-nominal,0.07749272426933136,0.07749272426933136,0.18599660214822505,1.0
+nominal,offline-adaptive,p6-dev-001,classic-nominal--p6-dev-001--effectiveS1--argmin--r10--offline,classic-nominal,0.0697066156024132,0.0697066156024132,0.18537416210147056,1.0
+nominal,offline-adaptive,p6-dev-002,classic-nominal--p6-dev-002--effectiveS1--argmin--r10--offline,classic-nominal,0.07295957492236126,0.07295957492236126,0.18711372139950982,1.0
+nominal,offline-adaptive,p6-dev-003,classic-nominal--p6-dev-003--effectiveS1--argmin--r10--offline,classic-nominal,0.056688206269001395,0.056688206269001395,0.1862612035976781,0.99
+nominal,offline-adaptive,p6-dev-004,classic-nominal--p6-dev-004--effectiveS1--argmin--r10--offline,classic-nominal,0.0775641466069957,0.0775641466069957,0.18540636020170495,1.0
+nominal,offline-adaptive,p6-dev-005,classic-nominal--p6-dev-005--effectiveS1--argmin--r10--offline,classic-nominal,0.10369070957018807,0.10369070957018807,0.18437453459864628,0.99
+nominal,offline-smooth,p6-dev-000,classic-nominal--p6-dev-000--effectiveS1--near-best-smooth--r10--offline,classic-nominal,0.06721589296556885,0.07749272426933136,0.19207296989879977,1.0
+nominal,offline-smooth,p6-dev-001,classic-nominal--p6-dev-001--effectiveS1--near-best-smooth--r10--offline,classic-nominal,0.05975532199880926,0.0697066156024132,0.20409070459827489,1.0
+nominal,offline-smooth,p6-dev-002,classic-nominal--p6-dev-002--effectiveS1--near-best-smooth--r10--offline,classic-nominal,0.06297332197516026,0.07295957492236126,0.203140896556215,1.0
+nominal,offline-smooth,p6-dev-003,classic-nominal--p6-dev-003--effectiveS1--near-best-smooth--r10--offline,classic-nominal,0.04399330328159613,0.056688206269001395,0.20430487299781816,1.0
+nominal,offline-smooth,p6-dev-004,classic-nominal--p6-dev-004--effectiveS1--near-best-smooth--r10--offline,classic-nominal,0.06628960255130563,0.0775641466069957,0.2081921781955316,1.0
+nominal,offline-smooth,p6-dev-005,classic-nominal--p6-dev-005--effectiveS1--near-best-smooth--r10--offline,classic-nominal,0.09776390561126949,0.10369070957018807,0.2042372975003673,1.0
+nominal,offline-reuse20,p6-dev-000,classic-nominal--p6-dev-000--effectiveS1--argmin--r20--offline,classic-nominal,0.13612935963777587,0.07749272426933136,0.2029156149514165,1.0
+nominal,offline-reuse20,p6-dev-001,classic-nominal--p6-dev-001--effectiveS1--argmin--r20--offline,classic-nominal,0.12417422109067983,0.0697066156024132,0.20598315420174912,1.0
+nominal,offline-reuse20,p6-dev-002,classic-nominal--p6-dev-002--effectiveS1--argmin--r20--offline,classic-nominal,0.13019760271680372,0.07295957492236126,0.20490458225067412,1.0
+nominal,offline-reuse20,p6-dev-003,classic-nominal--p6-dev-003--effectiveS1--argmin--r20--offline,classic-nominal,0.11292967151464259,0.056688206269001395,0.20367499590211083,1.0
+nominal,offline-reuse20,p6-dev-004,classic-nominal--p6-dev-004--effectiveS1--argmin--r20--offline,classic-nominal,0.14318265224807708,0.0775641466069957,0.20290152140369172,1.0
+nominal,offline-reuse20,p6-dev-005,classic-nominal--p6-dev-005--effectiveS1--argmin--r20--offline,classic-nominal,0.18205891985172715,0.10369070957018807,0.20566735365136993,1.0
+nominal,delay-S4,p6-dev-000,classic-nominal--p6-dev-000--effectiveS1--argmin--r10--measured_delay,classic-nominal,928.94464768313,0.07749272426933136,0.2034726819500065,1.0
+nominal,delay-S4,p6-dev-001,classic-nominal--p6-dev-001--effectiveS1--argmin--r10--measured_delay,classic-nominal,989.3275315426163,0.0697066156024132,0.1892117028997745,1.0
+nominal,delay-S4,p6-dev-002,classic-nominal--p6-dev-002--effectiveS1--argmin--r10--measured_delay,classic-nominal,971.2378674934645,0.07295957492236126,0.18294810520346796,1.0
+nominal,delay-S4,p6-dev-003,classic-nominal--p6-dev-003--effectiveS1--argmin--r10--measured_delay,classic-nominal,905.4131110601455,0.056688206269001395,0.18151901519740926,0.9230769230769231
+nominal,delay-S4,p6-dev-004,classic-nominal--p6-dev-004--effectiveS1--argmin--r10--measured_delay,classic-nominal,895.1527637519555,0.0775641466069957,0.20985244039984535,1.0
+nominal,delay-S4,p6-dev-005,classic-nominal--p6-dev-005--effectiveS1--argmin--r10--measured_delay,classic-nominal,939.4578559236646,0.10369070957018807,0.19954613669906393,1.0
+nominal,delay-S16,p6-dev-000,classic-nominal--p6-dev-000--effectiveS1--argmin--r10--measured_delay,classic-nominal,928.94464768313,0.07749272426933136,0.2034726819500065,1.0
+nominal,delay-S16,p6-dev-001,classic-nominal--p6-dev-001--effectiveS1--argmin--r10--measured_delay,classic-nominal,989.3275315426163,0.0697066156024132,0.1892117028997745,1.0
+nominal,delay-S16,p6-dev-002,classic-nominal--p6-dev-002--effectiveS1--argmin--r10--measured_delay,classic-nominal,971.2378674934645,0.07295957492236126,0.18294810520346796,1.0
+nominal,delay-S16,p6-dev-003,classic-nominal--p6-dev-003--effectiveS1--argmin--r10--measured_delay,classic-nominal,905.4131110601455,0.056688206269001395,0.18151901519740926,0.9230769230769231
+nominal,delay-S16,p6-dev-004,classic-nominal--p6-dev-004--effectiveS1--argmin--r10--measured_delay,classic-nominal,895.1527637519555,0.0775641466069957,0.20985244039984535,1.0
+nominal,delay-S16,p6-dev-005,classic-nominal--p6-dev-005--effectiveS1--argmin--r10--measured_delay,classic-nominal,939.4578559236646,0.10369070957018807,0.19954613669906393,1.0
+nominal,delay-adaptive,p6-dev-000,classic-nominal--p6-dev-000--effectiveS1--argmin--r10--measured_delay,classic-nominal,928.94464768313,0.07749272426933136,0.2034726819500065,1.0
+nominal,delay-adaptive,p6-dev-001,classic-nominal--p6-dev-001--effectiveS1--argmin--r10--measured_delay,classic-nominal,989.3275315426163,0.0697066156024132,0.1892117028997745,1.0
+nominal,delay-adaptive,p6-dev-002,classic-nominal--p6-dev-002--effectiveS1--argmin--r10--measured_delay,classic-nominal,971.2378674934645,0.07295957492236126,0.18294810520346796,1.0
+nominal,delay-adaptive,p6-dev-003,classic-nominal--p6-dev-003--effectiveS1--argmin--r10--measured_delay,classic-nominal,905.4131110601455,0.056688206269001395,0.18151901519740926,0.9230769230769231
+nominal,delay-adaptive,p6-dev-004,classic-nominal--p6-dev-004--effectiveS1--argmin--r10--measured_delay,classic-nominal,895.1527637519555,0.0775641466069957,0.20985244039984535,1.0
+nominal,delay-adaptive,p6-dev-005,classic-nominal--p6-dev-005--effectiveS1--argmin--r10--measured_delay,classic-nominal,939.4578559236646,0.10369070957018807,0.19954613669906393,1.0

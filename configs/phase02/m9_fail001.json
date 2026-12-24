@@ -1,0 +1,17 @@
+{
+  "certificates": "nonnegative dual, finite original input-box correction of C.Ty residual, longdouble margin>1e-10*(1+absolute product scale); unresolved if not certified; LP status alone insufficient",
+  "diagnostics": "posthoc stored-fit/truthloss; all192first2 zero-nettorque plus72first10 actualRPM substep algebraic recurrences. d=float32.04 source-guided, no getDynamicsInfo or direct clientID measurement",
+  "lp_options": {
+    "dual_feasibility_tolerance": 1e-09,
+    "primal_feasibility_tolerance": 1e-09,
+    "time_limit": 10.0
+  },
+  "numerical_revision": "audit2 same LP options/original gate; retain full solver success candidate failing original equations, separately check exact algebraic replay of its issued actions; only validated original witness proves feasibility. No new controller or simulation. Condensed independent witness may prove feasibility while full candidate rejected.",
+  "scope": "0new environment constructions/steps/closedloops/training; only algebraic frozenconfigure on object.__new__ with savedmodel attrs; no controller/source/result changes, no tuning, no install/push/Mac",
+  "selection": "all583 rejected calls in all60causal+12pressure, plusk0/pre-rejection accepted/trigger/activate/deadline; focus20nonclean; no cherry-picking of LP outcomes",
+  "target_modes": [
+    "causal50",
+    "overrun41"
+  ],
+  "transcription": "12augmented state,40horizon,80free issuedvariables;972 inequalities vs572fullvariables+492equalities; original boxes/tol1e-8, original witness gate1e-7; no motor box/cost"
+}

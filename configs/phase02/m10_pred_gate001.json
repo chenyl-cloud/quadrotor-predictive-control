@@ -1,0 +1,57 @@
+{
+  "declared_domain": "Whole observed trajectory prefix through target is strictly before original first state-box violation. Full/outside/missing rows retained. Descriptive applicability slice, not online certified domain.",
+  "estimator": {
+    "energy_min": 1e-12,
+    "grid_points": 51,
+    "max_fit_invocations": 300,
+    "max_objectives_each": 128,
+    "min_prefix": 3,
+    "near_grid_tolerance": "max(1e-12,1e-3*min_grid_loss)",
+    "profile_spread_min": 1e-12,
+    "tau_bounds_s": [
+      0,
+      0.1
+    ],
+    "unique_or_confident_claim": false,
+    "weak_near_grid_width_s": 0.004
+  },
+  "horizons": [
+    1,
+    2,
+    3,
+    10,
+    40
+  ],
+  "independence": "Six3initials x2fixedtau basic combinations; scenarios/guard conditions are dependent repeats. No IID intervals.",
+  "input_contract": "All methods same x[k], public x[:k+1]/actual applied q[:k], known reset RPM, real pending FIFO and same recorded future issued physical commands. Oracle alone receives true tau. Future states scoring only.",
+  "methods": [
+    "nominal",
+    "causal_public",
+    "oracle_public_tau"
+  ],
+  "missing": "Every36*8*5 planned row retained with unavailable_origin or short_future, no replacement.",
+  "no_control_optimization": true,
+  "no_new_confirmation": true,
+  "no_new_simulation": true,
+  "no_training": true,
+  "origins": [
+    0,
+    3,
+    5,
+    10,
+    13,
+    25,
+    50,
+    100
+  ],
+  "primary_ratio": 0.01,
+  "prior_data_knowledge": "Original trajectories, latest g1 errors and on-grid exact fits have already been inspected in prior modules. New three-way scores not computed before this freeze. This is development, not blinded preregistration.",
+  "secondary_method": "legacy_deployed",
+  "sensitivity_ratios": [
+    0.005,
+    0.01,
+    0.02
+  ],
+  "temporal_contract": "Current-prefix offline point estimate can be recomputed at origin. Old first10/50ms/k13 remains legacy separately, not imposed as physics information delay.",
+  "threshold_basis": "Per-coordinate original state-box half-range times ratio; engineering screening convention only. Not an application tolerance, safety margin, independent confirmation or data-derived bound."
+}

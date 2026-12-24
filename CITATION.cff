@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "Please cite the software version and the evidence bundle used in your analysis."
+title: "Quadrotor Predictive Control: Action-Conditioned Dynamics Prediction and Closed-Loop Evaluation"
+type: software
+authors:
+  - name: "chenyl-cloud"
+version: 1.0.0
+date-released: 2026-12-24
+license: MIT
+repository-code: "https://github.com/chenyl-cloud/quadrotor-predictive-control"
+url: "https://github.com/chenyl-cloud/quadrotor-predictive-control/releases/tag/v1.0.0"
+abstract: "Quadrotor simulation software and evidence for action-conditioned prediction under actuation delay, motor uncertainty and wind, and for short-horizon wind forecasting with feedback in two simulators."

@@ -1,0 +1,239 @@
+{
+  "action_ood_amplitude_hover_fraction": 0.04,
+  "ar_orders": [
+    1,
+    2,
+    4
+  ],
+  "ar_ridge_candidates": [
+    1e-06,
+    0.001,
+    0.1
+  ],
+  "candidate_names": [
+    "center",
+    "+collective",
+    "-collective",
+    "+roll",
+    "-roll",
+    "+pitch",
+    "-pitch",
+    "+yaw",
+    "-yaw"
+  ],
+  "closed_loop": {
+    "configs": 5,
+    "development_max_conditions": 6,
+    "max_integration_repair_rounds": 2,
+    "prefix_steps": 100,
+    "replan_steps": 10,
+    "scored_steps": 1000,
+    "test_conditions": 24
+  },
+  "cost": {
+    "action_difference_weight": 0.01,
+    "action_scale_rads": 89.42752713060813,
+    "all_candidates_invalid": "terminate common episode; fixed-horizon failure score",
+    "failure_boundary": {
+      "body_rate_max_rads": 30.0,
+      "speed_max_ms": 10.0,
+      "tracking_distance_max_m": 3.0,
+      "z_min": 0.0
+    },
+    "failure_remaining_step_cost": 100.0,
+    "integrated_with_dt": true,
+    "invalid_candidate": "positive infinity",
+    "per_step_cap": 100.0,
+    "position_scale_m": 0.25,
+    "position_weight": 1.0,
+    "terminal_position_weight": 0.1,
+    "termination_penalty": 100.0,
+    "velocity_scale_ms": 0.5,
+    "velocity_weight": 0.1
+  },
+  "cost_numerical_tolerance": 0.0001,
+  "dt": 0.01,
+  "horizon_steps": 50,
+  "id_amplitude_hover_fraction": 0.02,
+  "max_substep_refinements": 2,
+  "physics_dtype": "float64",
+  "pilot_rounds": 2,
+  "plant_integration": "precision-audited batched RK4",
+  "position_numerical_tolerance_m": 0.0001,
+  "pulse_steps": 10,
+  "reference": {
+    "coverage_seconds": 11.5,
+    "id": "x=.5sin(.7t),y=.5sin(.9t),z=1,yaw=0",
+    "trajectory_ood": "x=.5sin(.8t),y=.5cos(.8t),z=1,yaw=0"
+  },
+  "reference_integration": {
+    "atol": 1e-12,
+    "max_step": 0.001,
+    "method": "upstream RK45",
+    "rtol": 1e-10
+  },
+  "residual": {
+    "components": "world acceleration3 + body angular acceleration3",
+    "feature_time": "relative horizon time only; no absolute episode time",
+    "history": "(x[j],u[j],e[j+1]), j<=k-1; e from completed transition",
+    "injection": "add once to zero-wind derivative before integration",
+    "known_motor_dynamics": true,
+    "latent_fixed_during_forecast": true
+  },
+  "rotation_numerical_tolerance_rad": 0.0001,
+  "selection": {
+    "closed_loop_learning_seeds": "all3 of selected architecture",
+    "primary": "dev episode-equal mean .5s endpoint position error",
+    "relative_tie": 0.01,
+    "tie_break": [
+      "parameter_count",
+      "CPU end-to-end time"
+    ],
+    "training_seed_reduction": "mean all3"
+  },
+  "source_commit": "40b09697a6a1596d404a67f459941d46a39eedd3",
+  "substeps": 1,
+  "test_seal": "manifest only until B/C/D/E+method freeze, no test arrays",
+  "tie_epsilon": 0.001,
+  "training": {
+    "architectures": [
+      "instant_mlp",
+      "history_mlp",
+      "gru"
+    ],
+    "batch_candidates": [
+      32,
+      64
+    ],
+    "early_stop_dev_checks": 15,
+    "formal_runs": 21,
+    "gru_layers": 1,
+    "history_steps": [
+      1,
+      20,
+      100
+    ],
+    "learning_rate": 0.001,
+    "loss_horizons_steps": [
+      10,
+      20,
+      50
+    ],
+    "max_debug_runs": 2,
+    "max_epochs_base": 100,
+    "nested_data_episodes": [
+      30,
+      60,
+      120
+    ],
+    "normalization": "train-subset only, explicit variance floor",
+    "normalization_floor": 1e-06,
+    "optimizer": "Adam",
+    "parameter_limit": 100000,
+    "seeds": [
+      7101,
+      7102,
+      7103
+    ],
+    "width": 64
+  },
+  "version": "p5-a-v1.1",
+  "warmup_seconds": 20.0,
+  "wind_clipping": "NONE; no per-episode normalization",
+  "wind_name": "fixed RotorPy uniform-innovation Dryden implementation",
+  "wind_parameters": [
+    {
+      "acf_e_fold_seconds": 0.21,
+      "altitude": 0.02,
+      "half_rms": [
+        0.5004730598880645,
+        0.5126955472103919
+      ],
+      "mean": 0.019475322431215757,
+      "peak_abs": 2.091107146149185,
+      "rms": 0.5066211640876669,
+      "sigma": 15.680696098269149,
+      "std": 0.5062466945252511,
+      "target_rms": 0.5,
+      "target_tau": 0.25
+    },
+    {
+      "acf_e_fold_seconds": 0.21,
+      "altitude": 0.02,
+      "half_rms": [
+        1.007687328831043,
+        1.0066694274277892
+      ],
+      "mean": -0.00012949507732711255,
+      "peak_abs": 4.099927969306642,
+      "rms": 1.007178506721732,
+      "sigma": 31.361392196538297,
+      "std": 1.0071784983970036,
+      "target_rms": 1.0,
+      "target_tau": 0.25
+    },
+    {
+      "acf_e_fold_seconds": 0.43,
+      "altitude": 0.04,
+      "half_rms": [
+        0.5000544913546455,
+        0.4979156061881865
+      ],
+      "mean": -0.02015788741885291,
+      "peak_abs": 2.2580326116669167,
+      "rms": 0.49898619480387557,
+      "sigma": 15.499231118574807,
+      "std": 0.49857886254800265,
+      "target_rms": 0.5,
+      "target_tau": 0.5
+    },
+    {
+      "acf_e_fold_seconds": 0.41000000000000003,
+      "altitude": 0.04,
+      "half_rms": [
+        1.0346887959681856,
+        0.9828693774808132
+      ],
+      "mean": -0.02366593185751075,
+      "peak_abs": 3.8834754981523156,
+      "rms": 1.0091117672714986,
+      "sigma": 30.998462237149614,
+      "std": 1.00883421954012,
+      "target_rms": 1.0,
+      "target_tau": 0.5
+    },
+    {
+      "acf_e_fold_seconds": 0.76,
+      "altitude": 0.08,
+      "half_rms": [
+        0.47386400813213425,
+        0.4806727132611908
+      ],
+      "mean": -0.013346448068067155,
+      "peak_abs": 1.9140526082679865,
+      "rms": 0.4772805021561882,
+      "sigma": 14.764124120974603,
+      "std": 0.4770938587557269,
+      "target_rms": 0.5,
+      "target_tau": 1.0
+    },
+    {
+      "acf_e_fold_seconds": 0.73,
+      "altitude": 0.08,
+      "half_rms": [
+        0.9140207847058445,
+        0.9567575235057739
+      ],
+      "mean": -0.0006412235582395442,
+      "peak_abs": 3.9685163641392034,
+      "rms": 0.935633195664623,
+      "sigma": 29.528248241949207,
+      "std": 0.9356329759376499,
+      "target_rms": 1.0,
+      "target_tau": 1.0
+    }
+  ],
+  "wind_seconds": 11.5,
+  "wind_source_sha256": "07f812dafd6f999247cd3f9ce8d67b633665c2a2b7ecded979b6c2c842353433",
+  "wind_tau_definition": "first centered sample ACF <= exp(-1), dt .01"
+}

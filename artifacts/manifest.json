@@ -1,0 +1,106 @@
+{
+  "assets": [
+    {
+      "bytes": 38462939,
+      "filename": "delay-and-motors-v1.0.0.tar.gz",
+      "files": 516,
+      "id": "delay-and-motors",
+      "index_sha256": "6bfaf95ced6354f9f2a6fd5160f16201daa909d76d1e62de5d7415b0c6bcdbc8",
+      "license": "CC-BY-4.0",
+      "purpose": "Delay and actuator trajectories, model predictions and resampling indices",
+      "sha256": "fca09c89cd38c72d11cc8101c6c2483f5e201ad53820b578f8ae82dbbb12c245",
+      "url": "https://github.com/chenyl-cloud/quadrotor-predictive-control/releases/download/v1.0.0/delay-and-motors-v1.0.0.tar.gz"
+    },
+    {
+      "bytes": 18882634,
+      "filename": "prediction-weights-v1.0.0.tar.gz",
+      "files": 39,
+      "id": "prediction-weights",
+      "index_sha256": "f05a5b0453832d42e235003a9185cdebc87686c8be9ce289ed7caf004e791308",
+      "license": "MIT",
+      "purpose": "Selected delay and spatial models, including ablations and the trained-only direct scorer, tensors only",
+      "sha256": "7eb93b128af9ed7fcf1557792341ac7a5e8cb2217d2303f3ad133856e77985d2",
+      "url": "https://github.com/chenyl-cloud/quadrotor-predictive-control/releases/download/v1.0.0/prediction-weights-v1.0.0.tar.gz"
+    },
+    {
+      "bytes": 163928564,
+      "filename": "spatial-i-v1.0.0.tar.gz",
+      "files": 624,
+      "id": "spatial-i",
+      "index_sha256": "af65b6f3f0fa1681572ec0cb2cde2d2b3a5e29d4dfdca084532f07e11b8ef789",
+      "license": "CC-BY-4.0",
+      "purpose": "Spatial wind test set I, 120 offline input fields and 504 control episodes",
+      "sha256": "ff2de02787e7dfc41e186bb3bdcc45d298b64612f8342494bc392b91944d46b5",
+      "url": "https://github.com/chenyl-cloud/quadrotor-predictive-control/releases/download/v1.0.0/spatial-i-v1.0.0.tar.gz"
+    },
+    {
+      "bytes": 271780085,
+      "filename": "spatial-ii-v1.0.0.tar.gz",
+      "files": 1032,
+      "id": "spatial-ii",
+      "index_sha256": "6e1b4eca25a9902347f72c5e761dce3adc2a4d5deb559804296990d313a7d648",
+      "license": "CC-BY-4.0",
+      "purpose": "Spatial wind test set II, 120 offline input fields and 912 control episodes",
+      "sha256": "ad5332b80c3458005f2af3e26d7de069bfae8f4d38dd3711feceb24a36980583",
+      "url": "https://github.com/chenyl-cloud/quadrotor-predictive-control/releases/download/v1.0.0/spatial-ii-v1.0.0.tar.gz"
+    },
+    {
+      "bytes": 89457375,
+      "filename": "temporal-control-v1.0.0.tar.gz",
+      "files": 280,
+      "id": "temporal-control",
+      "index_sha256": "f4e96cf5ad2795b4bc12475bef21a75925c4349b3103e628f1b8a671d0dbb310",
+      "license": "CC-BY-4.0",
+      "purpose": "Temporal wind, 80 prediction fields and 120 closed-loop trajectories",
+      "sha256": "38233ef58ed9f76d75f2e4fba0936185ac16679d8ee6779bf5feabbceb9db5de",
+      "url": "https://github.com/chenyl-cloud/quadrotor-predictive-control/releases/download/v1.0.0/temporal-control-v1.0.0.tar.gz"
+    },
+    {
+      "bytes": 4864634,
+      "filename": "temporal-models-v1.0.0.tar.gz",
+      "files": 21,
+      "id": "temporal-models",
+      "index_sha256": "0062a16bf151c2b53b8af77d419e38ab853f31d9d5e06e0400eb47cc61605b29",
+      "license": "MIT",
+      "purpose": "Inference weights for 21 temporal wind models, with normalization buffers",
+      "sha256": "552c06a017445c563da610aebc028c4f11228da35102e30e40a8c5d6edc31b7f",
+      "url": "https://github.com/chenyl-cloud/quadrotor-predictive-control/releases/download/v1.0.0/temporal-models-v1.0.0.tar.gz"
+    },
+    {
+      "bytes": 92539072,
+      "filename": "uncertainty-and-periodic-v1.0.0.tar.gz",
+      "files": 1104,
+      "id": "uncertainty-and-periodic",
+      "index_sha256": "311daf96e800d7b1ed8c44175ee03de910c063562cc69fb5a3739031f5943a97",
+      "license": "CC-BY-4.0",
+      "purpose": "Evaluation branches under motor uncertainty and periodic wind",
+      "sha256": "7496f5dfcdea742ba32006a5fcadd984e83a020cb13d083b06629fd7391ce94d",
+      "url": "https://github.com/chenyl-cloud/quadrotor-predictive-control/releases/download/v1.0.0/uncertainty-and-periodic-v1.0.0.tar.gz"
+    },
+    {
+      "bytes": 177060120,
+      "filename": "wind-crazyflow-v1.0.0.tar.gz",
+      "files": 240,
+      "id": "wind-crazyflow",
+      "index_sha256": "afb6ce452402c66a1ffd8cb4ecf0d5bdd02dc14207fe531fae2103d793e7734e",
+      "license": "CC-BY-4.0",
+      "purpose": "Crazyflow simulation, 48 wind fields and 192 trajectories",
+      "sha256": "21b0f431b4704100b3c3f42f40f350b5373a4bf9d7d9f1ce47f0525c2b3a6f90",
+      "url": "https://github.com/chenyl-cloud/quadrotor-predictive-control/releases/download/v1.0.0/wind-crazyflow-v1.0.0.tar.gz"
+    },
+    {
+      "bytes": 437269113,
+      "filename": "wind-rotorpy-v1.0.0.tar.gz",
+      "files": 1440,
+      "id": "wind-rotorpy",
+      "index_sha256": "53823194e0bf5d5425f598cf18dbbad27b51b1d4faba39b18ad653147219b3ce",
+      "license": "CC-BY-4.0",
+      "purpose": "RotorPy-derived simulation, 48 wind fields and 1,344 trajectories",
+      "sha256": "9fd0f795ebc73a9ff006719db9438d589c6f884ac688ea0f7fb0cedd917276f1",
+      "url": "https://github.com/chenyl-cloud/quadrotor-predictive-control/releases/download/v1.0.0/wind-rotorpy-v1.0.0.tar.gz"
+    }
+  ],
+  "release": "v1.0.0",
+  "repository": "chenyl-cloud/quadrotor-predictive-control",
+  "version": "1.0.0"
+}

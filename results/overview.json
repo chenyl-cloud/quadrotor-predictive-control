@@ -1,0 +1,73 @@
+{
+  "phase01": {
+    "known_model_endpoint_macro_rmse_mm": 1.308,
+    "mlp_endpoint_macro_rmse_mm": [
+      19.169,
+      45.233,
+      50.686
+    ],
+    "scope": "Original delay model; see the link-state cache limitation."
+  },
+  "phase02": {
+    "known_clean": 60,
+    "causal_clean": 44,
+    "instances": 60,
+    "reliability_gate": "FAIL"
+  },
+  "phase03": {
+    "independent_evaluation_instances": 24,
+    "point_regret": 0.014172746423788038,
+    "set_regret": 0.014172746423788038,
+    "set_benefit": 0
+  },
+  "phase04": {
+    "independent_evaluation_episodes": 24,
+    "hold_endpoint_m": 0.007584341057,
+    "harmonic_endpoint_m": 5.70819078104e-09,
+    "neural_training_runs": 0
+  },
+  "phase05": {
+    "formal_training_runs": 21,
+    "test_roots": 80,
+    "methods": 27,
+    "control_conditions": 24,
+    "control_runs": 120,
+    "decisions_over_100ms": 12000
+  },
+  "phase06": {
+    "formal_training_runs": 21,
+    "test_roots": 120,
+    "offline_transactions": 2880,
+    "closed_loop_roots": 36,
+    "unique_control_episodes": 504,
+    "logical_control_episodes": 540,
+    "relative_minus_nominal_percent": 0.6848547,
+    "relative_interval_percent": [
+      0.2718221,
+      1.0803132
+    ],
+    "direct_center_exact_saved_pairs": 108,
+    "scope": "Action penalty weight 0.01. A separate development timing evaluation recorded 24 failures."
+  },
+  "phase07": {
+    "training_continuations": 12,
+    "additional_updates_per_model": 3400,
+    "finite_stability_passed": 6,
+    "offline_roots": 120,
+    "closed_loop_roots": 48,
+    "canonical_episodes": 912,
+    "logical_episodes": 1008,
+    "relative_cost_percent_change": 0.5373187543551009,
+    "relative_ci95_percent": [
+      0.2949193865685403,
+      0.7927270409131681
+    ],
+    "fixed_training_seeds": [
+      7101,
+      7102,
+      7103
+    ],
+    "nominal_mean_cost": 0.10908061938825392,
+    "extended_relative_mean_cost": 0.10966673001359371
+  }
+}

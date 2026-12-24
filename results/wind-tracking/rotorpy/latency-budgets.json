@@ -1,0 +1,47 @@
+{
+  "conversion": "round((full_p50_p95_ms[1] + 5.0) * 1000000)",
+  "inherited_clock": "v1.1 replay with original A2 timings and original v1.1 startup budgets",
+  "initial_ns": {
+    "dob": 25016516,
+    "dob_gate__ar4": 36289214,
+    "dob_gate__nominal": 33013645,
+    "dob_gate__random": 34022081,
+    "dob_gate__relative_extended": 43035410,
+    "fixed": 24823621
+  },
+  "input_full_p95_ms": {
+    "dob": 20.01651625,
+    "dob_gate__ar4": 31.28921375,
+    "dob_gate__nominal": 28.0136455,
+    "dob_gate__random": 29.02208125,
+    "dob_gate__relative_extended": 38.03540975,
+    "fixed": 19.82362075
+  },
+  "margin_ms": 5.0,
+  "matched_clock": "v1.1 native duration_ns by development root, role and absolute k",
+  "record_type": "published experimental design",
+  "roles": [
+    "fixed",
+    "dob",
+    "dob_gate__nominal",
+    "dob_gate__ar4",
+    "dob_gate__relative_extended",
+    "dob_gate__random"
+  ],
+  "roots": [
+    "p6-dev-000",
+    "p6-dev-001",
+    "p6-dev-002",
+    "p6-dev-003",
+    "p6-dev-004",
+    "p6-dev-005",
+    "p6-dev-006",
+    "p6-dev-007",
+    "p6-dev-008",
+    "p6-dev-009",
+    "p6-dev-010",
+    "p6-dev-011"
+  ],
+  "source_sha256": "5f47f04c1a86fd5246cd2b9d3eb5160c7622df278dca937ad3cdd928135c4bd0",
+  "version": "1.2"
+}

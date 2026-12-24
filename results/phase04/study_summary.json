@@ -1,0 +1,101 @@
+{
+  "episodes": {
+    "train": 24,
+    "development": 12,
+    "evaluation": 24
+  },
+  "collection_steps": 60000,
+  "inference_physics_step_calls": 180000,
+  "forecast_step_calls": 877200,
+  "total_formal_step_calls": 1117200,
+  "clipped_commands": 0,
+  "failed_collection_episodes": 0,
+  "failed_predictions": 0,
+  "development_predictions": 7224,
+  "evaluation_predictions": 10320,
+  "development_harmonic_gap_m": 2.9832064532856526e-09,
+  "evaluation_h50_m": {
+    "nominal": 0.024098099495615078,
+    "observer_1": 0.0075843410574782276,
+    "harmonic": 5.708190781040522e-09,
+    "oracle_current": 0.007153672343728241,
+    "oracle_future": 0.0
+  },
+  "evaluation_summary": {
+    "nominal": {
+      "equal_episode_mean_h50_m": 0.024098099495615078,
+      "episode_std_h50_m": 0.007720968130312619,
+      "episode_median_h50_m": 0.024106623082888107,
+      "worst_origin_h50_m": 0.0582638533059865
+    },
+    "observer_1": {
+      "equal_episode_mean_h50_m": 0.0075843410574782276,
+      "episode_std_h50_m": 0.0035467747078264215,
+      "episode_median_h50_m": 0.007020104618923094,
+      "worst_origin_h50_m": 0.02534526722644099
+    },
+    "harmonic": {
+      "equal_episode_mean_h50_m": 5.708190781040522e-09,
+      "episode_std_h50_m": 5.2609911837680095e-09,
+      "episode_median_h50_m": 4.611165540475015e-09,
+      "worst_origin_h50_m": 3.381061271926553e-08
+    },
+    "oracle_current": {
+      "equal_episode_mean_h50_m": 0.007153672343728241,
+      "episode_std_h50_m": 0.0033481087092575514,
+      "episode_median_h50_m": 0.006624003057859982,
+      "worst_origin_h50_m": 0.023915502293617604
+    },
+    "oracle_future": {
+      "equal_episode_mean_h50_m": 0.0,
+      "episode_std_h50_m": 0.0,
+      "episode_median_h50_m": 0.0,
+      "worst_origin_h50_m": 0.0
+    }
+  },
+  "evaluation_timing_seconds_p50": {
+    "nominal": 0.07501407850031683,
+    "observer_1": 0.07481009349976375,
+    "harmonic": 0.07494845149994944,
+    "oracle_current": 0.07479325600070297,
+    "oracle_future": 0.07538795250002295
+  },
+  "evaluation_secondary": {
+    "nominal": {
+      "endpoint_h10_mean_m": 0.0010192861301373199,
+      "endpoint_h20_mean_m": 0.0040325786058848295,
+      "h50_velocity_mean_mps": 0.09336622373725885,
+      "h50_angle_mean_rad": 1.644238387772888e-05,
+      "future_trajectory_rmse_episode_mean_m": 0.012428938941510889
+    },
+    "observer_1": {
+      "endpoint_h10_mean_m": 7.120907576937525e-05,
+      "endpoint_h20_mean_m": 0.0005262980660395004,
+      "h50_velocity_mean_mps": 0.04409732790359919,
+      "h50_angle_mean_rad": 5.272151982477841e-06,
+      "future_trajectory_rmse_episode_mean_m": 0.003338849116667953
+    },
+    "harmonic": {
+      "endpoint_h10_mean_m": 1.4340960308860959e-10,
+      "endpoint_h20_mean_m": 6.576371629713783e-10,
+      "h50_velocity_mean_mps": 2.8123559209953646e-08,
+      "h50_angle_mean_rad": 4.331732905188272e-10,
+      "future_trajectory_rmse_episode_mean_m": 2.7987072137702627e-09
+    },
+    "oracle_current": {
+      "endpoint_h10_mean_m": 5.2760305187454785e-05,
+      "endpoint_h20_mean_m": 0.0004533678453108434,
+      "h50_velocity_mean_mps": 0.04245132080819964,
+      "h50_angle_mean_rad": 4.984462839965743e-06,
+      "future_trajectory_rmse_episode_mean_m": 0.003118970496587341
+    },
+    "oracle_future": {
+      "endpoint_h10_mean_m": 0.0,
+      "endpoint_h20_mean_m": 0.0,
+      "h50_velocity_mean_mps": 0.0,
+      "h50_angle_mean_rad": 1.4872282974479734e-09,
+      "future_trajectory_rmse_episode_mean_m": 0.0
+    }
+  },
+  "neural_training_runs": 0
+}

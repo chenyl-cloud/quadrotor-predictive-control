@@ -1,0 +1,22 @@
+{
+  "sources": [
+    {
+      "name": "safe-control-gym",
+      "url": "https://github.com/learnsyslab/safe-control-gym",
+      "commit": "6b5391d014f36fdfa0f9d22d92c77387e5274308",
+      "license": "MIT"
+    },
+    {
+      "name": "rotorpy",
+      "url": "https://github.com/spencerfolk/rotorpy",
+      "commit": "40b09697a6a1596d404a67f459941d46a39eedd3",
+      "license": "MIT"
+    },
+    {
+      "name": "crazyflow",
+      "url": "https://github.com/learnsyslab/crazyflow",
+      "commit": "c95f69bc54f830e859fee4ac5734bf571acd81f3",
+      "license": "MIT"
+    }
+  ]
+}

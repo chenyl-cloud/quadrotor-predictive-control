@@ -1,0 +1,85 @@
+{
+  "action_bounds": [
+    [
+      0.056323375552892685,
+      0.056323375552892685
+    ],
+    [
+      0.2966828942298889,
+      0.2966828942298889
+    ]
+  ],
+  "design": "9 known-tau development episodes (3 unchanged initialstates x tau0/20/60ms); only if all300steps and zero state violation run6 causal prefix-once episodes, same initialstates/tau. No new parameter/initial selection, alpha1 throughout.",
+  "information": "Known tau explicit extra-information physical control reference; both stages reconstruct RPM only from public known hover init and actually applied past commands t<k. No sim hidden RPM/true forces as controller inputs.",
+  "initial_cases": [
+    {
+      "name": "dev_01",
+      "state": [
+        -0.07870638926249707,
+        -0.010013549088256538,
+        1.2320105939898114,
+        -0.03502608225427899,
+        0.01488512671936787,
+        0.031461010216199986
+      ]
+    },
+    {
+      "name": "dev_02",
+      "state": [
+        0.6401054120855245,
+        -0.04745828955124276,
+        1.0571907284731719,
+        0.04356609433770808,
+        -0.13483800059793627,
+        -0.0361714016898889
+      ]
+    },
+    {
+      "name": "dev_03",
+      "state": [
+        0.6137902380296416,
+        -0.047540443071536154,
+        1.0475889520628674,
+        0.046778489038112825,
+        0.023019298247526854,
+        0.06861856635365224
+      ]
+    }
+  ],
+  "known_taus_s": [
+    0,
+    0.02,
+    0.06
+  ],
+  "metrics": "Every episode steps/termination/physical constraint violation/solver acceptance/fallback/clipping/RMSE of full vs short separately; observer fit/RPM error diagnostic; all6 coordinate state trajectories; total select timing including fit/rebuild. Development only matched3initials, no independent confirmation/CI/safety/novelty claim.",
+  "model": "z=[x6,s2,q2]; s=4KF*r_hover*(r-r_hover) N linear equivalent, not nonlinear true thrust. Symbolic legacy Ac/Bc, 1ms endpoint-held motor-response linearization composed20 steps, tau0 direct legacy20msA/B. Only x6 in original Q/physical box; command/FIFO original R/box; no latent cost/box. T40, SLSQP/NNLS and original symbolic/KKT/objective gate1e-7; fixed feasibility1e-12; last-success-FIRST-command/hover fallback.",
+  "parameters": {
+    "Iyy": 1.4e-05,
+    "arm": 0.0397,
+    "control_dt": 0.02,
+    "gravity": 9.8,
+    "kf": 3.16e-10,
+    "mass": 0.027,
+    "primary_dt": 0.001,
+    "pwm_const": 4070.3,
+    "pwm_max": 65535.0,
+    "pwm_min": 20000.0,
+    "pwm_scale": 0.2685,
+    "rotor_x": [
+      0.028,
+      -0.028,
+      -0.028,
+      0.028
+    ],
+    "sensitivity_dt": 0.0005,
+    "symbolic_lever": 0.028072139213105935,
+    "urdf_lever": 0.028
+  },
+  "unknown_taus_s": [
+    0.02,
+    0.06
+  ],
+  "unknown_update": "initial tau0, same nominal prior as M9; single update at k10 from states0..10 and commands0..9 using existing bounded prefix estimator, if excitation flag passes hold estimate to end; else retain0. Actual true tau not passed to unknown controller factory. Count fit/rebuild/reconstruction/control/gates complete time. No oracle warmstart.",
+  "upstream_commit": "6b5391d014f36fdfa0f9d22d92c77387e5274308",
+  "version": 3
+}

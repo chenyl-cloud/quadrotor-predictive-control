@@ -1,0 +1,165 @@
+{
+  "action_bounds": [
+    [
+      0.056323375552892685,
+      0.056323375552892685
+    ],
+    [
+      0.2966828942298889,
+      0.2966828942298889
+    ]
+  ],
+  "conditions": [
+    {
+      "alpha": 0.9,
+      "name": "alpha090",
+      "tau_s": 0
+    },
+    {
+      "alpha": 1,
+      "name": "nominal",
+      "tau_s": 0
+    },
+    {
+      "alpha": 1.1,
+      "name": "alpha110",
+      "tau_s": 0
+    },
+    {
+      "alpha": 1,
+      "name": "tau020",
+      "tau_s": 0.02
+    },
+    {
+      "alpha": 1,
+      "name": "tau060",
+      "tau_s": 0.06
+    }
+  ],
+  "decision": "Report nominal/oracle gap and causal-ID recoverable fraction; if physics ID closes gap stop automatic learning. No M10/closed-loop improvement/safety/novelty/generalization claim.",
+  "design": "15 new development episodes, each 6s/300 steps max. Common fixed nominal queue SLSQP linear MPC, 20ms FIFO. No estimator used in controller. No confirmatory/heldout inference.",
+  "estimation": "alpha only with tau0 known, tau only with alpha1 known; fixed known mass/inertia/KF/URDFlever. Causal angular impulse LS on observed omega differences, bounded alpha[.5,1.5]; tau[0,.1] grid51+bounded local refinement. No future state/latent input.",
+  "evaluation": {
+    "horizons": [
+      1,
+      5,
+      10,
+      20,
+      40
+    ],
+    "methods": [
+      "nominal",
+      "causal_id",
+      "oracle"
+    ],
+    "metric": "endpoint position norm / all6 coordinate errors per trajectory then paired macro; available paired windows, expose missing/failed episodes, no iid-window CI",
+    "min_prefix": 10,
+    "online": "recompute prefix at evaluation origins only; not deployed realtime/recursive estimator. Include fit+latent reconstruction+forecast timing.",
+    "origins": [
+      0,
+      25,
+      50,
+      100,
+      150,
+      200,
+      250
+    ],
+    "predictor": "source URDF planarODE RK4 1ms endpoint-held force; not exact discrete engine. Same model all methods. Future commands conditional/offline, never future observations. Estimate at origin from prefix only; offline full-trajectory fit separate."
+  },
+  "initial_cases": [
+    {
+      "name": "dev_01",
+      "state": [
+        -0.07870638926249707,
+        -0.010013549088256538,
+        1.2320105939898114,
+        -0.03502608225427899,
+        0.01488512671936787,
+        0.031461010216199986
+      ]
+    },
+    {
+      "name": "dev_02",
+      "state": [
+        0.6401054120855245,
+        -0.04745828955124276,
+        1.0571907284731719,
+        0.04356609433770808,
+        -0.13483800059793627,
+        -0.0361714016898889
+      ]
+    },
+    {
+      "name": "dev_03",
+      "state": [
+        0.6137902380296416,
+        -0.047540443071536154,
+        1.0475889520628674,
+        0.046778489038112825,
+        0.023019298247526854,
+        0.06861856635365224
+      ]
+    }
+  ],
+  "initial_rng": "Python random.Random MT19937; 3 full six-coordinate draws in existing box, no resampling",
+  "initial_seed": 2026101901,
+  "initialization": "all motors nominal hover RPM from known mass/g/KF, independent of true alpha/tau; reset every episode",
+  "injection": "public command clip -> known FIFO -> PWM roundtrip RPM target -> first-order RPM every 1ms -> alpha * KF * RPM squared -> original plain PyBullet integration. tau0 explicit bypass/alpha1 no adapter.",
+  "negative_control": "constant identical hover targets, known hover initial RPM => flat tau profile/unidentified prior0",
+  "parameters": {
+    "Iyy": 1.4e-05,
+    "arm": 0.0397,
+    "control_dt": 0.02,
+    "gravity": 9.8,
+    "kf": 3.16e-10,
+    "mass": 0.027,
+    "primary_dt": 0.001,
+    "pwm_const": 4070.3,
+    "pwm_max": 65535.0,
+    "pwm_min": 20000.0,
+    "pwm_scale": 0.2685,
+    "rotor_x": [
+      0.028,
+      -0.028,
+      -0.028,
+      0.028
+    ],
+    "sensitivity_dt": 0.0005,
+    "symbolic_lever": 0.028072139213105935,
+    "urdf_lever": 0.028
+  },
+  "reference": {
+    "commit": "2d267dd07b4262f579ee223d20b26a6dc9d17147",
+    "license": "MIT",
+    "notebook_blob": "355600926d9461c09afacfe0db057bd24d2e0bf3",
+    "use": "equation-level reference only; no notebook code, data, submodules or dependencies imported"
+  },
+  "revisions": [
+    {
+      "prior_commit": "95a503786f9d903bf98459c1fe4ce58f6240741a",
+      "reason": "alpha.9 open-loop 80step assay descends to ground at78; impulse equation excludes contact; source action field means already applied command, read issued from control_trace",
+      "scientific_collection_started": false
+    },
+    {
+      "prior_commit": "85657f5",
+      "reason": "contact-check uses upstream singular DRONE_ID (not DRONE_IDS); v2 AttributeError preserved; no tolerances/scientific conditions changed",
+      "scientific_collection_started": false
+    },
+    {
+      "original_attempt": "15 complete process exit0; diagnostic missing detected before evaluation output; preserve original trajectories/metrics including all early terminations",
+      "prior_commit": "8e42dda",
+      "reason": "upstream BaseExperiment resets env immediately after save_data at episode end, erasing current trace; archive trace at reset and require exactly one complete episode. Original15 retained; repeat exactly same15 with recording fix in recorded__ output paths, no outcome selection.",
+      "scientific_collection_started": true
+    }
+  ],
+  "state_labels": [
+    "init_x",
+    "init_x_dot",
+    "init_z",
+    "init_z_dot",
+    "init_theta",
+    "init_theta_dot"
+  ],
+  "upstream_commit": "6b5391d014f36fdfa0f9d22d92c77387e5274308",
+  "version": 4
+}

@@ -1,0 +1,11 @@
+--- a/safe_control_gym/envs/gym_pybullet_drones/base_aviary.py
++++ b/safe_control_gym/envs/gym_pybullet_drones/base_aviary.py
+@@ -223,7 +223,7 @@
+                                    p.getQuaternionFromEuler(self.INIT_RPY),
+                                    flags=p.URDF_USE_INERTIA_FROM_FILE,
+                                    physicsClientId=self.PYB_CLIENT)
+-        p.changeDynamics(self.DRONE_ID, -1, linearDamping=0, angularDamping=0)
++        p.changeDynamics(self.DRONE_ID, -1, linearDamping=0, angularDamping=0, physicsClientId=self.PYB_CLIENT)
+         # Update and store the drones kinematic information.
+         self._update_and_store_kinematic_information()
+         # Start video recording.

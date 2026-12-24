@@ -1,0 +1,116 @@
+{
+  "action_bounds": [
+    [
+      0.056323375552892685,
+      0.056323375552892685
+    ],
+    [
+      0.2966828942298889,
+      0.2966828942298889
+    ]
+  ],
+  "algorithm": {
+    "deque_size": 10,
+    "eval_batch_size": 10,
+    "horizon": 40,
+    "prior_info": {
+      "prior_prop": null,
+      "prior_prop_rand_info": null,
+      "randomize_prior_prop": false
+    },
+    "q_mpc": [
+      5.0,
+      0.1,
+      5.0,
+      0.1,
+      0.1,
+      0.1
+    ],
+    "r_mpc": [
+      0.1,
+      0.1
+    ],
+    "solver": "qrqp",
+    "use_prev_start": true,
+    "warmstart": true
+  },
+  "bootstrap_replicates": 10000,
+  "bootstrap_seed": 2026101912,
+  "controller": "all control/worker local sources byte-identical to basebc5f12a; adapter changes output pointers and generatedinitialstate/tau only. Same20mscompute+20msphysical transport,50mspreparation,originalQ/R/boxes/T40/gates/fallback; no control tuning or source edits after confirm starts.",
+  "initial_box_lower": [
+    -1,
+    -0.1,
+    0.5,
+    -0.1,
+    -0.2,
+    -0.1
+  ],
+  "initial_box_upper": [
+    1,
+    0.1,
+    1.5,
+    0.1,
+    0.2,
+    0.1
+  ],
+  "methods": [
+    "known",
+    "causal50",
+    "no_update"
+  ],
+  "n_instances": 60,
+  "parameters": {
+    "Iyy": 1.4e-05,
+    "arm": 0.0397,
+    "control_dt": 0.02,
+    "gravity": 9.8,
+    "kf": 3.16e-10,
+    "mass": 0.027,
+    "primary_dt": 0.001,
+    "pwm_const": 4070.3,
+    "pwm_max": 65535.0,
+    "pwm_min": 20000.0,
+    "pwm_scale": 0.2685,
+    "rotor_x": [
+      0.028,
+      -0.028,
+      -0.028,
+      0.028
+    ],
+    "sensitivity_dt": 0.0005,
+    "symbolic_lever": 0.028072139213105935,
+    "urdf_lever": 0.028
+  },
+  "pressure_instances": 12,
+  "pressure_selection": "fixed instance indices0..11, same frozen overrun41 controller; descriptive boundary, do not add12 to independent n60",
+  "primary": {
+    "alpha": 0.05,
+    "design": "nmin=ceil(log(.05)/log(.95))=59; choose60, zero-failure acceptance60/60; not high-power validation. Truep.99 power=.99^60=.54716, p.995 power=.74026. Not95% reliability guarantee for each stratum.",
+    "inference": "60 iid draws from mixture; do not rebalance observed strata. Counts/deadline physical outcomes conditional on frozen machine/execution; OS timing independence/stationarity not guaranteed. Infrastructure failure not success; formal positive primary requires all60causal valid.",
+    "interval": "one-sided95% Clopper-Pearson lower bound; two-sided95 descriptive",
+    "metric": "clean=300 actual physical steps AND zero original physical state-box violations across x0..xT, including initial/final. Solver rejections/deadline misses/clipping separately reported and never excluded. All stored states/actions/references must be finite and schedule/method/tau/x0 verified; audit failure classified invalid.",
+    "null": "p_clean_causal<=.95 in fixed50:50 mixture distribution",
+    "test": "one-sided exact binomial upper tail"
+  },
+  "sample_seed": 2026101911,
+  "sampling": "SeedSequence(seed).spawn2; firstPCG64 for each independent instance: seen Bernoulli.5 then tau choice20/60ms equally ifseen elseUniform25..55ms, then six-dimensional uniform state; secondPCG64 independent method permutation. No outcome-based balancing, rejection/resampling.",
+  "secondary": {
+    "bootstrap": "paired instance indices shared across causal/nominal,10000replicates PCG64 seed2026101912,percentile2.5/97.5 linear quantile; descriptive only",
+    "event_time": "min(6s,first physical state violation actualticktime,earlytermination time); initialviolation0. All60 denominator; infrastructurefailure time0 descriptive conservative, not success.",
+    "known": "extra-information reference, descriptive, no equivalence/noninferiority declaration",
+    "rmse": "pertrajectory duration shown, no short-vs-full ranking. Jointlysuccessful paired RMSE descriptive, not generalmeancontrolbenefit.",
+    "strata": "Endpoint time constants of 20 and 60 ms versus interpolated values of 25 to 55 ms. A numerical check at 37 ms preceded evaluation. Subgroup counts and intervals are descriptive.",
+    "test": "only if primary passes and all180main trials structurallyvalid: one-sided discordant-pair exact binomial b=causal-only successes,c=nominal-only, tailP(Bin(b+c,.5)>=b), emptydiscordancep1. Fixedsequence alpha.05 controls two confirmatory claims."
+  },
+  "state_labels": [
+    "init_x",
+    "init_x_dot",
+    "init_z",
+    "init_z_dot",
+    "init_theta",
+    "init_theta_dot"
+  ],
+  "total_scientific_episodes": 192,
+  "upstream_commit": "6b5391d014f36fdfa0f9d22d92c77387e5274308",
+  "version": 1
+}

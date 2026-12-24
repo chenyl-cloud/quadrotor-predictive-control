@@ -1,0 +1,32 @@
+{
+  "benchmark": {
+    "end_to_end_limit_ms": 20,
+    "history_steps": 300,
+    "horizon": 40,
+    "meaning": "single point model operators only, not robust set certificate or whole deadline",
+    "quantiles": [
+      0.5,
+      0.95,
+      0.99
+    ],
+    "repetitions": 100,
+    "warmup": 5
+  },
+  "candidate_scope": "All8978 actually delivered MPC sources only, original physical U/reference/initial FIFO; motor one/multistep closure and original physical cost on saved states. No new optimizer. No claim new model preserves candidate feasibility.",
+  "causal_tau": "g0 prior0; g1 only saved first10 public-prefix fit, same recorded activation. No new fit. Parameter held at origin within each conditional forecast.",
+  "horizons": [
+    1,
+    2,
+    3,
+    10,
+    40
+  ],
+  "input_contract": "Predictor accepts physical x6, actual applied public commands, saved causal tau at origin, reset hover RPM and pending FIFO. Hidden diagnostic RPM read only AFTER predictions for scoring. Truth tau never passed to predictor.",
+  "motor_tolerances": {
+    "impulse_absolute": 1e-12,
+    "mapping_absolute": 1e-12,
+    "rpm_absolute": 1e-07
+  },
+  "six_state_gate": "Descriptive remaining error, complete denominators including after first violation; no invented all6D exactness gate. Recorded future commands are offline conditioning, not available online.",
+  "version": 1
+}

@@ -1,0 +1,3154 @@
+{
+  "closed_loop_root_ids": [
+    "p7-test-000",
+    "p7-test-001",
+    "p7-test-002",
+    "p7-test-003",
+    "p7-test-004",
+    "p7-test-005",
+    "p7-test-006",
+    "p7-test-007",
+    "p7-test-008",
+    "p7-test-009",
+    "p7-test-010",
+    "p7-test-011",
+    "p7-test-030",
+    "p7-test-031",
+    "p7-test-032",
+    "p7-test-033",
+    "p7-test-034",
+    "p7-test-035",
+    "p7-test-036",
+    "p7-test-037",
+    "p7-test-038",
+    "p7-test-039",
+    "p7-test-040",
+    "p7-test-041",
+    "p7-test-060",
+    "p7-test-061",
+    "p7-test-062",
+    "p7-test-063",
+    "p7-test-064",
+    "p7-test-065",
+    "p7-test-066",
+    "p7-test-067",
+    "p7-test-068",
+    "p7-test-069",
+    "p7-test-070",
+    "p7-test-071",
+    "p7-test-090",
+    "p7-test-091",
+    "p7-test-092",
+    "p7-test-093",
+    "p7-test-094",
+    "p7-test-095",
+    "p7-test-096",
+    "p7-test-097",
+    "p7-test-098",
+    "p7-test-099",
+    "p7-test-100",
+    "p7-test-101"
+  ],
+  "control": {
+    "K": 9,
+    "amplitude": 0.02,
+    "budget": {
+      "gap_multiplier": 2.5,
+      "gap_slack": 0.0001,
+      "initial_scenarios": 16,
+      "maximum_scenarios": 16,
+      "mode": "fixed"
+    },
+    "center_rule": "At each replanning time regenerate the same nine candidates and choose index0; not a constant actuator command.",
+    "end": 1100,
+    "horizon": 50,
+    "main_action_weight": 0.01,
+    "measured_delay_runs": 0,
+    "prefix_reused": 100,
+    "pulse": 10,
+    "replan_steps": 10,
+    "scope": "Independent offline control quality; G delay failure retained, no real-time guarantee.",
+    "scored_steps": 1000,
+    "selector": "argmin",
+    "timing_mode": "offline"
+  },
+  "control_noise_namespace": "164000000+test_index*10000+absolute_step; public root-free predictor input",
+  "control_roles": [
+    {
+      "method": {
+        "family": "relative",
+        "id": "E-relative-seed7101",
+        "origin": "E",
+        "scientific_protocol_sha256": "9d12c573b0366f28993a9d85df7ceaed4b4a28b0ab98bc44a48f66a587a053a1",
+        "seed": 7101,
+        "selected_logical_step": 1700,
+        "type": "world",
+        "weight_sha256": "3494c73d264403377acb6d8a2bfa474560360303bd71718bdaf3e7351a63062e"
+      },
+      "role": "relative_original",
+      "seed": 7101
+    },
+    {
+      "method": {
+        "family": "relative",
+        "id": "E-relative-seed7102",
+        "origin": "E",
+        "scientific_protocol_sha256": "9d12c573b0366f28993a9d85df7ceaed4b4a28b0ab98bc44a48f66a587a053a1",
+        "seed": 7102,
+        "selected_logical_step": 1700,
+        "type": "world",
+        "weight_sha256": "39c19b9cbe832c8d5744c126caca5bd13151afd869d0ba2ad64e4291f85dda35"
+      },
+      "role": "relative_original",
+      "seed": 7102
+    },
+    {
+      "method": {
+        "family": "relative",
+        "id": "E-relative-seed7103",
+        "origin": "E",
+        "scientific_protocol_sha256": "9d12c573b0366f28993a9d85df7ceaed4b4a28b0ab98bc44a48f66a587a053a1",
+        "seed": 7103,
+        "selected_logical_step": 1700,
+        "type": "world",
+        "weight_sha256": "4877ab43209a2f37c527d6d7e1b831ab5af861290b5b601122d8a164bb935ed4"
+      },
+      "role": "relative_original",
+      "seed": 7103
+    },
+    {
+      "method": {
+        "family": "relative",
+        "id": "P7-relative_extended-seed7101",
+        "origin": "E",
+        "scientific_protocol_sha256": "86034c7d42bf3fb11f9cc21c8d43b15907e15498bb666ffe3bd347618da31aaa",
+        "seed": 7101,
+        "selected_logical_step": 4700,
+        "type": "world",
+        "weight_sha256": "1ad3886e2758123ed5083f6f07dddfdf8d01de1e5b5ccb99c6f3d4454827abbc"
+      },
+      "role": "relative_extended",
+      "seed": 7101
+    },
+    {
+      "method": {
+        "family": "relative",
+        "id": "P7-relative_extended-seed7102",
+        "origin": "E",
+        "scientific_protocol_sha256": "86034c7d42bf3fb11f9cc21c8d43b15907e15498bb666ffe3bd347618da31aaa",
+        "seed": 7102,
+        "selected_logical_step": 4800,
+        "type": "world",
+        "weight_sha256": "b5614e24492c8a8f7ec38016bb41fd933750295d3e6bb5104c12c68b4c4a4467"
+      },
+      "role": "relative_extended",
+      "seed": 7102
+    },
+    {
+      "method": {
+        "family": "relative",
+        "id": "P7-relative_extended-seed7103",
+        "origin": "E",
+        "scientific_protocol_sha256": "86034c7d42bf3fb11f9cc21c8d43b15907e15498bb666ffe3bd347618da31aaa",
+        "seed": 7103,
+        "selected_logical_step": 4900,
+        "type": "world",
+        "weight_sha256": "d8f9920fb7c4ed151292dbde15c5e4a0226826fd1118e8619354d5d58ec804b6"
+      },
+      "role": "relative_extended",
+      "seed": 7103
+    },
+    {
+      "method": {
+        "family": "anchor",
+        "id": "P7-anchor_extended-seed7101",
+        "origin": "E",
+        "scientific_protocol_sha256": "86034c7d42bf3fb11f9cc21c8d43b15907e15498bb666ffe3bd347618da31aaa",
+        "seed": 7101,
+        "selected_logical_step": 5100,
+        "type": "world",
+        "weight_sha256": "036c83091aea415cf7a0533a4d230bbb6499906c2c554054e6a50a8ba6011cd4"
+      },
+      "role": "anchor_extended",
+      "seed": 7101
+    },
+    {
+      "method": {
+        "family": "anchor",
+        "id": "P7-anchor_extended-seed7102",
+        "origin": "E",
+        "scientific_protocol_sha256": "86034c7d42bf3fb11f9cc21c8d43b15907e15498bb666ffe3bd347618da31aaa",
+        "seed": 7102,
+        "selected_logical_step": 5100,
+        "type": "world",
+        "weight_sha256": "561975bc919e9d7a3816807f225a5039d37762e5ccf7fbab8e5c925be3e86f3a"
+      },
+      "role": "anchor_extended",
+      "seed": 7102
+    },
+    {
+      "method": {
+        "family": "anchor",
+        "id": "P7-anchor_extended-seed7103",
+        "origin": "E",
+        "scientific_protocol_sha256": "86034c7d42bf3fb11f9cc21c8d43b15907e15498bb666ffe3bd347618da31aaa",
+        "seed": 7103,
+        "selected_logical_step": 5100,
+        "type": "world",
+        "weight_sha256": "2f9934fc3162d98fed0b9d11db588e6b3e6092f7eff41984a75ad9a69b924563"
+      },
+      "role": "anchor_extended",
+      "seed": 7103
+    },
+    {
+      "method": {
+        "family": "absolute",
+        "id": "P7-absolute_extended-seed7101",
+        "origin": "E",
+        "scientific_protocol_sha256": "86034c7d42bf3fb11f9cc21c8d43b15907e15498bb666ffe3bd347618da31aaa",
+        "seed": 7101,
+        "selected_logical_step": 5000,
+        "type": "world",
+        "weight_sha256": "9d5852e037ce83a2cba3e623b7ae460eef7c9014638914c2ca6427a965459f19"
+      },
+      "role": "absolute_extended",
+      "seed": 7101
+    },
+    {
+      "method": {
+        "family": "absolute",
+        "id": "P7-absolute_extended-seed7102",
+        "origin": "E",
+        "scientific_protocol_sha256": "86034c7d42bf3fb11f9cc21c8d43b15907e15498bb666ffe3bd347618da31aaa",
+        "seed": 7102,
+        "selected_logical_step": 5100,
+        "type": "world",
+        "weight_sha256": "b14b08925ab9b17b21e5e4f6c923adc9922eb9d876871b18198c460efe396567"
+      },
+      "role": "absolute_extended",
+      "seed": 7102
+    },
+    {
+      "method": {
+        "family": "absolute",
+        "id": "P7-absolute_extended-seed7103",
+        "origin": "E",
+        "scientific_protocol_sha256": "86034c7d42bf3fb11f9cc21c8d43b15907e15498bb666ffe3bd347618da31aaa",
+        "seed": 7103,
+        "selected_logical_step": 4700,
+        "type": "world",
+        "weight_sha256": "5edfcaf5c3784b2d196bfaae1bdc98c54ff2cc21f09221dc8a79d192574ddc9d"
+      },
+      "role": "absolute_extended",
+      "seed": 7103
+    },
+    {
+      "method": {
+        "family": "direct",
+        "id": "P7-direct_deployment-seed7101",
+        "origin": "E",
+        "scientific_protocol_sha256": "86034c7d42bf3fb11f9cc21c8d43b15907e15498bb666ffe3bd347618da31aaa",
+        "seed": 7101,
+        "selected_logical_step": 5000,
+        "type": "direct",
+        "weight_sha256": "f0b55ee100c37963ee79ae1dcbf87cc2ef3218be77f59968df173075f01df2f0"
+      },
+      "role": "direct_deployment",
+      "seed": 7101
+    },
+    {
+      "method": {
+        "family": "direct",
+        "id": "P7-direct_deployment-seed7102",
+        "origin": "E",
+        "scientific_protocol_sha256": "86034c7d42bf3fb11f9cc21c8d43b15907e15498bb666ffe3bd347618da31aaa",
+        "seed": 7102,
+        "selected_logical_step": 5100,
+        "type": "direct",
+        "weight_sha256": "d6c4263ac06751d33a0cdae98058d7daecbcfb97161b45db737b6c27dad9eaff"
+      },
+      "role": "direct_deployment",
+      "seed": 7102
+    },
+    {
+      "method": {
+        "family": "direct",
+        "id": "P7-direct_deployment-seed7103",
+        "origin": "E",
+        "scientific_protocol_sha256": "86034c7d42bf3fb11f9cc21c8d43b15907e15498bb666ffe3bd347618da31aaa",
+        "seed": 7103,
+        "selected_logical_step": 400,
+        "type": "direct",
+        "weight_sha256": "7580f018ad28f3058f80a0dd3c67d1809e25c065c9947ba0e0e014b21734fec1"
+      },
+      "role": "direct_deployment",
+      "seed": 7103
+    },
+    {
+      "method": {
+        "family": "direct",
+        "id": "P7-direct_deployment-seed7101",
+        "origin": "E",
+        "scientific_protocol_sha256": "86034c7d42bf3fb11f9cc21c8d43b15907e15498bb666ffe3bd347618da31aaa",
+        "seed": 7101,
+        "selected_logical_step": 5000,
+        "type": "direct",
+        "weight_sha256": "f0b55ee100c37963ee79ae1dcbf87cc2ef3218be77f59968df173075f01df2f0"
+      },
+      "role": "direct_trained_only",
+      "seed": 7101
+    },
+    {
+      "method": {
+        "family": "direct",
+        "id": "P7-direct_deployment-seed7102",
+        "origin": "E",
+        "scientific_protocol_sha256": "86034c7d42bf3fb11f9cc21c8d43b15907e15498bb666ffe3bd347618da31aaa",
+        "seed": 7102,
+        "selected_logical_step": 5100,
+        "type": "direct",
+        "weight_sha256": "d6c4263ac06751d33a0cdae98058d7daecbcfb97161b45db737b6c27dad9eaff"
+      },
+      "role": "direct_trained_only",
+      "seed": 7102
+    },
+    {
+      "method": {
+        "family": "direct",
+        "id": "P7-direct_trained_only-seed7103",
+        "origin": "E",
+        "scientific_protocol_sha256": "86034c7d42bf3fb11f9cc21c8d43b15907e15498bb666ffe3bd347618da31aaa",
+        "seed": 7103,
+        "selected_logical_step": 4400,
+        "type": "direct",
+        "weight_sha256": "693eb167e565f3db2977ce46ddb236923eea765817104293bec1082c0f1dfc9f"
+      },
+      "role": "direct_trained_only",
+      "seed": 7103
+    },
+    {
+      "method": {
+        "family": "nominal",
+        "id": "classic-nominal",
+        "origin": "D",
+        "seed": null,
+        "type": "classic"
+      },
+      "role": "nominal",
+      "seed": null
+    },
+    {
+      "method": {
+        "family": "ar4",
+        "id": "classic-ar4",
+        "origin": "D",
+        "seed": null,
+        "type": "classic"
+      },
+      "role": "ar4",
+      "seed": null
+    },
+    {
+      "method": {
+        "family": "fixed_center",
+        "id": "fixed_center",
+        "origin": "RULE",
+        "type": "fixed_center"
+      },
+      "role": "fixed_center",
+      "seed": null
+    }
+  ],
+  "data": {
+    "base_steps": 1000,
+    "conditional_draws": 16,
+    "history_steps": 100,
+    "horizon_steps": 50,
+    "kind": "Conditional true-generator hidden-boundary labels are privileged; never causal Bayes or deployment inputs.",
+    "label_noise_namespace": "160000000+test_index*1000+origin_index*40",
+    "origins": [
+      100,
+      200,
+      300,
+      400,
+      500,
+      600,
+      700,
+      800,
+      900
+    ],
+    "template": {
+      "K": 9,
+      "amplitude": 0.02,
+      "id": "local9",
+      "pulse": 10
+    },
+    "weights": [
+      0.005,
+      0.01,
+      0.02,
+      0.03
+    ]
+  },
+  "offline_classic_seed_namespace": "163000000+test_index*100+available_origin_index",
+  "offline_decision_policy": {
+    "family": "fixed_center",
+    "id": "fixed_center",
+    "origin": "RULE",
+    "type": "fixed_center"
+  },
+  "offline_neural_noise_namespace": "162000000+test_index; CUDA Generator (available_origins,16,50,2); scenario weather shared over9 candidates",
+  "offline_predictors": [
+    {
+      "family": "relative",
+      "id": "E-relative-seed7101",
+      "origin": "E",
+      "scientific_protocol_sha256": "9d12c573b0366f28993a9d85df7ceaed4b4a28b0ab98bc44a48f66a587a053a1",
+      "seed": 7101,
+      "selected_logical_step": 1700,
+      "type": "world",
+      "weight_sha256": "3494c73d264403377acb6d8a2bfa474560360303bd71718bdaf3e7351a63062e"
+    },
+    {
+      "family": "relative",
+      "id": "E-relative-seed7102",
+      "origin": "E",
+      "scientific_protocol_sha256": "9d12c573b0366f28993a9d85df7ceaed4b4a28b0ab98bc44a48f66a587a053a1",
+      "seed": 7102,
+      "selected_logical_step": 1700,
+      "type": "world",
+      "weight_sha256": "39c19b9cbe832c8d5744c126caca5bd13151afd869d0ba2ad64e4291f85dda35"
+    },
+    {
+      "family": "relative",
+      "id": "E-relative-seed7103",
+      "origin": "E",
+      "scientific_protocol_sha256": "9d12c573b0366f28993a9d85df7ceaed4b4a28b0ab98bc44a48f66a587a053a1",
+      "seed": 7103,
+      "selected_logical_step": 1700,
+      "type": "world",
+      "weight_sha256": "4877ab43209a2f37c527d6d7e1b831ab5af861290b5b601122d8a164bb935ed4"
+    },
+    {
+      "family": "relative",
+      "id": "P7-relative_extended-seed7101",
+      "origin": "E",
+      "scientific_protocol_sha256": "86034c7d42bf3fb11f9cc21c8d43b15907e15498bb666ffe3bd347618da31aaa",
+      "seed": 7101,
+      "selected_logical_step": 4700,
+      "type": "world",
+      "weight_sha256": "1ad3886e2758123ed5083f6f07dddfdf8d01de1e5b5ccb99c6f3d4454827abbc"
+    },
+    {
+      "family": "relative",
+      "id": "P7-relative_extended-seed7102",
+      "origin": "E",
+      "scientific_protocol_sha256": "86034c7d42bf3fb11f9cc21c8d43b15907e15498bb666ffe3bd347618da31aaa",
+      "seed": 7102,
+      "selected_logical_step": 4800,
+      "type": "world",
+      "weight_sha256": "b5614e24492c8a8f7ec38016bb41fd933750295d3e6bb5104c12c68b4c4a4467"
+    },
+    {
+      "family": "relative",
+      "id": "P7-relative_extended-seed7103",
+      "origin": "E",
+      "scientific_protocol_sha256": "86034c7d42bf3fb11f9cc21c8d43b15907e15498bb666ffe3bd347618da31aaa",
+      "seed": 7103,
+      "selected_logical_step": 4900,
+      "type": "world",
+      "weight_sha256": "d8f9920fb7c4ed151292dbde15c5e4a0226826fd1118e8619354d5d58ec804b6"
+    },
+    {
+      "family": "anchor",
+      "id": "P7-anchor_extended-seed7101",
+      "origin": "E",
+      "scientific_protocol_sha256": "86034c7d42bf3fb11f9cc21c8d43b15907e15498bb666ffe3bd347618da31aaa",
+      "seed": 7101,
+      "selected_logical_step": 5100,
+      "type": "world",
+      "weight_sha256": "036c83091aea415cf7a0533a4d230bbb6499906c2c554054e6a50a8ba6011cd4"
+    },
+    {
+      "family": "anchor",
+      "id": "P7-anchor_extended-seed7102",
+      "origin": "E",
+      "scientific_protocol_sha256": "86034c7d42bf3fb11f9cc21c8d43b15907e15498bb666ffe3bd347618da31aaa",
+      "seed": 7102,
+      "selected_logical_step": 5100,
+      "type": "world",
+      "weight_sha256": "561975bc919e9d7a3816807f225a5039d37762e5ccf7fbab8e5c925be3e86f3a"
+    },
+    {
+      "family": "anchor",
+      "id": "P7-anchor_extended-seed7103",
+      "origin": "E",
+      "scientific_protocol_sha256": "86034c7d42bf3fb11f9cc21c8d43b15907e15498bb666ffe3bd347618da31aaa",
+      "seed": 7103,
+      "selected_logical_step": 5100,
+      "type": "world",
+      "weight_sha256": "2f9934fc3162d98fed0b9d11db588e6b3e6092f7eff41984a75ad9a69b924563"
+    },
+    {
+      "family": "absolute",
+      "id": "P7-absolute_extended-seed7101",
+      "origin": "E",
+      "scientific_protocol_sha256": "86034c7d42bf3fb11f9cc21c8d43b15907e15498bb666ffe3bd347618da31aaa",
+      "seed": 7101,
+      "selected_logical_step": 5000,
+      "type": "world",
+      "weight_sha256": "9d5852e037ce83a2cba3e623b7ae460eef7c9014638914c2ca6427a965459f19"
+    },
+    {
+      "family": "absolute",
+      "id": "P7-absolute_extended-seed7102",
+      "origin": "E",
+      "scientific_protocol_sha256": "86034c7d42bf3fb11f9cc21c8d43b15907e15498bb666ffe3bd347618da31aaa",
+      "seed": 7102,
+      "selected_logical_step": 5100,
+      "type": "world",
+      "weight_sha256": "b14b08925ab9b17b21e5e4f6c923adc9922eb9d876871b18198c460efe396567"
+    },
+    {
+      "family": "absolute",
+      "id": "P7-absolute_extended-seed7103",
+      "origin": "E",
+      "scientific_protocol_sha256": "86034c7d42bf3fb11f9cc21c8d43b15907e15498bb666ffe3bd347618da31aaa",
+      "seed": 7103,
+      "selected_logical_step": 4700,
+      "type": "world",
+      "weight_sha256": "5edfcaf5c3784b2d196bfaae1bdc98c54ff2cc21f09221dc8a79d192574ddc9d"
+    },
+    {
+      "family": "direct",
+      "id": "P7-direct_deployment-seed7101",
+      "origin": "E",
+      "scientific_protocol_sha256": "86034c7d42bf3fb11f9cc21c8d43b15907e15498bb666ffe3bd347618da31aaa",
+      "seed": 7101,
+      "selected_logical_step": 5000,
+      "type": "direct",
+      "weight_sha256": "f0b55ee100c37963ee79ae1dcbf87cc2ef3218be77f59968df173075f01df2f0"
+    },
+    {
+      "family": "direct",
+      "id": "P7-direct_deployment-seed7102",
+      "origin": "E",
+      "scientific_protocol_sha256": "86034c7d42bf3fb11f9cc21c8d43b15907e15498bb666ffe3bd347618da31aaa",
+      "seed": 7102,
+      "selected_logical_step": 5100,
+      "type": "direct",
+      "weight_sha256": "d6c4263ac06751d33a0cdae98058d7daecbcfb97161b45db737b6c27dad9eaff"
+    },
+    {
+      "family": "direct",
+      "id": "P7-direct_deployment-seed7103",
+      "origin": "E",
+      "scientific_protocol_sha256": "86034c7d42bf3fb11f9cc21c8d43b15907e15498bb666ffe3bd347618da31aaa",
+      "seed": 7103,
+      "selected_logical_step": 400,
+      "type": "direct",
+      "weight_sha256": "7580f018ad28f3058f80a0dd3c67d1809e25c065c9947ba0e0e014b21734fec1"
+    },
+    {
+      "family": "direct",
+      "id": "P7-direct_trained_only-seed7103",
+      "origin": "E",
+      "scientific_protocol_sha256": "86034c7d42bf3fb11f9cc21c8d43b15907e15498bb666ffe3bd347618da31aaa",
+      "seed": 7103,
+      "selected_logical_step": 4400,
+      "type": "direct",
+      "weight_sha256": "693eb167e565f3db2977ce46ddb236923eea765817104293bec1082c0f1dfc9f"
+    },
+    {
+      "family": "nominal",
+      "id": "classic-nominal",
+      "origin": "D",
+      "seed": null,
+      "type": "classic"
+    },
+    {
+      "family": "ar4",
+      "id": "classic-ar4",
+      "origin": "D",
+      "seed": null,
+      "type": "classic"
+    }
+  ],
+  "offline_unavailable_scoring": "Registered9 origins retained. Unavailable chosen/center price1110,gain0; predictive accuracy/regret null with denominators, not measured counterfactual.",
+  "selection": "Nineteen unique configurations represent 21 logical entries. Model selection used development data. Seven secondary contrasts use Holm adjustment.",
+  "statistics": {
+    "active_worker_seconds_ceiling": 172800,
+    "alias_policy": "Shared trajectories require identical weights and experimental conditions. All roles and denominators are retained.",
+    "bootstrap": 10000,
+    "bootstrap_seed": 20261030,
+    "bootstrap_unit": "stratified environment root; equal four slices; fixed training seeds inside root",
+    "closed_loop_episodes_ceiling": 1008,
+    "closed_loop_roots": 48,
+    "closed_loop_roots_per_slice": 12,
+    "confidence": 0.95,
+    "failure": "same fixed10s horizon and original boundary/failure charges; no result-based removal",
+    "generation_gate": "B/C completed; scientific code/weights/analysis manifest committed and verified before new environment generation",
+    "main_weight": 0.01,
+    "measured_delay_runs": 0,
+    "metadata_sha256": "d91b5129cf9c28a16229415e18f0811f01080877c51817b0dec535d97212363d",
+    "no_adaptation_after_opening": true,
+    "offline_transactions_ceiling": 2520,
+    "origins": [
+      100,
+      200,
+      300,
+      400,
+      500,
+      600,
+      700,
+      800,
+      900
+    ],
+    "power": "48 fixed for feasible balanced replication; report intervals/precision, no guaranteed power assertion",
+    "practical_relative_improvement": 0.05,
+    "primary": "relative_extended minus nominal, three fixed learning seeds averaged within each root",
+    "roles": "same nine C roles; 18 learned seed roles plus nominal/ar4/center =21 maximum",
+    "roots": 120,
+    "roots_per_slice": 30,
+    "secondary": [
+      "relative_extended-relative_original",
+      "relative_extended-anchor_extended",
+      "relative_extended-absolute_extended",
+      "relative_extended-fixed_center",
+      "direct_trained_only-fixed_center",
+      "direct_deployment-fixed_center",
+      "ar4-nominal"
+    ],
+    "secondary_test": "two-sided Satterthwaite paired root approximation, Holm family of 7 at .05",
+    "slices": [
+      "id",
+      "space",
+      "task",
+      "time"
+    ]
+  },
+  "test_metadata_rows": [
+    {
+      "action_weight": 0.01,
+      "closed_loop": true,
+      "coefficient_rms": 0.5,
+      "geometry": {
+        "normal": [
+          0.8660254037844387,
+          -0.49999999999999994,
+          0.0
+        ],
+        "offset_m": 0.15,
+        "width_m": 0.15
+      },
+      "id": "p7-test-000",
+      "reference": "lissajous",
+      "root_seed": 193000000,
+      "second_seed": 293000000,
+      "slice": "id",
+      "split": "test",
+      "target_tau": 0.25
+    },
+    {
+      "action_weight": 0.01,
+      "closed_loop": true,
+      "coefficient_rms": 0.5,
+      "geometry": {
+        "normal": [
+          0.8660254037844387,
+          -0.49999999999999994,
+          0.0
+        ],
+        "offset_m": -0.15,
+        "width_m": 0.15
+      },
+      "id": "p7-test-001",
+      "reference": "lissajous",
+      "root_seed": 193000001,
+      "second_seed": 293000001,
+      "slice": "id",
+      "split": "test",
+      "target_tau": 0.5
+    },
+    {
+      "action_weight": 0.01,
+      "closed_loop": true,
+      "coefficient_rms": 0.5,
+      "geometry": {
+        "normal": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "offset_m": 0.15,
+        "width_m": 0.15
+      },
+      "id": "p7-test-002",
+      "reference": "lissajous",
+      "root_seed": 193000002,
+      "second_seed": 293000002,
+      "slice": "id",
+      "split": "test",
+      "target_tau": 0.25
+    },
+    {
+      "action_weight": 0.01,
+      "closed_loop": true,
+      "coefficient_rms": 0.5,
+      "geometry": {
+        "normal": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "offset_m": -0.15,
+        "width_m": 0.15
+      },
+      "id": "p7-test-003",
+      "reference": "lissajous",
+      "root_seed": 193000003,
+      "second_seed": 293000003,
+      "slice": "id",
+      "split": "test",
+      "target_tau": 0.5
+    },
+    {
+      "action_weight": 0.01,
+      "closed_loop": true,
+      "coefficient_rms": 0.5,
+      "geometry": {
+        "normal": [
+          0.8660254037844387,
+          0.49999999999999994,
+          0.0
+        ],
+        "offset_m": 0.15,
+        "width_m": 0.15
+      },
+      "id": "p7-test-004",
+      "reference": "lissajous",
+      "root_seed": 193000004,
+      "second_seed": 293000004,
+      "slice": "id",
+      "split": "test",
+      "target_tau": 0.25
+    },
+    {
+      "action_weight": 0.01,
+      "closed_loop": true,
+      "coefficient_rms": 0.5,
+      "geometry": {
+        "normal": [
+          0.8660254037844387,
+          0.49999999999999994,
+          0.0
+        ],
+        "offset_m": -0.15,
+        "width_m": 0.15
+      },
+      "id": "p7-test-005",
+      "reference": "lissajous",
+      "root_seed": 193000005,
+      "second_seed": 293000005,
+      "slice": "id",
+      "split": "test",
+      "target_tau": 0.5
+    },
+    {
+      "action_weight": 0.01,
+      "closed_loop": true,
+      "coefficient_rms": 0.5,
+      "geometry": {
+        "normal": [
+          0.8660254037844387,
+          -0.49999999999999994,
+          0.0
+        ],
+        "offset_m": -0.15,
+        "width_m": 0.15
+      },
+      "id": "p7-test-006",
+      "reference": "lissajous",
+      "root_seed": 193000006,
+      "second_seed": 293000006,
+      "slice": "id",
+      "split": "test",
+      "target_tau": 0.25
+    },
+    {
+      "action_weight": 0.01,
+      "closed_loop": true,
+      "coefficient_rms": 0.5,
+      "geometry": {
+        "normal": [
+          0.8660254037844387,
+          -0.49999999999999994,
+          0.0
+        ],
+        "offset_m": 0.15,
+        "width_m": 0.15
+      },
+      "id": "p7-test-007",
+      "reference": "lissajous",
+      "root_seed": 193000007,
+      "second_seed": 293000007,
+      "slice": "id",
+      "split": "test",
+      "target_tau": 0.5
+    },
+    {
+      "action_weight": 0.01,
+      "closed_loop": true,
+      "coefficient_rms": 0.5,
+      "geometry": {
+        "normal": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "offset_m": -0.15,
+        "width_m": 0.15
+      },
+      "id": "p7-test-008",
+      "reference": "lissajous",
+      "root_seed": 193000008,
+      "second_seed": 293000008,
+      "slice": "id",
+      "split": "test",
+      "target_tau": 0.25
+    },
+    {
+      "action_weight": 0.01,
+      "closed_loop": true,
+      "coefficient_rms": 0.5,
+      "geometry": {
+        "normal": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "offset_m": 0.15,
+        "width_m": 0.15
+      },
+      "id": "p7-test-009",
+      "reference": "lissajous",
+      "root_seed": 193000009,
+      "second_seed": 293000009,
+      "slice": "id",
+      "split": "test",
+      "target_tau": 0.5
+    },
+    {
+      "action_weight": 0.01,
+      "closed_loop": true,
+      "coefficient_rms": 0.5,
+      "geometry": {
+        "normal": [
+          0.8660254037844387,
+          0.49999999999999994,
+          0.0
+        ],
+        "offset_m": -0.15,
+        "width_m": 0.15
+      },
+      "id": "p7-test-010",
+      "reference": "lissajous",
+      "root_seed": 193000010,
+      "second_seed": 293000010,
+      "slice": "id",
+      "split": "test",
+      "target_tau": 0.25
+    },
+    {
+      "action_weight": 0.01,
+      "closed_loop": true,
+      "coefficient_rms": 0.5,
+      "geometry": {
+        "normal": [
+          0.8660254037844387,
+          0.49999999999999994,
+          0.0
+        ],
+        "offset_m": 0.15,
+        "width_m": 0.15
+      },
+      "id": "p7-test-011",
+      "reference": "lissajous",
+      "root_seed": 193000011,
+      "second_seed": 293000011,
+      "slice": "id",
+      "split": "test",
+      "target_tau": 0.5
+    },
+    {
+      "action_weight": 0.01,
+      "closed_loop": false,
+      "coefficient_rms": 0.5,
+      "geometry": {
+        "normal": [
+          0.8660254037844387,
+          -0.49999999999999994,
+          0.0
+        ],
+        "offset_m": 0.15,
+        "width_m": 0.15
+      },
+      "id": "p7-test-012",
+      "reference": "lissajous",
+      "root_seed": 193000012,
+      "second_seed": 293000012,
+      "slice": "id",
+      "split": "test",
+      "target_tau": 0.25
+    },
+    {
+      "action_weight": 0.01,
+      "closed_loop": false,
+      "coefficient_rms": 0.5,
+      "geometry": {
+        "normal": [
+          0.8660254037844387,
+          -0.49999999999999994,
+          0.0
+        ],
+        "offset_m": -0.15,
+        "width_m": 0.15
+      },
+      "id": "p7-test-013",
+      "reference": "lissajous",
+      "root_seed": 193000013,
+      "second_seed": 293000013,
+      "slice": "id",
+      "split": "test",
+      "target_tau": 0.5
+    },
+    {
+      "action_weight": 0.01,
+      "closed_loop": false,
+      "coefficient_rms": 0.5,
+      "geometry": {
+        "normal": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "offset_m": 0.15,
+        "width_m": 0.15
+      },
+      "id": "p7-test-014",
+      "reference": "lissajous",
+      "root_seed": 193000014,
+      "second_seed": 293000014,
+      "slice": "id",
+      "split": "test",
+      "target_tau": 0.25
+    },
+    {
+      "action_weight": 0.01,
+      "closed_loop": false,
+      "coefficient_rms": 0.5,
+      "geometry": {
+        "normal": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "offset_m": -0.15,
+        "width_m": 0.15
+      },
+      "id": "p7-test-015",
+      "reference": "lissajous",
+      "root_seed": 193000015,
+      "second_seed": 293000015,
+      "slice": "id",
+      "split": "test",
+      "target_tau": 0.5
+    },
+    {
+      "action_weight": 0.01,
+      "closed_loop": false,
+      "coefficient_rms": 0.5,
+      "geometry": {
+        "normal": [
+          0.8660254037844387,
+          0.49999999999999994,
+          0.0
+        ],
+        "offset_m": 0.15,
+        "width_m": 0.15
+      },
+      "id": "p7-test-016",
+      "reference": "lissajous",
+      "root_seed": 193000016,
+      "second_seed": 293000016,
+      "slice": "id",
+      "split": "test",
+      "target_tau": 0.25
+    },
+    {
+      "action_weight": 0.01,
+      "closed_loop": false,
+      "coefficient_rms": 0.5,
+      "geometry": {
+        "normal": [
+          0.8660254037844387,
+          0.49999999999999994,
+          0.0
+        ],
+        "offset_m": -0.15,
+        "width_m": 0.15
+      },
+      "id": "p7-test-017",
+      "reference": "lissajous",
+      "root_seed": 193000017,
+      "second_seed": 293000017,
+      "slice": "id",
+      "split": "test",
+      "target_tau": 0.5
+    },
+    {
+      "action_weight": 0.01,
+      "closed_loop": false,
+      "coefficient_rms": 0.5,
+      "geometry": {
+        "normal": [
+          0.8660254037844387,
+          -0.49999999999999994,
+          0.0
+        ],
+        "offset_m": -0.15,
+        "width_m": 0.15
+      },
+      "id": "p7-test-018",
+      "reference": "lissajous",
+      "root_seed": 193000018,
+      "second_seed": 293000018,
+      "slice": "id",
+      "split": "test",
+      "target_tau": 0.25
+    },
+    {
+      "action_weight": 0.01,
+      "closed_loop": false,
+      "coefficient_rms": 0.5,
+      "geometry": {
+        "normal": [
+          0.8660254037844387,
+          -0.49999999999999994,
+          0.0
+        ],
+        "offset_m": 0.15,
+        "width_m": 0.15
+      },
+      "id": "p7-test-019",
+      "reference": "lissajous",
+      "root_seed": 193000019,
+      "second_seed": 293000019,
+      "slice": "id",
+      "split": "test",
+      "target_tau": 0.5
+    },
+    {
+      "action_weight": 0.01,
+      "closed_loop": false,
+      "coefficient_rms": 0.5,
+      "geometry": {
+        "normal": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "offset_m": -0.15,
+        "width_m": 0.15
+      },
+      "id": "p7-test-020",
+      "reference": "lissajous",
+      "root_seed": 193000020,
+      "second_seed": 293000020,
+      "slice": "id",
+      "split": "test",
+      "target_tau": 0.25
+    },
+    {
+      "action_weight": 0.01,
+      "closed_loop": false,
+      "coefficient_rms": 0.5,
+      "geometry": {
+        "normal": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "offset_m": 0.15,
+        "width_m": 0.15
+      },
+      "id": "p7-test-021",
+      "reference": "lissajous",
+      "root_seed": 193000021,
+      "second_seed": 293000021,
+      "slice": "id",
+      "split": "test",
+      "target_tau": 0.5
+    },
+    {
+      "action_weight": 0.01,
+      "closed_loop": false,
+      "coefficient_rms": 0.5,
+      "geometry": {
+        "normal": [
+          0.8660254037844387,
+          0.49999999999999994,
+          0.0
+        ],
+        "offset_m": -0.15,
+        "width_m": 0.15
+      },
+      "id": "p7-test-022",
+      "reference": "lissajous",
+      "root_seed": 193000022,
+      "second_seed": 293000022,
+      "slice": "id",
+      "split": "test",
+      "target_tau": 0.25
+    },
+    {
+      "action_weight": 0.01,
+      "closed_loop": false,
+      "coefficient_rms": 0.5,
+      "geometry": {
+        "normal": [
+          0.8660254037844387,
+          0.49999999999999994,
+          0.0
+        ],
+        "offset_m": 0.15,
+        "width_m": 0.15
+      },
+      "id": "p7-test-023",
+      "reference": "lissajous",
+      "root_seed": 193000023,
+      "second_seed": 293000023,
+      "slice": "id",
+      "split": "test",
+      "target_tau": 0.5
+    },
+    {
+      "action_weight": 0.01,
+      "closed_loop": false,
+      "coefficient_rms": 0.5,
+      "geometry": {
+        "normal": [
+          0.8660254037844387,
+          -0.49999999999999994,
+          0.0
+        ],
+        "offset_m": 0.15,
+        "width_m": 0.15
+      },
+      "id": "p7-test-024",
+      "reference": "lissajous",
+      "root_seed": 193000024,
+      "second_seed": 293000024,
+      "slice": "id",
+      "split": "test",
+      "target_tau": 0.25
+    },
+    {
+      "action_weight": 0.01,
+      "closed_loop": false,
+      "coefficient_rms": 0.5,
+      "geometry": {
+        "normal": [
+          0.8660254037844387,
+          -0.49999999999999994,
+          0.0
+        ],
+        "offset_m": -0.15,
+        "width_m": 0.15
+      },
+      "id": "p7-test-025",
+      "reference": "lissajous",
+      "root_seed": 193000025,
+      "second_seed": 293000025,
+      "slice": "id",
+      "split": "test",
+      "target_tau": 0.5
+    },
+    {
+      "action_weight": 0.01,
+      "closed_loop": false,
+      "coefficient_rms": 0.5,
+      "geometry": {
+        "normal": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "offset_m": 0.15,
+        "width_m": 0.15
+      },
+      "id": "p7-test-026",
+      "reference": "lissajous",
+      "root_seed": 193000026,
+      "second_seed": 293000026,
+      "slice": "id",
+      "split": "test",
+      "target_tau": 0.25
+    },
+    {
+      "action_weight": 0.01,
+      "closed_loop": false,
+      "coefficient_rms": 0.5,
+      "geometry": {
+        "normal": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "offset_m": -0.15,
+        "width_m": 0.15
+      },
+      "id": "p7-test-027",
+      "reference": "lissajous",
+      "root_seed": 193000027,
+      "second_seed": 293000027,
+      "slice": "id",
+      "split": "test",
+      "target_tau": 0.5
+    },
+    {
+      "action_weight": 0.01,
+      "closed_loop": false,
+      "coefficient_rms": 0.5,
+      "geometry": {
+        "normal": [
+          0.8660254037844387,
+          0.49999999999999994,
+          0.0
+        ],
+        "offset_m": 0.15,
+        "width_m": 0.15
+      },
+      "id": "p7-test-028",
+      "reference": "lissajous",
+      "root_seed": 193000028,
+      "second_seed": 293000028,
+      "slice": "id",
+      "split": "test",
+      "target_tau": 0.25
+    },
+    {
+      "action_weight": 0.01,
+      "closed_loop": false,
+      "coefficient_rms": 0.5,
+      "geometry": {
+        "normal": [
+          0.8660254037844387,
+          0.49999999999999994,
+          0.0
+        ],
+        "offset_m": -0.15,
+        "width_m": 0.15
+      },
+      "id": "p7-test-029",
+      "reference": "lissajous",
+      "root_seed": 193000029,
+      "second_seed": 293000029,
+      "slice": "id",
+      "split": "test",
+      "target_tau": 0.5
+    },
+    {
+      "action_weight": 0.01,
+      "closed_loop": true,
+      "coefficient_rms": 0.5,
+      "geometry": {
+        "normal": [
+          0.5000000000000001,
+          0.8660254037844386,
+          0.0
+        ],
+        "offset_m": 0.15,
+        "width_m": 0.15
+      },
+      "id": "p7-test-030",
+      "reference": "lissajous",
+      "root_seed": 193000030,
+      "second_seed": 293000030,
+      "slice": "space",
+      "split": "test",
+      "target_tau": 0.25
+    },
+    {
+      "action_weight": 0.01,
+      "closed_loop": true,
+      "coefficient_rms": 0.5,
+      "geometry": {
+        "normal": [
+          0.5000000000000001,
+          0.8660254037844386,
+          0.0
+        ],
+        "offset_m": -0.15,
+        "width_m": 0.15
+      },
+      "id": "p7-test-031",
+      "reference": "lissajous",
+      "root_seed": 193000031,
+      "second_seed": 293000031,
+      "slice": "space",
+      "split": "test",
+      "target_tau": 0.5
+    },
+    {
+      "action_weight": 0.01,
+      "closed_loop": true,
+      "coefficient_rms": 0.5,
+      "geometry": {
+        "normal": [
+          0.5000000000000001,
+          0.8660254037844386,
+          0.0
+        ],
+        "offset_m": 0.15,
+        "width_m": 0.15
+      },
+      "id": "p7-test-032",
+      "reference": "lissajous",
+      "root_seed": 193000032,
+      "second_seed": 293000032,
+      "slice": "space",
+      "split": "test",
+      "target_tau": 0.25
+    },
+    {
+      "action_weight": 0.01,
+      "closed_loop": true,
+      "coefficient_rms": 0.5,
+      "geometry": {
+        "normal": [
+          0.5000000000000001,
+          0.8660254037844386,
+          0.0
+        ],
+        "offset_m": -0.15,
+        "width_m": 0.15
+      },
+      "id": "p7-test-033",
+      "reference": "lissajous",
+      "root_seed": 193000033,
+      "second_seed": 293000033,
+      "slice": "space",
+      "split": "test",
+      "target_tau": 0.5
+    },
+    {
+      "action_weight": 0.01,
+      "closed_loop": true,
+      "coefficient_rms": 0.5,
+      "geometry": {
+        "normal": [
+          0.5000000000000001,
+          0.8660254037844386,
+          0.0
+        ],
+        "offset_m": 0.15,
+        "width_m": 0.15
+      },
+      "id": "p7-test-034",
+      "reference": "lissajous",
+      "root_seed": 193000034,
+      "second_seed": 293000034,
+      "slice": "space",
+      "split": "test",
+      "target_tau": 0.25
+    },
+    {
+      "action_weight": 0.01,
+      "closed_loop": true,
+      "coefficient_rms": 0.5,
+      "geometry": {
+        "normal": [
+          0.5000000000000001,
+          0.8660254037844386,
+          0.0
+        ],
+        "offset_m": -0.15,
+        "width_m": 0.15
+      },
+      "id": "p7-test-035",
+      "reference": "lissajous",
+      "root_seed": 193000035,
+      "second_seed": 293000035,
+      "slice": "space",
+      "split": "test",
+      "target_tau": 0.5
+    },
+    {
+      "action_weight": 0.01,
+      "closed_loop": true,
+      "coefficient_rms": 0.5,
+      "geometry": {
+        "normal": [
+          0.5000000000000001,
+          0.8660254037844386,
+          0.0
+        ],
+        "offset_m": -0.15,
+        "width_m": 0.15
+      },
+      "id": "p7-test-036",
+      "reference": "lissajous",
+      "root_seed": 193000036,
+      "second_seed": 293000036,
+      "slice": "space",
+      "split": "test",
+      "target_tau": 0.25
+    },
+    {
+      "action_weight": 0.01,
+      "closed_loop": true,
+      "coefficient_rms": 0.5,
+      "geometry": {
+        "normal": [
+          0.5000000000000001,
+          0.8660254037844386,
+          0.0
+        ],
+        "offset_m": 0.15,
+        "width_m": 0.15
+      },
+      "id": "p7-test-037",
+      "reference": "lissajous",
+      "root_seed": 193000037,
+      "second_seed": 293000037,
+      "slice": "space",
+      "split": "test",
+      "target_tau": 0.5
+    },
+    {
+      "action_weight": 0.01,
+      "closed_loop": true,
+      "coefficient_rms": 0.5,
+      "geometry": {
+        "normal": [
+          0.5000000000000001,
+          0.8660254037844386,
+          0.0
+        ],
+        "offset_m": -0.15,
+        "width_m": 0.15
+      },
+      "id": "p7-test-038",
+      "reference": "lissajous",
+      "root_seed": 193000038,
+      "second_seed": 293000038,
+      "slice": "space",
+      "split": "test",
+      "target_tau": 0.25
+    },
+    {
+      "action_weight": 0.01,
+      "closed_loop": true,
+      "coefficient_rms": 0.5,
+      "geometry": {
+        "normal": [
+          0.5000000000000001,
+          0.8660254037844386,
+          0.0
+        ],
+        "offset_m": 0.15,
+        "width_m": 0.15
+      },
+      "id": "p7-test-039",
+      "reference": "lissajous",
+      "root_seed": 193000039,
+      "second_seed": 293000039,
+      "slice": "space",
+      "split": "test",
+      "target_tau": 0.5
+    },
+    {
+      "action_weight": 0.01,
+      "closed_loop": true,
+      "coefficient_rms": 0.5,
+      "geometry": {
+        "normal": [
+          0.5000000000000001,
+          0.8660254037844386,
+          0.0
+        ],
+        "offset_m": -0.15,
+        "width_m": 0.15
+      },
+      "id": "p7-test-040",
+      "reference": "lissajous",
+      "root_seed": 193000040,
+      "second_seed": 293000040,
+      "slice": "space",
+      "split": "test",
+      "target_tau": 0.25
+    },
+    {
+      "action_weight": 0.01,
+      "closed_loop": true,
+      "coefficient_rms": 0.5,
+      "geometry": {
+        "normal": [
+          0.5000000000000001,
+          0.8660254037844386,
+          0.0
+        ],
+        "offset_m": 0.15,
+        "width_m": 0.15
+      },
+      "id": "p7-test-041",
+      "reference": "lissajous",
+      "root_seed": 193000041,
+      "second_seed": 293000041,
+      "slice": "space",
+      "split": "test",
+      "target_tau": 0.5
+    },
+    {
+      "action_weight": 0.01,
+      "closed_loop": false,
+      "coefficient_rms": 0.5,
+      "geometry": {
+        "normal": [
+          0.5000000000000001,
+          0.8660254037844386,
+          0.0
+        ],
+        "offset_m": 0.15,
+        "width_m": 0.15
+      },
+      "id": "p7-test-042",
+      "reference": "lissajous",
+      "root_seed": 193000042,
+      "second_seed": 293000042,
+      "slice": "space",
+      "split": "test",
+      "target_tau": 0.25
+    },
+    {
+      "action_weight": 0.01,
+      "closed_loop": false,
+      "coefficient_rms": 0.5,
+      "geometry": {
+        "normal": [
+          0.5000000000000001,
+          0.8660254037844386,
+          0.0
+        ],
+        "offset_m": -0.15,
+        "width_m": 0.15
+      },
+      "id": "p7-test-043",
+      "reference": "lissajous",
+      "root_seed": 193000043,
+      "second_seed": 293000043,
+      "slice": "space",
+      "split": "test",
+      "target_tau": 0.5
+    },
+    {
+      "action_weight": 0.01,
+      "closed_loop": false,
+      "coefficient_rms": 0.5,
+      "geometry": {
+        "normal": [
+          0.5000000000000001,
+          0.8660254037844386,
+          0.0
+        ],
+        "offset_m": 0.15,
+        "width_m": 0.15
+      },
+      "id": "p7-test-044",
+      "reference": "lissajous",
+      "root_seed": 193000044,
+      "second_seed": 293000044,
+      "slice": "space",
+      "split": "test",
+      "target_tau": 0.25
+    },
+    {
+      "action_weight": 0.01,
+      "closed_loop": false,
+      "coefficient_rms": 0.5,
+      "geometry": {
+        "normal": [
+          0.5000000000000001,
+          0.8660254037844386,
+          0.0
+        ],
+        "offset_m": -0.15,
+        "width_m": 0.15
+      },
+      "id": "p7-test-045",
+      "reference": "lissajous",
+      "root_seed": 193000045,
+      "second_seed": 293000045,
+      "slice": "space",
+      "split": "test",
+      "target_tau": 0.5
+    },
+    {
+      "action_weight": 0.01,
+      "closed_loop": false,
+      "coefficient_rms": 0.5,
+      "geometry": {
+        "normal": [
+          0.5000000000000001,
+          0.8660254037844386,
+          0.0
+        ],
+        "offset_m": 0.15,
+        "width_m": 0.15
+      },
+      "id": "p7-test-046",
+      "reference": "lissajous",
+      "root_seed": 193000046,
+      "second_seed": 293000046,
+      "slice": "space",
+      "split": "test",
+      "target_tau": 0.25
+    },
+    {
+      "action_weight": 0.01,
+      "closed_loop": false,
+      "coefficient_rms": 0.5,
+      "geometry": {
+        "normal": [
+          0.5000000000000001,
+          0.8660254037844386,
+          0.0
+        ],
+        "offset_m": -0.15,
+        "width_m": 0.15
+      },
+      "id": "p7-test-047",
+      "reference": "lissajous",
+      "root_seed": 193000047,
+      "second_seed": 293000047,
+      "slice": "space",
+      "split": "test",
+      "target_tau": 0.5
+    },
+    {
+      "action_weight": 0.01,
+      "closed_loop": false,
+      "coefficient_rms": 0.5,
+      "geometry": {
+        "normal": [
+          0.5000000000000001,
+          0.8660254037844386,
+          0.0
+        ],
+        "offset_m": -0.15,
+        "width_m": 0.15
+      },
+      "id": "p7-test-048",
+      "reference": "lissajous",
+      "root_seed": 193000048,
+      "second_seed": 293000048,
+      "slice": "space",
+      "split": "test",
+      "target_tau": 0.25
+    },
+    {
+      "action_weight": 0.01,
+      "closed_loop": false,
+      "coefficient_rms": 0.5,
+      "geometry": {
+        "normal": [
+          0.5000000000000001,
+          0.8660254037844386,
+          0.0
+        ],
+        "offset_m": 0.15,
+        "width_m": 0.15
+      },
+      "id": "p7-test-049",
+      "reference": "lissajous",
+      "root_seed": 193000049,
+      "second_seed": 293000049,
+      "slice": "space",
+      "split": "test",
+      "target_tau": 0.5
+    },
+    {
+      "action_weight": 0.01,
+      "closed_loop": false,
+      "coefficient_rms": 0.5,
+      "geometry": {
+        "normal": [
+          0.5000000000000001,
+          0.8660254037844386,
+          0.0
+        ],
+        "offset_m": -0.15,
+        "width_m": 0.15
+      },
+      "id": "p7-test-050",
+      "reference": "lissajous",
+      "root_seed": 193000050,
+      "second_seed": 293000050,
+      "slice": "space",
+      "split": "test",
+      "target_tau": 0.25
+    },
+    {
+      "action_weight": 0.01,
+      "closed_loop": false,
+      "coefficient_rms": 0.5,
+      "geometry": {
+        "normal": [
+          0.5000000000000001,
+          0.8660254037844386,
+          0.0
+        ],
+        "offset_m": 0.15,
+        "width_m": 0.15
+      },
+      "id": "p7-test-051",
+      "reference": "lissajous",
+      "root_seed": 193000051,
+      "second_seed": 293000051,
+      "slice": "space",
+      "split": "test",
+      "target_tau": 0.5
+    },
+    {
+      "action_weight": 0.01,
+      "closed_loop": false,
+      "coefficient_rms": 0.5,
+      "geometry": {
+        "normal": [
+          0.5000000000000001,
+          0.8660254037844386,
+          0.0
+        ],
+        "offset_m": -0.15,
+        "width_m": 0.15
+      },
+      "id": "p7-test-052",
+      "reference": "lissajous",
+      "root_seed": 193000052,
+      "second_seed": 293000052,
+      "slice": "space",
+      "split": "test",
+      "target_tau": 0.25
+    },
+    {
+      "action_weight": 0.01,
+      "closed_loop": false,
+      "coefficient_rms": 0.5,
+      "geometry": {
+        "normal": [
+          0.5000000000000001,
+          0.8660254037844386,
+          0.0
+        ],
+        "offset_m": 0.15,
+        "width_m": 0.15
+      },
+      "id": "p7-test-053",
+      "reference": "lissajous",
+      "root_seed": 193000053,
+      "second_seed": 293000053,
+      "slice": "space",
+      "split": "test",
+      "target_tau": 0.5
+    },
+    {
+      "action_weight": 0.01,
+      "closed_loop": false,
+      "coefficient_rms": 0.5,
+      "geometry": {
+        "normal": [
+          0.5000000000000001,
+          0.8660254037844386,
+          0.0
+        ],
+        "offset_m": 0.15,
+        "width_m": 0.15
+      },
+      "id": "p7-test-054",
+      "reference": "lissajous",
+      "root_seed": 193000054,
+      "second_seed": 293000054,
+      "slice": "space",
+      "split": "test",
+      "target_tau": 0.25
+    },
+    {
+      "action_weight": 0.01,
+      "closed_loop": false,
+      "coefficient_rms": 0.5,
+      "geometry": {
+        "normal": [
+          0.5000000000000001,
+          0.8660254037844386,
+          0.0
+        ],
+        "offset_m": -0.15,
+        "width_m": 0.15
+      },
+      "id": "p7-test-055",
+      "reference": "lissajous",
+      "root_seed": 193000055,
+      "second_seed": 293000055,
+      "slice": "space",
+      "split": "test",
+      "target_tau": 0.5
+    },
+    {
+      "action_weight": 0.01,
+      "closed_loop": false,
+      "coefficient_rms": 0.5,
+      "geometry": {
+        "normal": [
+          0.5000000000000001,
+          0.8660254037844386,
+          0.0
+        ],
+        "offset_m": 0.15,
+        "width_m": 0.15
+      },
+      "id": "p7-test-056",
+      "reference": "lissajous",
+      "root_seed": 193000056,
+      "second_seed": 293000056,
+      "slice": "space",
+      "split": "test",
+      "target_tau": 0.25
+    },
+    {
+      "action_weight": 0.01,
+      "closed_loop": false,
+      "coefficient_rms": 0.5,
+      "geometry": {
+        "normal": [
+          0.5000000000000001,
+          0.8660254037844386,
+          0.0
+        ],
+        "offset_m": -0.15,
+        "width_m": 0.15
+      },
+      "id": "p7-test-057",
+      "reference": "lissajous",
+      "root_seed": 193000057,
+      "second_seed": 293000057,
+      "slice": "space",
+      "split": "test",
+      "target_tau": 0.5
+    },
+    {
+      "action_weight": 0.01,
+      "closed_loop": false,
+      "coefficient_rms": 0.5,
+      "geometry": {
+        "normal": [
+          0.5000000000000001,
+          0.8660254037844386,
+          0.0
+        ],
+        "offset_m": 0.15,
+        "width_m": 0.15
+      },
+      "id": "p7-test-058",
+      "reference": "lissajous",
+      "root_seed": 193000058,
+      "second_seed": 293000058,
+      "slice": "space",
+      "split": "test",
+      "target_tau": 0.25
+    },
+    {
+      "action_weight": 0.01,
+      "closed_loop": false,
+      "coefficient_rms": 0.5,
+      "geometry": {
+        "normal": [
+          0.5000000000000001,
+          0.8660254037844386,
+          0.0
+        ],
+        "offset_m": -0.15,
+        "width_m": 0.15
+      },
+      "id": "p7-test-059",
+      "reference": "lissajous",
+      "root_seed": 193000059,
+      "second_seed": 293000059,
+      "slice": "space",
+      "split": "test",
+      "target_tau": 0.5
+    },
+    {
+      "action_weight": 0.01,
+      "closed_loop": true,
+      "coefficient_rms": 0.5,
+      "geometry": {
+        "normal": [
+          0.8660254037844387,
+          -0.49999999999999994,
+          0.0
+        ],
+        "offset_m": 0.15,
+        "width_m": 0.15
+      },
+      "id": "p7-test-060",
+      "reference": "circle",
+      "root_seed": 193000060,
+      "second_seed": 293000060,
+      "slice": "task",
+      "split": "test",
+      "target_tau": 0.25
+    },
+    {
+      "action_weight": 0.01,
+      "closed_loop": true,
+      "coefficient_rms": 0.5,
+      "geometry": {
+        "normal": [
+          0.8660254037844387,
+          -0.49999999999999994,
+          0.0
+        ],
+        "offset_m": -0.15,
+        "width_m": 0.15
+      },
+      "id": "p7-test-061",
+      "reference": "circle",
+      "root_seed": 193000061,
+      "second_seed": 293000061,
+      "slice": "task",
+      "split": "test",
+      "target_tau": 0.5
+    },
+    {
+      "action_weight": 0.01,
+      "closed_loop": true,
+      "coefficient_rms": 0.5,
+      "geometry": {
+        "normal": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "offset_m": 0.15,
+        "width_m": 0.15
+      },
+      "id": "p7-test-062",
+      "reference": "circle",
+      "root_seed": 193000062,
+      "second_seed": 293000062,
+      "slice": "task",
+      "split": "test",
+      "target_tau": 0.25
+    },
+    {
+      "action_weight": 0.01,
+      "closed_loop": true,
+      "coefficient_rms": 0.5,
+      "geometry": {
+        "normal": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "offset_m": -0.15,
+        "width_m": 0.15
+      },
+      "id": "p7-test-063",
+      "reference": "circle",
+      "root_seed": 193000063,
+      "second_seed": 293000063,
+      "slice": "task",
+      "split": "test",
+      "target_tau": 0.5
+    },
+    {
+      "action_weight": 0.01,
+      "closed_loop": true,
+      "coefficient_rms": 0.5,
+      "geometry": {
+        "normal": [
+          0.8660254037844387,
+          0.49999999999999994,
+          0.0
+        ],
+        "offset_m": 0.15,
+        "width_m": 0.15
+      },
+      "id": "p7-test-064",
+      "reference": "circle",
+      "root_seed": 193000064,
+      "second_seed": 293000064,
+      "slice": "task",
+      "split": "test",
+      "target_tau": 0.25
+    },
+    {
+      "action_weight": 0.01,
+      "closed_loop": true,
+      "coefficient_rms": 0.5,
+      "geometry": {
+        "normal": [
+          0.8660254037844387,
+          0.49999999999999994,
+          0.0
+        ],
+        "offset_m": -0.15,
+        "width_m": 0.15
+      },
+      "id": "p7-test-065",
+      "reference": "circle",
+      "root_seed": 193000065,
+      "second_seed": 293000065,
+      "slice": "task",
+      "split": "test",
+      "target_tau": 0.5
+    },
+    {
+      "action_weight": 0.01,
+      "closed_loop": true,
+      "coefficient_rms": 0.5,
+      "geometry": {
+        "normal": [
+          0.8660254037844387,
+          -0.49999999999999994,
+          0.0
+        ],
+        "offset_m": -0.15,
+        "width_m": 0.15
+      },
+      "id": "p7-test-066",
+      "reference": "circle",
+      "root_seed": 193000066,
+      "second_seed": 293000066,
+      "slice": "task",
+      "split": "test",
+      "target_tau": 0.25
+    },
+    {
+      "action_weight": 0.01,
+      "closed_loop": true,
+      "coefficient_rms": 0.5,
+      "geometry": {
+        "normal": [
+          0.8660254037844387,
+          -0.49999999999999994,
+          0.0
+        ],
+        "offset_m": 0.15,
+        "width_m": 0.15
+      },
+      "id": "p7-test-067",
+      "reference": "circle",
+      "root_seed": 193000067,
+      "second_seed": 293000067,
+      "slice": "task",
+      "split": "test",
+      "target_tau": 0.5
+    },
+    {
+      "action_weight": 0.01,
+      "closed_loop": true,
+      "coefficient_rms": 0.5,
+      "geometry": {
+        "normal": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "offset_m": -0.15,
+        "width_m": 0.15
+      },
+      "id": "p7-test-068",
+      "reference": "circle",
+      "root_seed": 193000068,
+      "second_seed": 293000068,
+      "slice": "task",
+      "split": "test",
+      "target_tau": 0.25
+    },
+    {
+      "action_weight": 0.01,
+      "closed_loop": true,
+      "coefficient_rms": 0.5,
+      "geometry": {
+        "normal": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "offset_m": 0.15,
+        "width_m": 0.15
+      },
+      "id": "p7-test-069",
+      "reference": "circle",
+      "root_seed": 193000069,
+      "second_seed": 293000069,
+      "slice": "task",
+      "split": "test",
+      "target_tau": 0.5
+    },
+    {
+      "action_weight": 0.01,
+      "closed_loop": true,
+      "coefficient_rms": 0.5,
+      "geometry": {
+        "normal": [
+          0.8660254037844387,
+          0.49999999999999994,
+          0.0
+        ],
+        "offset_m": -0.15,
+        "width_m": 0.15
+      },
+      "id": "p7-test-070",
+      "reference": "circle",
+      "root_seed": 193000070,
+      "second_seed": 293000070,
+      "slice": "task",
+      "split": "test",
+      "target_tau": 0.25
+    },
+    {
+      "action_weight": 0.01,
+      "closed_loop": true,
+      "coefficient_rms": 0.5,
+      "geometry": {
+        "normal": [
+          0.8660254037844387,
+          0.49999999999999994,
+          0.0
+        ],
+        "offset_m": 0.15,
+        "width_m": 0.15
+      },
+      "id": "p7-test-071",
+      "reference": "circle",
+      "root_seed": 193000071,
+      "second_seed": 293000071,
+      "slice": "task",
+      "split": "test",
+      "target_tau": 0.5
+    },
+    {
+      "action_weight": 0.01,
+      "closed_loop": false,
+      "coefficient_rms": 0.5,
+      "geometry": {
+        "normal": [
+          0.8660254037844387,
+          -0.49999999999999994,
+          0.0
+        ],
+        "offset_m": 0.15,
+        "width_m": 0.15
+      },
+      "id": "p7-test-072",
+      "reference": "circle",
+      "root_seed": 193000072,
+      "second_seed": 293000072,
+      "slice": "task",
+      "split": "test",
+      "target_tau": 0.25
+    },
+    {
+      "action_weight": 0.01,
+      "closed_loop": false,
+      "coefficient_rms": 0.5,
+      "geometry": {
+        "normal": [
+          0.8660254037844387,
+          -0.49999999999999994,
+          0.0
+        ],
+        "offset_m": -0.15,
+        "width_m": 0.15
+      },
+      "id": "p7-test-073",
+      "reference": "circle",
+      "root_seed": 193000073,
+      "second_seed": 293000073,
+      "slice": "task",
+      "split": "test",
+      "target_tau": 0.5
+    },
+    {
+      "action_weight": 0.01,
+      "closed_loop": false,
+      "coefficient_rms": 0.5,
+      "geometry": {
+        "normal": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "offset_m": 0.15,
+        "width_m": 0.15
+      },
+      "id": "p7-test-074",
+      "reference": "circle",
+      "root_seed": 193000074,
+      "second_seed": 293000074,
+      "slice": "task",
+      "split": "test",
+      "target_tau": 0.25
+    },
+    {
+      "action_weight": 0.03,
+      "closed_loop": false,
+      "coefficient_rms": 0.5,
+      "geometry": {
+        "normal": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "offset_m": -0.15,
+        "width_m": 0.15
+      },
+      "id": "p7-test-075",
+      "reference": "lissajous",
+      "root_seed": 193000075,
+      "second_seed": 293000075,
+      "slice": "task",
+      "split": "test",
+      "target_tau": 0.5
+    },
+    {
+      "action_weight": 0.03,
+      "closed_loop": false,
+      "coefficient_rms": 0.5,
+      "geometry": {
+        "normal": [
+          0.8660254037844387,
+          0.49999999999999994,
+          0.0
+        ],
+        "offset_m": 0.15,
+        "width_m": 0.15
+      },
+      "id": "p7-test-076",
+      "reference": "lissajous",
+      "root_seed": 193000076,
+      "second_seed": 293000076,
+      "slice": "task",
+      "split": "test",
+      "target_tau": 0.25
+    },
+    {
+      "action_weight": 0.03,
+      "closed_loop": false,
+      "coefficient_rms": 0.5,
+      "geometry": {
+        "normal": [
+          0.8660254037844387,
+          0.49999999999999994,
+          0.0
+        ],
+        "offset_m": -0.15,
+        "width_m": 0.15
+      },
+      "id": "p7-test-077",
+      "reference": "lissajous",
+      "root_seed": 193000077,
+      "second_seed": 293000077,
+      "slice": "task",
+      "split": "test",
+      "target_tau": 0.5
+    },
+    {
+      "action_weight": 0.03,
+      "closed_loop": false,
+      "coefficient_rms": 0.5,
+      "geometry": {
+        "normal": [
+          0.8660254037844387,
+          -0.49999999999999994,
+          0.0
+        ],
+        "offset_m": -0.15,
+        "width_m": 0.15
+      },
+      "id": "p7-test-078",
+      "reference": "lissajous",
+      "root_seed": 193000078,
+      "second_seed": 293000078,
+      "slice": "task",
+      "split": "test",
+      "target_tau": 0.25
+    },
+    {
+      "action_weight": 0.03,
+      "closed_loop": false,
+      "coefficient_rms": 0.5,
+      "geometry": {
+        "normal": [
+          0.8660254037844387,
+          -0.49999999999999994,
+          0.0
+        ],
+        "offset_m": 0.15,
+        "width_m": 0.15
+      },
+      "id": "p7-test-079",
+      "reference": "lissajous",
+      "root_seed": 193000079,
+      "second_seed": 293000079,
+      "slice": "task",
+      "split": "test",
+      "target_tau": 0.5
+    },
+    {
+      "action_weight": 0.03,
+      "closed_loop": false,
+      "coefficient_rms": 0.5,
+      "geometry": {
+        "normal": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "offset_m": -0.15,
+        "width_m": 0.15
+      },
+      "id": "p7-test-080",
+      "reference": "lissajous",
+      "root_seed": 193000080,
+      "second_seed": 293000080,
+      "slice": "task",
+      "split": "test",
+      "target_tau": 0.25
+    },
+    {
+      "action_weight": 0.03,
+      "closed_loop": false,
+      "coefficient_rms": 0.5,
+      "geometry": {
+        "normal": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "offset_m": 0.15,
+        "width_m": 0.15
+      },
+      "id": "p7-test-081",
+      "reference": "lissajous",
+      "root_seed": 193000081,
+      "second_seed": 293000081,
+      "slice": "task",
+      "split": "test",
+      "target_tau": 0.5
+    },
+    {
+      "action_weight": 0.03,
+      "closed_loop": false,
+      "coefficient_rms": 0.5,
+      "geometry": {
+        "normal": [
+          0.8660254037844387,
+          0.49999999999999994,
+          0.0
+        ],
+        "offset_m": -0.15,
+        "width_m": 0.15
+      },
+      "id": "p7-test-082",
+      "reference": "lissajous",
+      "root_seed": 193000082,
+      "second_seed": 293000082,
+      "slice": "task",
+      "split": "test",
+      "target_tau": 0.25
+    },
+    {
+      "action_weight": 0.03,
+      "closed_loop": false,
+      "coefficient_rms": 0.5,
+      "geometry": {
+        "normal": [
+          0.8660254037844387,
+          0.49999999999999994,
+          0.0
+        ],
+        "offset_m": 0.15,
+        "width_m": 0.15
+      },
+      "id": "p7-test-083",
+      "reference": "lissajous",
+      "root_seed": 193000083,
+      "second_seed": 293000083,
+      "slice": "task",
+      "split": "test",
+      "target_tau": 0.5
+    },
+    {
+      "action_weight": 0.03,
+      "closed_loop": false,
+      "coefficient_rms": 0.5,
+      "geometry": {
+        "normal": [
+          0.8660254037844387,
+          -0.49999999999999994,
+          0.0
+        ],
+        "offset_m": 0.15,
+        "width_m": 0.15
+      },
+      "id": "p7-test-084",
+      "reference": "lissajous",
+      "root_seed": 193000084,
+      "second_seed": 293000084,
+      "slice": "task",
+      "split": "test",
+      "target_tau": 0.25
+    },
+    {
+      "action_weight": 0.03,
+      "closed_loop": false,
+      "coefficient_rms": 0.5,
+      "geometry": {
+        "normal": [
+          0.8660254037844387,
+          -0.49999999999999994,
+          0.0
+        ],
+        "offset_m": -0.15,
+        "width_m": 0.15
+      },
+      "id": "p7-test-085",
+      "reference": "lissajous",
+      "root_seed": 193000085,
+      "second_seed": 293000085,
+      "slice": "task",
+      "split": "test",
+      "target_tau": 0.5
+    },
+    {
+      "action_weight": 0.03,
+      "closed_loop": false,
+      "coefficient_rms": 0.5,
+      "geometry": {
+        "normal": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "offset_m": 0.15,
+        "width_m": 0.15
+      },
+      "id": "p7-test-086",
+      "reference": "lissajous",
+      "root_seed": 193000086,
+      "second_seed": 293000086,
+      "slice": "task",
+      "split": "test",
+      "target_tau": 0.25
+    },
+    {
+      "action_weight": 0.03,
+      "closed_loop": false,
+      "coefficient_rms": 0.5,
+      "geometry": {
+        "normal": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "offset_m": -0.15,
+        "width_m": 0.15
+      },
+      "id": "p7-test-087",
+      "reference": "lissajous",
+      "root_seed": 193000087,
+      "second_seed": 293000087,
+      "slice": "task",
+      "split": "test",
+      "target_tau": 0.5
+    },
+    {
+      "action_weight": 0.03,
+      "closed_loop": false,
+      "coefficient_rms": 0.5,
+      "geometry": {
+        "normal": [
+          0.8660254037844387,
+          0.49999999999999994,
+          0.0
+        ],
+        "offset_m": 0.15,
+        "width_m": 0.15
+      },
+      "id": "p7-test-088",
+      "reference": "lissajous",
+      "root_seed": 193000088,
+      "second_seed": 293000088,
+      "slice": "task",
+      "split": "test",
+      "target_tau": 0.25
+    },
+    {
+      "action_weight": 0.03,
+      "closed_loop": false,
+      "coefficient_rms": 0.5,
+      "geometry": {
+        "normal": [
+          0.8660254037844387,
+          0.49999999999999994,
+          0.0
+        ],
+        "offset_m": -0.15,
+        "width_m": 0.15
+      },
+      "id": "p7-test-089",
+      "reference": "lissajous",
+      "root_seed": 193000089,
+      "second_seed": 293000089,
+      "slice": "task",
+      "split": "test",
+      "target_tau": 0.5
+    },
+    {
+      "action_weight": 0.01,
+      "closed_loop": true,
+      "coefficient_rms": 0.5,
+      "geometry": {
+        "normal": [
+          0.8660254037844387,
+          -0.49999999999999994,
+          0.0
+        ],
+        "offset_m": 0.15,
+        "width_m": 0.15
+      },
+      "id": "p7-test-090",
+      "reference": "lissajous",
+      "root_seed": 193000090,
+      "second_seed": 293000090,
+      "slice": "time",
+      "split": "test",
+      "target_tau": 1.0
+    },
+    {
+      "action_weight": 0.01,
+      "closed_loop": true,
+      "coefficient_rms": 0.5,
+      "geometry": {
+        "normal": [
+          0.8660254037844387,
+          -0.49999999999999994,
+          0.0
+        ],
+        "offset_m": -0.15,
+        "width_m": 0.15
+      },
+      "id": "p7-test-091",
+      "reference": "lissajous",
+      "root_seed": 193000091,
+      "second_seed": 293000091,
+      "slice": "time",
+      "split": "test",
+      "target_tau": 1.0
+    },
+    {
+      "action_weight": 0.01,
+      "closed_loop": true,
+      "coefficient_rms": 0.5,
+      "geometry": {
+        "normal": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "offset_m": 0.15,
+        "width_m": 0.15
+      },
+      "id": "p7-test-092",
+      "reference": "lissajous",
+      "root_seed": 193000092,
+      "second_seed": 293000092,
+      "slice": "time",
+      "split": "test",
+      "target_tau": 1.0
+    },
+    {
+      "action_weight": 0.01,
+      "closed_loop": true,
+      "coefficient_rms": 0.5,
+      "geometry": {
+        "normal": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "offset_m": -0.15,
+        "width_m": 0.15
+      },
+      "id": "p7-test-093",
+      "reference": "lissajous",
+      "root_seed": 193000093,
+      "second_seed": 293000093,
+      "slice": "time",
+      "split": "test",
+      "target_tau": 1.0
+    },
+    {
+      "action_weight": 0.01,
+      "closed_loop": true,
+      "coefficient_rms": 0.5,
+      "geometry": {
+        "normal": [
+          0.8660254037844387,
+          0.49999999999999994,
+          0.0
+        ],
+        "offset_m": 0.15,
+        "width_m": 0.15
+      },
+      "id": "p7-test-094",
+      "reference": "lissajous",
+      "root_seed": 193000094,
+      "second_seed": 293000094,
+      "slice": "time",
+      "split": "test",
+      "target_tau": 1.0
+    },
+    {
+      "action_weight": 0.01,
+      "closed_loop": true,
+      "coefficient_rms": 0.5,
+      "geometry": {
+        "normal": [
+          0.8660254037844387,
+          0.49999999999999994,
+          0.0
+        ],
+        "offset_m": -0.15,
+        "width_m": 0.15
+      },
+      "id": "p7-test-095",
+      "reference": "lissajous",
+      "root_seed": 193000095,
+      "second_seed": 293000095,
+      "slice": "time",
+      "split": "test",
+      "target_tau": 1.0
+    },
+    {
+      "action_weight": 0.01,
+      "closed_loop": true,
+      "coefficient_rms": 0.5,
+      "geometry": {
+        "normal": [
+          0.8660254037844387,
+          -0.49999999999999994,
+          0.0
+        ],
+        "offset_m": -0.15,
+        "width_m": 0.15
+      },
+      "id": "p7-test-096",
+      "reference": "lissajous",
+      "root_seed": 193000096,
+      "second_seed": 293000096,
+      "slice": "time",
+      "split": "test",
+      "target_tau": 1.0
+    },
+    {
+      "action_weight": 0.01,
+      "closed_loop": true,
+      "coefficient_rms": 0.5,
+      "geometry": {
+        "normal": [
+          0.8660254037844387,
+          -0.49999999999999994,
+          0.0
+        ],
+        "offset_m": 0.15,
+        "width_m": 0.15
+      },
+      "id": "p7-test-097",
+      "reference": "lissajous",
+      "root_seed": 193000097,
+      "second_seed": 293000097,
+      "slice": "time",
+      "split": "test",
+      "target_tau": 1.0
+    },
+    {
+      "action_weight": 0.01,
+      "closed_loop": true,
+      "coefficient_rms": 0.5,
+      "geometry": {
+        "normal": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "offset_m": -0.15,
+        "width_m": 0.15
+      },
+      "id": "p7-test-098",
+      "reference": "lissajous",
+      "root_seed": 193000098,
+      "second_seed": 293000098,
+      "slice": "time",
+      "split": "test",
+      "target_tau": 1.0
+    },
+    {
+      "action_weight": 0.01,
+      "closed_loop": true,
+      "coefficient_rms": 0.5,
+      "geometry": {
+        "normal": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "offset_m": 0.15,
+        "width_m": 0.15
+      },
+      "id": "p7-test-099",
+      "reference": "lissajous",
+      "root_seed": 193000099,
+      "second_seed": 293000099,
+      "slice": "time",
+      "split": "test",
+      "target_tau": 1.0
+    },
+    {
+      "action_weight": 0.01,
+      "closed_loop": true,
+      "coefficient_rms": 0.5,
+      "geometry": {
+        "normal": [
+          0.8660254037844387,
+          0.49999999999999994,
+          0.0
+        ],
+        "offset_m": -0.15,
+        "width_m": 0.15
+      },
+      "id": "p7-test-100",
+      "reference": "lissajous",
+      "root_seed": 193000100,
+      "second_seed": 293000100,
+      "slice": "time",
+      "split": "test",
+      "target_tau": 1.0
+    },
+    {
+      "action_weight": 0.01,
+      "closed_loop": true,
+      "coefficient_rms": 0.5,
+      "geometry": {
+        "normal": [
+          0.8660254037844387,
+          0.49999999999999994,
+          0.0
+        ],
+        "offset_m": 0.15,
+        "width_m": 0.15
+      },
+      "id": "p7-test-101",
+      "reference": "lissajous",
+      "root_seed": 193000101,
+      "second_seed": 293000101,
+      "slice": "time",
+      "split": "test",
+      "target_tau": 1.0
+    },
+    {
+      "action_weight": 0.01,
+      "closed_loop": false,
+      "coefficient_rms": 0.5,
+      "geometry": {
+        "normal": [
+          0.8660254037844387,
+          -0.49999999999999994,
+          0.0
+        ],
+        "offset_m": 0.15,
+        "width_m": 0.15
+      },
+      "id": "p7-test-102",
+      "reference": "lissajous",
+      "root_seed": 193000102,
+      "second_seed": 293000102,
+      "slice": "time",
+      "split": "test",
+      "target_tau": 1.0
+    },
+    {
+      "action_weight": 0.01,
+      "closed_loop": false,
+      "coefficient_rms": 0.5,
+      "geometry": {
+        "normal": [
+          0.8660254037844387,
+          -0.49999999999999994,
+          0.0
+        ],
+        "offset_m": -0.15,
+        "width_m": 0.15
+      },
+      "id": "p7-test-103",
+      "reference": "lissajous",
+      "root_seed": 193000103,
+      "second_seed": 293000103,
+      "slice": "time",
+      "split": "test",
+      "target_tau": 1.0
+    },
+    {
+      "action_weight": 0.01,
+      "closed_loop": false,
+      "coefficient_rms": 0.5,
+      "geometry": {
+        "normal": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "offset_m": 0.15,
+        "width_m": 0.15
+      },
+      "id": "p7-test-104",
+      "reference": "lissajous",
+      "root_seed": 193000104,
+      "second_seed": 293000104,
+      "slice": "time",
+      "split": "test",
+      "target_tau": 1.0
+    },
+    {
+      "action_weight": 0.01,
+      "closed_loop": false,
+      "coefficient_rms": 0.5,
+      "geometry": {
+        "normal": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "offset_m": -0.15,
+        "width_m": 0.15
+      },
+      "id": "p7-test-105",
+      "reference": "lissajous",
+      "root_seed": 193000105,
+      "second_seed": 293000105,
+      "slice": "time",
+      "split": "test",
+      "target_tau": 1.0
+    },
+    {
+      "action_weight": 0.01,
+      "closed_loop": false,
+      "coefficient_rms": 0.5,
+      "geometry": {
+        "normal": [
+          0.8660254037844387,
+          0.49999999999999994,
+          0.0
+        ],
+        "offset_m": 0.15,
+        "width_m": 0.15
+      },
+      "id": "p7-test-106",
+      "reference": "lissajous",
+      "root_seed": 193000106,
+      "second_seed": 293000106,
+      "slice": "time",
+      "split": "test",
+      "target_tau": 1.0
+    },
+    {
+      "action_weight": 0.01,
+      "closed_loop": false,
+      "coefficient_rms": 0.5,
+      "geometry": {
+        "normal": [
+          0.8660254037844387,
+          0.49999999999999994,
+          0.0
+        ],
+        "offset_m": -0.15,
+        "width_m": 0.15
+      },
+      "id": "p7-test-107",
+      "reference": "lissajous",
+      "root_seed": 193000107,
+      "second_seed": 293000107,
+      "slice": "time",
+      "split": "test",
+      "target_tau": 1.0
+    },
+    {
+      "action_weight": 0.01,
+      "closed_loop": false,
+      "coefficient_rms": 0.5,
+      "geometry": {
+        "normal": [
+          0.8660254037844387,
+          -0.49999999999999994,
+          0.0
+        ],
+        "offset_m": -0.15,
+        "width_m": 0.15
+      },
+      "id": "p7-test-108",
+      "reference": "lissajous",
+      "root_seed": 193000108,
+      "second_seed": 293000108,
+      "slice": "time",
+      "split": "test",
+      "target_tau": 1.0
+    },
+    {
+      "action_weight": 0.01,
+      "closed_loop": false,
+      "coefficient_rms": 0.5,
+      "geometry": {
+        "normal": [
+          0.8660254037844387,
+          -0.49999999999999994,
+          0.0
+        ],
+        "offset_m": 0.15,
+        "width_m": 0.15
+      },
+      "id": "p7-test-109",
+      "reference": "lissajous",
+      "root_seed": 193000109,
+      "second_seed": 293000109,
+      "slice": "time",
+      "split": "test",
+      "target_tau": 1.0
+    },
+    {
+      "action_weight": 0.01,
+      "closed_loop": false,
+      "coefficient_rms": 0.5,
+      "geometry": {
+        "normal": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "offset_m": -0.15,
+        "width_m": 0.15
+      },
+      "id": "p7-test-110",
+      "reference": "lissajous",
+      "root_seed": 193000110,
+      "second_seed": 293000110,
+      "slice": "time",
+      "split": "test",
+      "target_tau": 1.0
+    },
+    {
+      "action_weight": 0.01,
+      "closed_loop": false,
+      "coefficient_rms": 0.5,
+      "geometry": {
+        "normal": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "offset_m": 0.15,
+        "width_m": 0.15
+      },
+      "id": "p7-test-111",
+      "reference": "lissajous",
+      "root_seed": 193000111,
+      "second_seed": 293000111,
+      "slice": "time",
+      "split": "test",
+      "target_tau": 1.0
+    },
+    {
+      "action_weight": 0.01,
+      "closed_loop": false,
+      "coefficient_rms": 0.5,
+      "geometry": {
+        "normal": [
+          0.8660254037844387,
+          0.49999999999999994,
+          0.0
+        ],
+        "offset_m": -0.15,
+        "width_m": 0.15
+      },
+      "id": "p7-test-112",
+      "reference": "lissajous",
+      "root_seed": 193000112,
+      "second_seed": 293000112,
+      "slice": "time",
+      "split": "test",
+      "target_tau": 1.0
+    },
+    {
+      "action_weight": 0.01,
+      "closed_loop": false,
+      "coefficient_rms": 0.5,
+      "geometry": {
+        "normal": [
+          0.8660254037844387,
+          0.49999999999999994,
+          0.0
+        ],
+        "offset_m": 0.15,
+        "width_m": 0.15
+      },
+      "id": "p7-test-113",
+      "reference": "lissajous",
+      "root_seed": 193000113,
+      "second_seed": 293000113,
+      "slice": "time",
+      "split": "test",
+      "target_tau": 1.0
+    },
+    {
+      "action_weight": 0.01,
+      "closed_loop": false,
+      "coefficient_rms": 0.5,
+      "geometry": {
+        "normal": [
+          0.8660254037844387,
+          -0.49999999999999994,
+          0.0
+        ],
+        "offset_m": 0.15,
+        "width_m": 0.15
+      },
+      "id": "p7-test-114",
+      "reference": "lissajous",
+      "root_seed": 193000114,
+      "second_seed": 293000114,
+      "slice": "time",
+      "split": "test",
+      "target_tau": 1.0
+    },
+    {
+      "action_weight": 0.01,
+      "closed_loop": false,
+      "coefficient_rms": 0.5,
+      "geometry": {
+        "normal": [
+          0.8660254037844387,
+          -0.49999999999999994,
+          0.0
+        ],
+        "offset_m": -0.15,
+        "width_m": 0.15
+      },
+      "id": "p7-test-115",
+      "reference": "lissajous",
+      "root_seed": 193000115,
+      "second_seed": 293000115,
+      "slice": "time",
+      "split": "test",
+      "target_tau": 1.0
+    },
+    {
+      "action_weight": 0.01,
+      "closed_loop": false,
+      "coefficient_rms": 0.5,
+      "geometry": {
+        "normal": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "offset_m": 0.15,
+        "width_m": 0.15
+      },
+      "id": "p7-test-116",
+      "reference": "lissajous",
+      "root_seed": 193000116,
+      "second_seed": 293000116,
+      "slice": "time",
+      "split": "test",
+      "target_tau": 1.0
+    },
+    {
+      "action_weight": 0.01,
+      "closed_loop": false,
+      "coefficient_rms": 0.5,
+      "geometry": {
+        "normal": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "offset_m": -0.15,
+        "width_m": 0.15
+      },
+      "id": "p7-test-117",
+      "reference": "lissajous",
+      "root_seed": 193000117,
+      "second_seed": 293000117,
+      "slice": "time",
+      "split": "test",
+      "target_tau": 1.0
+    },
+    {
+      "action_weight": 0.01,
+      "closed_loop": false,
+      "coefficient_rms": 0.5,
+      "geometry": {
+        "normal": [
+          0.8660254037844387,
+          0.49999999999999994,
+          0.0
+        ],
+        "offset_m": 0.15,
+        "width_m": 0.15
+      },
+      "id": "p7-test-118",
+      "reference": "lissajous",
+      "root_seed": 193000118,
+      "second_seed": 293000118,
+      "slice": "time",
+      "split": "test",
+      "target_tau": 1.0
+    },
+    {
+      "action_weight": 0.01,
+      "closed_loop": false,
+      "coefficient_rms": 0.5,
+      "geometry": {
+        "normal": [
+          0.8660254037844387,
+          0.49999999999999994,
+          0.0
+        ],
+        "offset_m": -0.15,
+        "width_m": 0.15
+      },
+      "id": "p7-test-119",
+      "reference": "lissajous",
+      "root_seed": 193000119,
+      "second_seed": 293000119,
+      "slice": "time",
+      "split": "test",
+      "target_tau": 1.0
+    }
+  ],
+  "version": "p7-d-test-frozen-v1",
+  "weights_sha256": {}
+}

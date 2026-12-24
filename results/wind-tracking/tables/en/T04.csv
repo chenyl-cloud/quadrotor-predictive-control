@@ -1,0 +1,4 @@
+Path segment,Mean ΔJ,Fraction of gap
+Both policies at 50 ms,+0.005391757,77.84%
+AR at 50 ms vs measured,+0.001534520,22.16%
+Measured policy gap,+0.006926277,100.00%

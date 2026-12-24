@@ -1,0 +1,40 @@
+{
+  "matched_minus_old": {
+    "dob": {
+      "improved": 0,
+      "mean_new_minus_old": 0.0,
+      "tied": 12,
+      "worsened": 0
+    },
+    "dob_gate__ar4": {
+      "improved": 12,
+      "mean_new_minus_old": -0.008468719472867621,
+      "tied": 0,
+      "worsened": 0
+    },
+    "dob_gate__nominal": {
+      "improved": 12,
+      "mean_new_minus_old": -0.007716501499499366,
+      "tied": 0,
+      "worsened": 0
+    },
+    "dob_gate__random": {
+      "improved": 2,
+      "mean_new_minus_old": 0.00047328270060539423,
+      "tied": 0,
+      "worsened": 10
+    },
+    "dob_gate__relative_extended": {
+      "improved": 12,
+      "mean_new_minus_old": -0.019225429725686697,
+      "tied": 0,
+      "worsened": 0
+    },
+    "fixed": {
+      "improved": 0,
+      "mean_new_minus_old": 0.0,
+      "tied": 12,
+      "worsened": 0
+    }
+  }
+}

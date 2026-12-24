@@ -1,0 +1,1586 @@
+{
+  "paused/fixed": {
+    "mean_cost": 0.08984053767481004,
+    "mean_parts": {
+      "position": 0.07960594432370759,
+      "velocity": 0.009304846723183704,
+      "action": 1.2661694345477583e-05,
+      "terminal": 0.0009170849335732702,
+      "penalty": 0.0,
+      "failure_fill": 0.0,
+      "stage_cap": 2.4498133951765156e-18
+    },
+    "roots": 48,
+    "mean_valid_seconds": 10.0,
+    "mean_root_RMSE_m": 0.021815730479733578,
+    "roots_with_valid_RMSE": 48,
+    "failure_counts": {},
+    "wall_ms_p50_p95_p99": [
+      11.614034,
+      15.7330806,
+      17.09372963
+    ],
+    "effective_lag_ms_p50_p95_p99": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "ready_wait_ms_p50_p95_p99": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "events": {
+      "launched": 4800,
+      "eligible": 0,
+      "recommended_nonzero": 0,
+      "accepted_nonzero": 0,
+      "executed_nonzero": 0,
+      "accepted": 4800,
+      "expired": 0,
+      "busy": 0,
+      "end_censored": 0,
+      "final_partial": 0,
+      "over100_ns_count": 0
+    },
+    "rates": {
+      "expired_by_launched": 0.0,
+      "over100_by_launched": 0.0,
+      "busy_by_scheduled": 0.0
+    },
+    "issued_ticks": {
+      "startup": 0,
+      "hard": 48000,
+      "soft": 0,
+      "starvation": 0
+    }
+  },
+  "paused/dob": {
+    "mean_cost": 0.02735220205378767,
+    "mean_parts": {
+      "position": 0.02270211998097046,
+      "velocity": 0.004352025059749594,
+      "action": 9.23134633997259e-05,
+      "terminal": 0.00020574354966789221,
+      "penalty": 0.0,
+      "failure_fill": 0.0,
+      "stage_cap": -2.380162581784584e-19
+    },
+    "roots": 48,
+    "mean_valid_seconds": 10.0,
+    "mean_root_RMSE_m": 0.011794938619714474,
+    "roots_with_valid_RMSE": 48,
+    "failure_counts": {},
+    "wall_ms_p50_p95_p99": [
+      13.4355855,
+      16.697079150000004,
+      18.73597743000001
+    ],
+    "effective_lag_ms_p50_p95_p99": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "ready_wait_ms_p50_p95_p99": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "events": {
+      "launched": 4800,
+      "eligible": 0,
+      "recommended_nonzero": 0,
+      "accepted_nonzero": 0,
+      "executed_nonzero": 0,
+      "accepted": 4800,
+      "expired": 0,
+      "busy": 0,
+      "end_censored": 0,
+      "final_partial": 0,
+      "over100_ns_count": 0
+    },
+    "rates": {
+      "expired_by_launched": 0.0,
+      "over100_by_launched": 0.0,
+      "busy_by_scheduled": 0.0
+    },
+    "issued_ticks": {
+      "startup": 0,
+      "hard": 48000,
+      "soft": 0,
+      "starvation": 0
+    }
+  },
+  "paused/dob_gate__nominal": {
+    "mean_cost": 0.021073104227791153,
+    "mean_parts": {
+      "position": 0.017478600614466187,
+      "velocity": 0.0032427996061059547,
+      "action": 0.00016019401182916287,
+      "terminal": 0.00019150999538984452,
+      "penalty": 0.0,
+      "failure_fill": 0.0,
+      "stage_cap": -1.468190441907454e-19
+    },
+    "roots": 48,
+    "mean_valid_seconds": 10.0,
+    "mean_root_RMSE_m": 0.010341928381327251,
+    "roots_with_valid_RMSE": 48,
+    "failure_counts": {},
+    "wall_ms_p50_p95_p99": [
+      20.026089,
+      22.44044435,
+      24.46593177000002
+    ],
+    "effective_lag_ms_p50_p95_p99": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "ready_wait_ms_p50_p95_p99": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "events": {
+      "launched": 4800,
+      "eligible": 4800,
+      "recommended_nonzero": 2663,
+      "accepted_nonzero": 2663,
+      "executed_nonzero": 2663,
+      "accepted": 4800,
+      "expired": 0,
+      "busy": 0,
+      "end_censored": 0,
+      "final_partial": 0,
+      "over100_ns_count": 0
+    },
+    "rates": {
+      "expired_by_launched": 0.0,
+      "over100_by_launched": 0.0,
+      "busy_by_scheduled": 0.0
+    },
+    "issued_ticks": {
+      "startup": 0,
+      "hard": 48000,
+      "soft": 0,
+      "starvation": 0
+    }
+  },
+  "paused/dob_gate__ar4": {
+    "mean_cost": 0.0141594016501126,
+    "mean_parts": {
+      "position": 0.01081658159285466,
+      "velocity": 0.0029010679836403604,
+      "action": 0.0003251382674454306,
+      "terminal": 0.00011661380617214685,
+      "penalty": 0.0,
+      "failure_fill": 0.0,
+      "stage_cap": 1.5246593050577406e-20
+    },
+    "roots": 48,
+    "mean_valid_seconds": 10.0,
+    "mean_root_RMSE_m": 0.008157327028635064,
+    "roots_with_valid_RMSE": 48,
+    "failure_counts": {},
+    "wall_ms_p50_p95_p99": [
+      23.1020945,
+      27.12869565,
+      28.81992031
+    ],
+    "effective_lag_ms_p50_p95_p99": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "ready_wait_ms_p50_p95_p99": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "events": {
+      "launched": 4800,
+      "eligible": 4800,
+      "recommended_nonzero": 4001,
+      "accepted_nonzero": 4001,
+      "executed_nonzero": 4001,
+      "accepted": 4800,
+      "expired": 0,
+      "busy": 0,
+      "end_censored": 0,
+      "final_partial": 0,
+      "over100_ns_count": 0
+    },
+    "rates": {
+      "expired_by_launched": 0.0,
+      "over100_by_launched": 0.0,
+      "busy_by_scheduled": 0.0
+    },
+    "issued_ticks": {
+      "startup": 0,
+      "hard": 48000,
+      "soft": 0,
+      "starvation": 0
+    }
+  },
+  "paused/dob_gate__relative_extended": {
+    "mean_cost": 0.020059279746746497,
+    "mean_parts": {
+      "position": 0.01605005626558104,
+      "velocity": 0.0035077587916842574,
+      "action": 0.0003430759582470176,
+      "terminal": 0.00015838873123418123,
+      "penalty": 0.0,
+      "failure_fill": 0.0,
+      "stage_cap": 1.5472468503178552e-19
+    },
+    "roots": 48,
+    "mean_valid_seconds": 10.0,
+    "mean_root_RMSE_m": 0.009930186893363536,
+    "roots_with_valid_RMSE": 48,
+    "failure_counts": {},
+    "wall_ms_p50_p95_p99": [
+      28.377263499999998,
+      34.3841575,
+      37.147873940000004
+    ],
+    "effective_lag_ms_p50_p95_p99": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "ready_wait_ms_p50_p95_p99": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "events": {
+      "launched": 4800,
+      "eligible": 4800,
+      "recommended_nonzero": 4072,
+      "accepted_nonzero": 4072,
+      "executed_nonzero": 4072,
+      "accepted": 4800,
+      "expired": 0,
+      "busy": 0,
+      "end_censored": 0,
+      "final_partial": 0,
+      "over100_ns_count": 0
+    },
+    "rates": {
+      "expired_by_launched": 0.0,
+      "over100_by_launched": 0.0,
+      "busy_by_scheduled": 0.0
+    },
+    "issued_ticks": {
+      "startup": 0,
+      "hard": 48000,
+      "soft": 0,
+      "starvation": 0
+    }
+  },
+  "paused/dob_gate__random": {
+    "mean_cost": 0.029975681472323407,
+    "mean_parts": {
+      "position": 0.024682280252822385,
+      "velocity": 0.004828404100754811,
+      "action": 0.00021714541759565602,
+      "terminal": 0.00024785170115055596,
+      "penalty": 0.0,
+      "failure_fill": 0.0,
+      "stage_cap": 4.444099529927562e-19
+    },
+    "roots": 48,
+    "mean_valid_seconds": 10.0,
+    "mean_root_RMSE_m": 0.012308950845370871,
+    "roots_with_valid_RMSE": 48,
+    "failure_counts": {},
+    "wall_ms_p50_p95_p99": [
+      20.069284500000002,
+      22.3456325,
+      24.14141187
+    ],
+    "effective_lag_ms_p50_p95_p99": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "ready_wait_ms_p50_p95_p99": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "events": {
+      "launched": 4800,
+      "eligible": 4800,
+      "recommended_nonzero": 4055,
+      "accepted_nonzero": 4055,
+      "executed_nonzero": 4055,
+      "accepted": 4800,
+      "expired": 0,
+      "busy": 0,
+      "end_censored": 0,
+      "final_partial": 0,
+      "over100_ns_count": 0
+    },
+    "rates": {
+      "expired_by_launched": 0.0,
+      "over100_by_launched": 0.0,
+      "busy_by_scheduled": 0.0
+    },
+    "issued_ticks": {
+      "startup": 0,
+      "hard": 48000,
+      "soft": 0,
+      "starvation": 0
+    }
+  },
+  "measured/fixed": {
+    "mean_cost": 0.10483252543851107,
+    "mean_parts": {
+      "position": 0.09308931373687618,
+      "velocity": 0.010628945063323346,
+      "action": 1.3738443194051489e-05,
+      "terminal": 0.0011005281951174909,
+      "penalty": 0.0,
+      "failure_fill": 0.0,
+      "stage_cap": -1.8769191319971228e-18
+    },
+    "roots": 48,
+    "mean_valid_seconds": 10.0,
+    "mean_root_RMSE_m": 0.02356553403828771,
+    "roots_with_valid_RMSE": 48,
+    "failure_counts": {},
+    "wall_ms_p50_p95_p99": [
+      12.930610000000001,
+      16.729791100000003,
+      18.19990033
+    ],
+    "effective_lag_ms_p50_p95_p99": [
+      30.0,
+      30.0,
+      30.0
+    ],
+    "ready_wait_ms_p50_p95_p99": [
+      10.0,
+      10.0,
+      10.0
+    ],
+    "events": {
+      "launched": 4800,
+      "eligible": 0,
+      "recommended_nonzero": 0,
+      "accepted_nonzero": 0,
+      "executed_nonzero": 0,
+      "accepted": 4800,
+      "expired": 0,
+      "busy": 0,
+      "end_censored": 0,
+      "final_partial": 48,
+      "over100_ns_count": 0
+    },
+    "rates": {
+      "expired_by_launched": 0.0,
+      "over100_by_launched": 0.0,
+      "busy_by_scheduled": 0.0
+    },
+    "issued_ticks": {
+      "startup": 144,
+      "hard": 47856,
+      "soft": 0,
+      "starvation": 0
+    }
+  },
+  "measured/dob": {
+    "mean_cost": 0.033820481078175986,
+    "mean_parts": {
+      "position": 0.028043323154662004,
+      "velocity": 0.0054253185512016635,
+      "action": 9.296319710918109e-05,
+      "terminal": 0.00025887617520313835,
+      "penalty": 0.0,
+      "failure_fill": 0.0,
+      "stage_cap": -5.166900978251232e-20
+    },
+    "roots": 48,
+    "mean_valid_seconds": 10.0,
+    "mean_root_RMSE_m": 0.013090267404840058,
+    "roots_with_valid_RMSE": 48,
+    "failure_counts": {},
+    "wall_ms_p50_p95_p99": [
+      14.638519,
+      19.35785015,
+      20.444148370000004
+    ],
+    "effective_lag_ms_p50_p95_p99": [
+      30.0,
+      30.0,
+      30.0
+    ],
+    "ready_wait_ms_p50_p95_p99": [
+      10.0,
+      10.0,
+      10.0
+    ],
+    "events": {
+      "launched": 4800,
+      "eligible": 0,
+      "recommended_nonzero": 0,
+      "accepted_nonzero": 0,
+      "executed_nonzero": 0,
+      "accepted": 4800,
+      "expired": 0,
+      "busy": 0,
+      "end_censored": 0,
+      "final_partial": 48,
+      "over100_ns_count": 0
+    },
+    "rates": {
+      "expired_by_launched": 0.0,
+      "over100_by_launched": 0.0,
+      "busy_by_scheduled": 0.0
+    },
+    "issued_ticks": {
+      "startup": 144,
+      "hard": 47856,
+      "soft": 0,
+      "starvation": 0
+    }
+  },
+  "measured/dob_gate__nominal": {
+    "mean_cost": 0.02820582815760199,
+    "mean_parts": {
+      "position": 0.023277792376528734,
+      "velocity": 0.004506827356998036,
+      "action": 0.00017337117900418083,
+      "terminal": 0.00024783724507104125,
+      "penalty": 0.0,
+      "failure_fill": 0.0,
+      "stage_cap": -1.285796013932028e-18
+    },
+    "roots": 48,
+    "mean_valid_seconds": 10.0,
+    "mean_root_RMSE_m": 0.011908660546553021,
+    "roots_with_valid_RMSE": 48,
+    "failure_counts": {},
+    "wall_ms_p50_p95_p99": [
+      21.534327500000003,
+      24.9947343,
+      27.283087740000006
+    ],
+    "effective_lag_ms_p50_p95_p99": [
+      40.0,
+      40.0,
+      40.0
+    ],
+    "ready_wait_ms_p50_p95_p99": [
+      10.0,
+      10.0,
+      20.0
+    ],
+    "events": {
+      "launched": 4800,
+      "eligible": 4800,
+      "recommended_nonzero": 2686,
+      "accepted_nonzero": 2686,
+      "executed_nonzero": 2686,
+      "accepted": 4800,
+      "expired": 0,
+      "busy": 0,
+      "end_censored": 0,
+      "final_partial": 48,
+      "over100_ns_count": 0
+    },
+    "rates": {
+      "expired_by_launched": 0.0,
+      "over100_by_launched": 0.0,
+      "busy_by_scheduled": 0.0
+    },
+    "issued_ticks": {
+      "startup": 192,
+      "hard": 47808,
+      "soft": 0,
+      "starvation": 0
+    }
+  },
+  "measured/dob_gate__ar4": {
+    "mean_cost": 0.019269424452651254,
+    "mean_parts": {
+      "position": 0.014411935210892762,
+      "velocity": 0.0043456475329198925,
+      "action": 0.0003668033288966497,
+      "terminal": 0.00014503837994194808,
+      "penalty": 0.0,
+      "failure_fill": 0.0,
+      "stage_cap": 4.291633599421788e-20
+    },
+    "roots": 48,
+    "mean_valid_seconds": 10.0,
+    "mean_root_RMSE_m": 0.009411602260056093,
+    "roots_with_valid_RMSE": 48,
+    "failure_counts": {},
+    "wall_ms_p50_p95_p99": [
+      24.844997,
+      29.0997318,
+      30.688595180000007
+    ],
+    "effective_lag_ms_p50_p95_p99": [
+      40.0,
+      40.0,
+      50.0
+    ],
+    "ready_wait_ms_p50_p95_p99": [
+      10.0,
+      10.0,
+      20.0
+    ],
+    "events": {
+      "launched": 4800,
+      "eligible": 4800,
+      "recommended_nonzero": 4037,
+      "accepted_nonzero": 4037,
+      "executed_nonzero": 4037,
+      "accepted": 4800,
+      "expired": 0,
+      "busy": 0,
+      "end_censored": 0,
+      "final_partial": 48,
+      "over100_ns_count": 0
+    },
+    "rates": {
+      "expired_by_launched": 0.0,
+      "over100_by_launched": 0.0,
+      "busy_by_scheduled": 0.0
+    },
+    "issued_ticks": {
+      "startup": 192,
+      "hard": 47807,
+      "soft": 1,
+      "starvation": 0
+    }
+  },
+  "measured/dob_gate__relative_extended": {
+    "mean_cost": 0.026195701295091616,
+    "mean_parts": {
+      "position": 0.020820642927736294,
+      "velocity": 0.004934947528155767,
+      "action": 0.00023088575112634134,
+      "terminal": 0.0002092250880732081,
+      "penalty": 0.0,
+      "failure_fill": 0.0,
+      "stage_cap": -2.371692252312041e-20
+    },
+    "roots": 48,
+    "mean_valid_seconds": 10.0,
+    "mean_root_RMSE_m": 0.011291831168476147,
+    "roots_with_valid_RMSE": 48,
+    "failure_counts": {},
+    "wall_ms_p50_p95_p99": [
+      30.263379,
+      36.634583750000004,
+      39.7787974
+    ],
+    "effective_lag_ms_p50_p95_p99": [
+      50.0,
+      50.0,
+      50.0
+    ],
+    "ready_wait_ms_p50_p95_p99": [
+      10.0,
+      20.0,
+      20.0
+    ],
+    "events": {
+      "launched": 4800,
+      "eligible": 4800,
+      "recommended_nonzero": 4110,
+      "accepted_nonzero": 4110,
+      "executed_nonzero": 4110,
+      "accepted": 4800,
+      "expired": 0,
+      "busy": 0,
+      "end_censored": 0,
+      "final_partial": 48,
+      "over100_ns_count": 0
+    },
+    "rates": {
+      "expired_by_launched": 0.0,
+      "over100_by_launched": 0.0,
+      "busy_by_scheduled": 0.0
+    },
+    "issued_ticks": {
+      "startup": 240,
+      "hard": 47760,
+      "soft": 0,
+      "starvation": 0
+    }
+  },
+  "measured/dob_gate__random": {
+    "mean_cost": 0.03900125624668916,
+    "mean_parts": {
+      "position": 0.03216039385316847,
+      "velocity": 0.006303042542710346,
+      "action": 0.00021729715568777827,
+      "terminal": 0.0003205226951225678,
+      "penalty": 0.0,
+      "failure_fill": 0.0,
+      "stage_cap": 3.359897357442058e-19
+    },
+    "roots": 48,
+    "mean_valid_seconds": 10.0,
+    "mean_root_RMSE_m": 0.01402971604273305,
+    "roots_with_valid_RMSE": 48,
+    "failure_counts": {},
+    "wall_ms_p50_p95_p99": [
+      21.581964499999998,
+      25.14921705,
+      27.65441596
+    ],
+    "effective_lag_ms_p50_p95_p99": [
+      40.0,
+      40.0,
+      40.0
+    ],
+    "ready_wait_ms_p50_p95_p99": [
+      10.0,
+      10.0,
+      20.0
+    ],
+    "events": {
+      "launched": 4800,
+      "eligible": 4800,
+      "recommended_nonzero": 4055,
+      "accepted_nonzero": 4055,
+      "executed_nonzero": 4055,
+      "accepted": 4800,
+      "expired": 0,
+      "busy": 0,
+      "end_censored": 0,
+      "final_partial": 48,
+      "over100_ns_count": 0
+    },
+    "rates": {
+      "expired_by_launched": 0.0,
+      "over100_by_launched": 0.0,
+      "busy_by_scheduled": 0.0
+    },
+    "issued_ticks": {
+      "startup": 192,
+      "hard": 47808,
+      "soft": 0,
+      "starvation": 0
+    }
+  },
+  "d1/aligned/dob_gate__ar4": {
+    "mean_cost": 0.015221505704362879,
+    "mean_parts": {
+      "position": 0.011553087591264166,
+      "velocity": 0.0032139279086527603,
+      "action": 0.0003338863728634519,
+      "terminal": 0.00012060383158249873,
+      "penalty": 0.0,
+      "failure_fill": 0.0,
+      "stage_cap": 1.180199239840992e-19
+    },
+    "roots": 48,
+    "mean_valid_seconds": 10.0,
+    "mean_root_RMSE_m": 0.008429850185597469,
+    "roots_with_valid_RMSE": 48,
+    "failure_counts": {},
+    "wall_ms_p50_p95_p99": [
+      23.748666,
+      27.8159151,
+      29.383701900000002
+    ],
+    "effective_lag_ms_p50_p95_p99": [
+      10.0,
+      10.0,
+      10.0
+    ],
+    "ready_wait_ms_p50_p95_p99": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "events": {
+      "launched": 4800,
+      "eligible": 4800,
+      "recommended_nonzero": 4003,
+      "accepted_nonzero": 4003,
+      "executed_nonzero": 4003,
+      "accepted": 4800,
+      "expired": 0,
+      "busy": 0,
+      "end_censored": 0,
+      "final_partial": 48,
+      "over100_ns_count": 0
+    },
+    "rates": {
+      "expired_by_launched": 0.0,
+      "over100_by_launched": 0.0,
+      "busy_by_scheduled": 0.0
+    },
+    "issued_ticks": {
+      "startup": 48,
+      "hard": 47952,
+      "soft": 0,
+      "starvation": 0
+    }
+  },
+  "d1/aligned/dob_gate__relative_extended": {
+    "mean_cost": 0.020461427374286825,
+    "mean_parts": {
+      "position": 0.016360334241837696,
+      "velocity": 0.003670429609723056,
+      "action": 0.0002681394087986995,
+      "terminal": 0.00016252411392737086,
+      "penalty": 0.0,
+      "failure_fill": 0.0,
+      "stage_cap": 6.900495076965033e-19
+    },
+    "roots": 48,
+    "mean_valid_seconds": 10.0,
+    "mean_root_RMSE_m": 0.0100129437521454,
+    "roots_with_valid_RMSE": 48,
+    "failure_counts": {},
+    "wall_ms_p50_p95_p99": [
+      28.8134615,
+      34.95673175,
+      37.887871350000005
+    ],
+    "effective_lag_ms_p50_p95_p99": [
+      10.0,
+      10.0,
+      10.0
+    ],
+    "ready_wait_ms_p50_p95_p99": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "events": {
+      "launched": 4800,
+      "eligible": 4800,
+      "recommended_nonzero": 4022,
+      "accepted_nonzero": 4022,
+      "executed_nonzero": 4022,
+      "accepted": 4800,
+      "expired": 0,
+      "busy": 0,
+      "end_censored": 0,
+      "final_partial": 48,
+      "over100_ns_count": 0
+    },
+    "rates": {
+      "expired_by_launched": 0.0,
+      "over100_by_launched": 0.0,
+      "busy_by_scheduled": 0.0
+    },
+    "issued_ticks": {
+      "startup": 48,
+      "hard": 47952,
+      "soft": 0,
+      "starvation": 0
+    }
+  },
+  "d1/stale/dob_gate__ar4": {
+    "mean_cost": 134.53736521452842,
+    "mean_parts": {
+      "position": 19.034185746937194,
+      "velocity": 1.4054615543019782,
+      "action": 0.2589508075614423,
+      "terminal": 6.026267105727808,
+      "penalty": 54.166666666666664,
+      "failure_fill": 53.645833333333336,
+      "stage_cap": 1.1287267417022424e-15
+    },
+    "roots": 48,
+    "mean_valid_seconds": 9.463541666666666,
+    "mean_root_RMSE_m": 0.33875989762311215,
+    "roots_with_valid_RMSE": 48,
+    "failure_counts": {
+      "BOUNDARY_FAILURE": 26
+    },
+    "wall_ms_p50_p95_p99": [
+      22.785367,
+      26.758609200000002,
+      28.971295899999998
+    ],
+    "effective_lag_ms_p50_p95_p99": [
+      10.0,
+      10.0,
+      10.0
+    ],
+    "ready_wait_ms_p50_p95_p99": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "events": {
+      "launched": 4555,
+      "eligible": 2905,
+      "recommended_nonzero": 2618,
+      "accepted_nonzero": 2618,
+      "executed_nonzero": 2618,
+      "accepted": 4553,
+      "expired": 0,
+      "busy": 0,
+      "end_censored": 2,
+      "final_partial": 46,
+      "over100_ns_count": 0
+    },
+    "rates": {
+      "expired_by_launched": 0.0,
+      "over100_by_launched": 0.0,
+      "busy_by_scheduled": 0.0
+    },
+    "issued_ticks": {
+      "startup": 48,
+      "hard": 45403,
+      "soft": 0,
+      "starvation": 0
+    }
+  },
+  "d1/stale/dob_gate__relative_extended": {
+    "mean_cost": 157.6131094596075,
+    "mean_parts": {
+      "position": 23.295450382860405,
+      "velocity": 1.7195636647871302,
+      "action": 0.30057310529781045,
+      "terminal": 6.672522306662162,
+      "penalty": 62.5,
+      "failure_fill": 63.125,
+      "stage_cap": 4.070817756958907e-16
+    },
+    "roots": 48,
+    "mean_valid_seconds": 9.36875,
+    "mean_root_RMSE_m": 0.38535370392281965,
+    "roots_with_valid_RMSE": 48,
+    "failure_counts": {
+      "BOUNDARY_FAILURE": 30
+    },
+    "wall_ms_p50_p95_p99": [
+      26.881163,
+      33.9490704,
+      36.624575260000036
+    ],
+    "effective_lag_ms_p50_p95_p99": [
+      10.0,
+      10.0,
+      10.0
+    ],
+    "ready_wait_ms_p50_p95_p99": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "events": {
+      "launched": 4512,
+      "eligible": 2653,
+      "recommended_nonzero": 2525,
+      "accepted_nonzero": 2525,
+      "executed_nonzero": 2525,
+      "accepted": 4512,
+      "expired": 0,
+      "busy": 0,
+      "end_censored": 0,
+      "final_partial": 48,
+      "over100_ns_count": 0
+    },
+    "rates": {
+      "expired_by_launched": 0.0,
+      "over100_by_launched": 0.0,
+      "busy_by_scheduled": 0.0
+    },
+    "issued_ticks": {
+      "startup": 48,
+      "hard": 44952,
+      "soft": 0,
+      "starvation": 0
+    }
+  },
+  "d2/aligned/dob_gate__ar4": {
+    "mean_cost": 0.016437723556583243,
+    "mean_parts": {
+      "position": 0.012400231991048774,
+      "velocity": 0.0035600978921510582,
+      "action": 0.0003484775995650196,
+      "terminal": 0.00012891607381838917,
+      "penalty": 0.0,
+      "failure_fill": 0.0,
+      "stage_cap": 2.947674656444965e-19
+    },
+    "roots": 48,
+    "mean_valid_seconds": 10.0,
+    "mean_root_RMSE_m": 0.008733067771607978,
+    "roots_with_valid_RMSE": 48,
+    "failure_counts": {},
+    "wall_ms_p50_p95_p99": [
+      23.981339499999997,
+      28.0756206,
+      29.85874559000003
+    ],
+    "effective_lag_ms_p50_p95_p99": [
+      20.0,
+      20.0,
+      20.0
+    ],
+    "ready_wait_ms_p50_p95_p99": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "events": {
+      "launched": 4800,
+      "eligible": 4800,
+      "recommended_nonzero": 4037,
+      "accepted_nonzero": 4037,
+      "executed_nonzero": 4037,
+      "accepted": 4800,
+      "expired": 0,
+      "busy": 0,
+      "end_censored": 0,
+      "final_partial": 48,
+      "over100_ns_count": 0
+    },
+    "rates": {
+      "expired_by_launched": 0.0,
+      "over100_by_launched": 0.0,
+      "busy_by_scheduled": 0.0
+    },
+    "issued_ticks": {
+      "startup": 96,
+      "hard": 47904,
+      "soft": 0,
+      "starvation": 0
+    }
+  },
+  "d2/aligned/dob_gate__relative_extended": {
+    "mean_cost": 0.02134627201285343,
+    "mean_parts": {
+      "position": 0.017016392854580148,
+      "velocity": 0.003909781219923826,
+      "action": 0.000245677055574426,
+      "terminal": 0.0001744208827750337,
+      "penalty": 0.0,
+      "failure_fill": 0.0,
+      "stage_cap": -7.51035879898813e-20
+    },
+    "roots": 48,
+    "mean_valid_seconds": 10.0,
+    "mean_root_RMSE_m": 0.01022042417505109,
+    "roots_with_valid_RMSE": 48,
+    "failure_counts": {},
+    "wall_ms_p50_p95_p99": [
+      29.322186000000002,
+      35.55153005,
+      38.88187526000003
+    ],
+    "effective_lag_ms_p50_p95_p99": [
+      20.0,
+      20.0,
+      20.0
+    ],
+    "ready_wait_ms_p50_p95_p99": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "events": {
+      "launched": 4800,
+      "eligible": 4800,
+      "recommended_nonzero": 4063,
+      "accepted_nonzero": 4063,
+      "executed_nonzero": 4063,
+      "accepted": 4800,
+      "expired": 0,
+      "busy": 0,
+      "end_censored": 0,
+      "final_partial": 48,
+      "over100_ns_count": 0
+    },
+    "rates": {
+      "expired_by_launched": 0.0,
+      "over100_by_launched": 0.0,
+      "busy_by_scheduled": 0.0
+    },
+    "issued_ticks": {
+      "startup": 96,
+      "hard": 47904,
+      "soft": 0,
+      "starvation": 0
+    }
+  },
+  "d2/stale/dob_gate__ar4": {
+    "mean_cost": 829.1619575560853,
+    "mean_parts": {
+      "position": 2.168209696775137,
+      "velocity": 0.8230193209064346,
+      "action": 0.10822853840386898,
+      "terminal": 10.0,
+      "penalty": 100.0,
+      "failure_fill": 716.0625,
+      "stage_cap": -9.473903143468002e-15
+    },
+    "roots": 48,
+    "mean_valid_seconds": 2.839375,
+    "mean_root_RMSE_m": 0.2190815394638903,
+    "roots_with_valid_RMSE": 48,
+    "failure_counts": {
+      "BOUNDARY_FAILURE": 48
+    },
+    "wall_ms_p50_p95_p99": [
+      22.8724975,
+      26.8201874,
+      28.645418079999985
+    ],
+    "effective_lag_ms_p50_p95_p99": [
+      20.0,
+      20.0,
+      20.0
+    ],
+    "ready_wait_ms_p50_p95_p99": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "events": {
+      "launched": 1390,
+      "eligible": 959,
+      "recommended_nonzero": 885,
+      "accepted_nonzero": 885,
+      "executed_nonzero": 885,
+      "accepted": 1378,
+      "expired": 0,
+      "busy": 0,
+      "end_censored": 12,
+      "final_partial": 40,
+      "over100_ns_count": 0
+    },
+    "rates": {
+      "expired_by_launched": 0.0,
+      "over100_by_launched": 0.0,
+      "busy_by_scheduled": 0.0
+    },
+    "issued_ticks": {
+      "startup": 96,
+      "hard": 13581,
+      "soft": 0,
+      "starvation": 0
+    }
+  },
+  "d2/stale/dob_gate__relative_extended": {
+    "mean_cost": 840.4036962396543,
+    "mean_parts": {
+      "position": 2.1593998809256263,
+      "velocity": 0.8240434842148879,
+      "action": 0.10775287451379895,
+      "terminal": 10.0,
+      "penalty": 100.0,
+      "failure_fill": 727.3125,
+      "stage_cap": 9.473903143468002e-15
+    },
+    "roots": 48,
+    "mean_valid_seconds": 2.726875,
+    "mean_root_RMSE_m": 0.22251575739310656,
+    "roots_with_valid_RMSE": 48,
+    "failure_counts": {
+      "BOUNDARY_FAILURE": 48
+    },
+    "wall_ms_p50_p95_p99": [
+      27.105498,
+      34.3927956,
+      37.18882528
+    ],
+    "effective_lag_ms_p50_p95_p99": [
+      20.0,
+      20.0,
+      20.0
+    ],
+    "ready_wait_ms_p50_p95_p99": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "events": {
+      "launched": 1337,
+      "eligible": 912,
+      "recommended_nonzero": 858,
+      "accepted_nonzero": 858,
+      "executed_nonzero": 858,
+      "accepted": 1326,
+      "expired": 0,
+      "busy": 0,
+      "end_censored": 11,
+      "final_partial": 44,
+      "over100_ns_count": 0
+    },
+    "rates": {
+      "expired_by_launched": 0.0,
+      "over100_by_launched": 0.0,
+      "busy_by_scheduled": 0.0
+    },
+    "issued_ticks": {
+      "startup": 96,
+      "hard": 13041,
+      "soft": 0,
+      "starvation": 0
+    }
+  },
+  "d5/aligned/dob_gate__ar4": {
+    "mean_cost": 0.020803944552073333,
+    "mean_parts": {
+      "position": 0.01551107768350264,
+      "velocity": 0.004764759657968433,
+      "action": 0.00037406316036447544,
+      "terminal": 0.0001540440502377816,
+      "penalty": 0.0,
+      "failure_fill": 0.0,
+      "stage_cap": -9.825582188149884e-20
+    },
+    "roots": 48,
+    "mean_valid_seconds": 10.0,
+    "mean_root_RMSE_m": 0.009763952172328448,
+    "roots_with_valid_RMSE": 48,
+    "failure_counts": {},
+    "wall_ms_p50_p95_p99": [
+      25.2503335,
+      29.5799877,
+      31.221044340000002
+    ],
+    "effective_lag_ms_p50_p95_p99": [
+      50.0,
+      50.0,
+      50.0
+    ],
+    "ready_wait_ms_p50_p95_p99": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "events": {
+      "launched": 4800,
+      "eligible": 4800,
+      "recommended_nonzero": 4058,
+      "accepted_nonzero": 4058,
+      "executed_nonzero": 4058,
+      "accepted": 4800,
+      "expired": 0,
+      "busy": 0,
+      "end_censored": 0,
+      "final_partial": 48,
+      "over100_ns_count": 0
+    },
+    "rates": {
+      "expired_by_launched": 0.0,
+      "over100_by_launched": 0.0,
+      "busy_by_scheduled": 0.0
+    },
+    "issued_ticks": {
+      "startup": 240,
+      "hard": 47760,
+      "soft": 0,
+      "starvation": 0
+    }
+  },
+  "d5/aligned/dob_gate__relative_extended": {
+    "mean_cost": 0.026195701295091616,
+    "mean_parts": {
+      "position": 0.020820642927736294,
+      "velocity": 0.004934947528155767,
+      "action": 0.00023088575112634134,
+      "terminal": 0.0002092250880732081,
+      "penalty": 0.0,
+      "failure_fill": 0.0,
+      "stage_cap": -2.371692252312041e-20
+    },
+    "roots": 48,
+    "mean_valid_seconds": 10.0,
+    "mean_root_RMSE_m": 0.011291831168476147,
+    "roots_with_valid_RMSE": 48,
+    "failure_counts": {},
+    "wall_ms_p50_p95_p99": [
+      30.482855,
+      37.0556409,
+      40.224972660000006
+    ],
+    "effective_lag_ms_p50_p95_p99": [
+      50.0,
+      50.0,
+      50.0
+    ],
+    "ready_wait_ms_p50_p95_p99": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "events": {
+      "launched": 4800,
+      "eligible": 4800,
+      "recommended_nonzero": 4110,
+      "accepted_nonzero": 4110,
+      "executed_nonzero": 4110,
+      "accepted": 4800,
+      "expired": 0,
+      "busy": 0,
+      "end_censored": 0,
+      "final_partial": 48,
+      "over100_ns_count": 0
+    },
+    "rates": {
+      "expired_by_launched": 0.0,
+      "over100_by_launched": 0.0,
+      "busy_by_scheduled": 0.0
+    },
+    "issued_ticks": {
+      "startup": 240,
+      "hard": 47760,
+      "soft": 0,
+      "starvation": 0
+    }
+  },
+  "d5/stale/dob_gate__ar4": {
+    "mean_cost": 968.6896291249104,
+    "mean_parts": {
+      "position": 0.38120673335313077,
+      "velocity": 0.33010170157441593,
+      "action": 0.06165402331618245,
+      "terminal": 10.0,
+      "penalty": 100.0,
+      "failure_fill": 857.9166666666666,
+      "stage_cap": 1.4210854715202004e-14
+    },
+    "roots": 48,
+    "mean_valid_seconds": 1.4208333333333334,
+    "mean_root_RMSE_m": 0.08770849794889296,
+    "roots_with_valid_RMSE": 48,
+    "failure_counts": {
+      "BOUNDARY_FAILURE": 48
+    },
+    "wall_ms_p50_p95_p99": [
+      23.018127999999997,
+      26.204301249999997,
+      28.961249929999997
+    ],
+    "effective_lag_ms_p50_p95_p99": [
+      50.0,
+      50.0,
+      50.0
+    ],
+    "ready_wait_ms_p50_p95_p99": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "events": {
+      "launched": 708,
+      "eligible": 526,
+      "recommended_nonzero": 498,
+      "accepted_nonzero": 498,
+      "executed_nonzero": 498,
+      "accepted": 684,
+      "expired": 0,
+      "busy": 0,
+      "end_censored": 24,
+      "final_partial": 43,
+      "over100_ns_count": 0
+    },
+    "rates": {
+      "expired_by_launched": 0.0,
+      "over100_by_launched": 0.0,
+      "busy_by_scheduled": 0.0
+    },
+    "issued_ticks": {
+      "startup": 240,
+      "hard": 6628,
+      "soft": 0,
+      "starvation": 0
+    }
+  },
+  "d5/stale/dob_gate__relative_extended": {
+    "mean_cost": 965.6724731310151,
+    "mean_parts": {
+      "position": 0.5447823608996447,
+      "velocity": 0.4529082121449841,
+      "action": 0.07061589130378206,
+      "terminal": 10.0,
+      "penalty": 100.0,
+      "failure_fill": 854.6041666666666,
+      "stage_cap": 1.1842378929335004e-14
+    },
+    "roots": 48,
+    "mean_valid_seconds": 1.4539583333333335,
+    "mean_root_RMSE_m": 0.11114804017739761,
+    "roots_with_valid_RMSE": 48,
+    "failure_counts": {
+      "BOUNDARY_FAILURE": 48
+    },
+    "wall_ms_p50_p95_p99": [
+      27.393405,
+      34.195143550000004,
+      37.35491708999996
+    ],
+    "effective_lag_ms_p50_p95_p99": [
+      50.0,
+      50.0,
+      50.0
+    ],
+    "ready_wait_ms_p50_p95_p99": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "events": {
+      "launched": 720,
+      "eligible": 529,
+      "recommended_nonzero": 504,
+      "accepted_nonzero": 504,
+      "executed_nonzero": 504,
+      "accepted": 704,
+      "expired": 0,
+      "busy": 0,
+      "end_censored": 16,
+      "final_partial": 44,
+      "over100_ns_count": 0
+    },
+    "rates": {
+      "expired_by_launched": 0.0,
+      "over100_by_launched": 0.0,
+      "busy_by_scheduled": 0.0
+    },
+    "issued_ticks": {
+      "startup": 240,
+      "hard": 6787,
+      "soft": 0,
+      "starvation": 0
+    }
+  },
+  "d10/aligned/dob_gate__ar4": {
+    "mean_cost": 0.030384287966545975,
+    "mean_parts": {
+      "position": 0.02247831643675584,
+      "velocity": 0.0072796389582794165,
+      "action": 0.00041683818773160684,
+      "terminal": 0.00020949438377910538,
+      "penalty": 0.0,
+      "failure_fill": 0.0,
+      "stage_cap": 1.502071759797626e-19
+    },
+    "roots": 48,
+    "mean_valid_seconds": 10.0,
+    "mean_root_RMSE_m": 0.011744170313923273,
+    "roots_with_valid_RMSE": 48,
+    "failure_counts": {},
+    "wall_ms_p50_p95_p99": [
+      27.417015499999998,
+      32.0982548,
+      33.508693470000004
+    ],
+    "effective_lag_ms_p50_p95_p99": [
+      100.0,
+      100.0,
+      100.0
+    ],
+    "ready_wait_ms_p50_p95_p99": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "events": {
+      "launched": 4800,
+      "eligible": 4800,
+      "recommended_nonzero": 4097,
+      "accepted_nonzero": 4053,
+      "executed_nonzero": 4053,
+      "accepted": 4752,
+      "expired": 0,
+      "busy": 0,
+      "end_censored": 48,
+      "final_partial": 0,
+      "over100_ns_count": 0
+    },
+    "rates": {
+      "expired_by_launched": 0.0,
+      "over100_by_launched": 0.0,
+      "busy_by_scheduled": 0.0
+    },
+    "issued_ticks": {
+      "startup": 480,
+      "hard": 47520,
+      "soft": 0,
+      "starvation": 0
+    }
+  },
+  "d10/aligned/dob_gate__relative_extended": {
+    "mean_cost": 0.046597502440435166,
+    "mean_parts": {
+      "position": 0.03749748158801624,
+      "velocity": 0.00787158590945731,
+      "action": 0.0008565484898362375,
+      "terminal": 0.00037188645312537797,
+      "penalty": 0.0,
+      "failure_fill": 0.0,
+      "stage_cap": 1.726817835135767e-18
+    },
+    "roots": 48,
+    "mean_valid_seconds": 10.0,
+    "mean_root_RMSE_m": 0.015120607662462676,
+    "roots_with_valid_RMSE": 48,
+    "failure_counts": {},
+    "wall_ms_p50_p95_p99": [
+      32.803755,
+      39.475117450000006,
+      41.87804419000002
+    ],
+    "effective_lag_ms_p50_p95_p99": [
+      100.0,
+      100.0,
+      100.0
+    ],
+    "ready_wait_ms_p50_p95_p99": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "events": {
+      "launched": 4800,
+      "eligible": 4800,
+      "recommended_nonzero": 4256,
+      "accepted_nonzero": 4216,
+      "executed_nonzero": 4216,
+      "accepted": 4752,
+      "expired": 0,
+      "busy": 0,
+      "end_censored": 48,
+      "final_partial": 0,
+      "over100_ns_count": 0
+    },
+    "rates": {
+      "expired_by_launched": 0.0,
+      "over100_by_launched": 0.0,
+      "busy_by_scheduled": 0.0
+    },
+    "issued_ticks": {
+      "startup": 480,
+      "hard": 47520,
+      "soft": 0,
+      "starvation": 0
+    }
+  },
+  "d10/stale/dob_gate__ar4": {
+    "mean_cost": 994.6854197885565,
+    "mean_parts": {
+      "position": 0.36443200864472375,
+      "velocity": 0.4676039263542469,
+      "action": 0.0617171868909068,
+      "terminal": 10.0,
+      "penalty": 100.0,
+      "failure_fill": 883.7916666666666,
+      "stage_cap": 7.105427357601002e-15
+    },
+    "roots": 48,
+    "mean_valid_seconds": 1.1620833333333334,
+    "mean_root_RMSE_m": 0.10695040103643239,
+    "roots_with_valid_RMSE": 48,
+    "failure_counts": {
+      "BOUNDARY_FAILURE": 48
+    },
+    "wall_ms_p50_p95_p99": [
+      22.928568,
+      26.523936799999998,
+      28.621005959999994
+    ],
+    "effective_lag_ms_p50_p95_p99": [
+      100.0,
+      100.0,
+      100.0
+    ],
+    "ready_wait_ms_p50_p95_p99": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "events": {
+      "launched": 585,
+      "eligible": 438,
+      "recommended_nonzero": 421,
+      "accepted_nonzero": 420,
+      "executed_nonzero": 420,
+      "accepted": 537,
+      "expired": 0,
+      "busy": 0,
+      "end_censored": 48,
+      "final_partial": 47,
+      "over100_ns_count": 0
+    },
+    "rates": {
+      "expired_by_launched": 0.0,
+      "over100_by_launched": 0.0,
+      "busy_by_scheduled": 0.0
+    },
+    "issued_ticks": {
+      "startup": 480,
+      "hard": 5146,
+      "soft": 0,
+      "starvation": 0
+    }
+  },
+  "d10/stale/dob_gate__relative_extended": {
+    "mean_cost": 992.1242781458074,
+    "mean_parts": {
+      "position": 0.4468019333590252,
+      "velocity": 0.5292983596404011,
+      "action": 0.06484451947461954,
+      "terminal": 10.0,
+      "penalty": 100.0,
+      "failure_fill": 881.0833333333334,
+      "stage_cap": 9.473903143468002e-15
+    },
+    "roots": 48,
+    "mean_valid_seconds": 1.1891666666666667,
+    "mean_root_RMSE_m": 0.11745898803289001,
+    "roots_with_valid_RMSE": 48,
+    "failure_counts": {
+      "BOUNDARY_FAILURE": 48
+    },
+    "wall_ms_p50_p95_p99": [
+      27.501106,
+      33.9832509,
+      37.38379749999999
+    ],
+    "effective_lag_ms_p50_p95_p99": [
+      100.0,
+      100.0,
+      100.0
+    ],
+    "ready_wait_ms_p50_p95_p99": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "events": {
+      "launched": 599,
+      "eligible": 448,
+      "recommended_nonzero": 415,
+      "accepted_nonzero": 413,
+      "executed_nonzero": 413,
+      "accepted": 551,
+      "expired": 0,
+      "busy": 0,
+      "end_censored": 48,
+      "final_partial": 45,
+      "over100_ns_count": 0
+    },
+    "rates": {
+      "expired_by_launched": 0.0,
+      "over100_by_launched": 0.0,
+      "busy_by_scheduled": 0.0
+    },
+    "issued_ticks": {
+      "startup": 480,
+      "hard": 5276,
+      "soft": 0,
+      "starvation": 0
+    }
+  }
+}

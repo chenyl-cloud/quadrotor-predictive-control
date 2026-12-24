@@ -1,0 +1,8822 @@
+[
+  {
+    "action_weight": 0.01,
+    "closed_loop": false,
+    "coefficient_rms": 0.5,
+    "geometry": {
+      "normal": [
+        0.8660254037844387,
+        -0.49999999999999994,
+        0.0
+      ],
+      "offset_m": -0.15,
+      "width_m": 0.15
+    },
+    "id": "p6-train-000",
+    "reference": "lissajous",
+    "root_seed": 910000,
+    "second_seed": 1910000,
+    "slice": "id",
+    "split": "train",
+    "target_tau": 0.25
+  },
+  {
+    "action_weight": 0.01,
+    "closed_loop": false,
+    "coefficient_rms": 0.5,
+    "geometry": {
+      "normal": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "offset_m": -0.15,
+      "width_m": 0.15
+    },
+    "id": "p6-train-001",
+    "reference": "lissajous",
+    "root_seed": 910001,
+    "second_seed": 1910001,
+    "slice": "id",
+    "split": "train",
+    "target_tau": 0.25
+  },
+  {
+    "action_weight": 0.01,
+    "closed_loop": false,
+    "coefficient_rms": 0.5,
+    "geometry": {
+      "normal": [
+        0.8660254037844387,
+        0.49999999999999994,
+        0.0
+      ],
+      "offset_m": -0.15,
+      "width_m": 0.15
+    },
+    "id": "p6-train-002",
+    "reference": "lissajous",
+    "root_seed": 910002,
+    "second_seed": 1910002,
+    "slice": "id",
+    "split": "train",
+    "target_tau": 0.25
+  },
+  {
+    "action_weight": 0.01,
+    "closed_loop": false,
+    "coefficient_rms": 0.5,
+    "geometry": {
+      "normal": [
+        0.8660254037844387,
+        -0.49999999999999994,
+        0.0
+      ],
+      "offset_m": 0.15,
+      "width_m": 0.15
+    },
+    "id": "p6-train-003",
+    "reference": "lissajous",
+    "root_seed": 910003,
+    "second_seed": 1910003,
+    "slice": "id",
+    "split": "train",
+    "target_tau": 0.25
+  },
+  {
+    "action_weight": 0.01,
+    "closed_loop": false,
+    "coefficient_rms": 0.5,
+    "geometry": {
+      "normal": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "offset_m": 0.15,
+      "width_m": 0.15
+    },
+    "id": "p6-train-004",
+    "reference": "lissajous",
+    "root_seed": 910004,
+    "second_seed": 1910004,
+    "slice": "id",
+    "split": "train",
+    "target_tau": 0.25
+  },
+  {
+    "action_weight": 0.01,
+    "closed_loop": false,
+    "coefficient_rms": 0.5,
+    "geometry": {
+      "normal": [
+        0.8660254037844387,
+        0.49999999999999994,
+        0.0
+      ],
+      "offset_m": 0.15,
+      "width_m": 0.15
+    },
+    "id": "p6-train-005",
+    "reference": "lissajous",
+    "root_seed": 910005,
+    "second_seed": 1910005,
+    "slice": "id",
+    "split": "train",
+    "target_tau": 0.25
+  },
+  {
+    "action_weight": 0.01,
+    "closed_loop": false,
+    "coefficient_rms": 0.5,
+    "geometry": {
+      "normal": [
+        0.8660254037844387,
+        -0.49999999999999994,
+        0.0
+      ],
+      "offset_m": -0.15,
+      "width_m": 0.15
+    },
+    "id": "p6-train-006",
+    "reference": "lissajous",
+    "root_seed": 910006,
+    "second_seed": 1910006,
+    "slice": "id",
+    "split": "train",
+    "target_tau": 0.5
+  },
+  {
+    "action_weight": 0.01,
+    "closed_loop": false,
+    "coefficient_rms": 0.5,
+    "geometry": {
+      "normal": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "offset_m": -0.15,
+      "width_m": 0.15
+    },
+    "id": "p6-train-007",
+    "reference": "lissajous",
+    "root_seed": 910007,
+    "second_seed": 1910007,
+    "slice": "id",
+    "split": "train",
+    "target_tau": 0.5
+  },
+  {
+    "action_weight": 0.01,
+    "closed_loop": false,
+    "coefficient_rms": 0.5,
+    "geometry": {
+      "normal": [
+        0.8660254037844387,
+        0.49999999999999994,
+        0.0
+      ],
+      "offset_m": -0.15,
+      "width_m": 0.15
+    },
+    "id": "p6-train-008",
+    "reference": "lissajous",
+    "root_seed": 910008,
+    "second_seed": 1910008,
+    "slice": "id",
+    "split": "train",
+    "target_tau": 0.5
+  },
+  {
+    "action_weight": 0.01,
+    "closed_loop": false,
+    "coefficient_rms": 0.5,
+    "geometry": {
+      "normal": [
+        0.8660254037844387,
+        -0.49999999999999994,
+        0.0
+      ],
+      "offset_m": 0.15,
+      "width_m": 0.15
+    },
+    "id": "p6-train-009",
+    "reference": "lissajous",
+    "root_seed": 910009,
+    "second_seed": 1910009,
+    "slice": "id",
+    "split": "train",
+    "target_tau": 0.5
+  },
+  {
+    "action_weight": 0.01,
+    "closed_loop": false,
+    "coefficient_rms": 0.5,
+    "geometry": {
+      "normal": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "offset_m": 0.15,
+      "width_m": 0.15
+    },
+    "id": "p6-train-010",
+    "reference": "lissajous",
+    "root_seed": 910010,
+    "second_seed": 1910010,
+    "slice": "id",
+    "split": "train",
+    "target_tau": 0.5
+  },
+  {
+    "action_weight": 0.01,
+    "closed_loop": false,
+    "coefficient_rms": 0.5,
+    "geometry": {
+      "normal": [
+        0.8660254037844387,
+        0.49999999999999994,
+        0.0
+      ],
+      "offset_m": 0.15,
+      "width_m": 0.15
+    },
+    "id": "p6-train-011",
+    "reference": "lissajous",
+    "root_seed": 910011,
+    "second_seed": 1910011,
+    "slice": "id",
+    "split": "train",
+    "target_tau": 0.5
+  },
+  {
+    "action_weight": 0.01,
+    "closed_loop": false,
+    "coefficient_rms": 0.5,
+    "geometry": {
+      "normal": [
+        0.8660254037844387,
+        -0.49999999999999994,
+        0.0
+      ],
+      "offset_m": -0.15,
+      "width_m": 0.15
+    },
+    "id": "p6-train-012",
+    "reference": "lissajous",
+    "root_seed": 910012,
+    "second_seed": 1910012,
+    "slice": "id",
+    "split": "train",
+    "target_tau": 0.25
+  },
+  {
+    "action_weight": 0.01,
+    "closed_loop": false,
+    "coefficient_rms": 0.5,
+    "geometry": {
+      "normal": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "offset_m": -0.15,
+      "width_m": 0.15
+    },
+    "id": "p6-train-013",
+    "reference": "lissajous",
+    "root_seed": 910013,
+    "second_seed": 1910013,
+    "slice": "id",
+    "split": "train",
+    "target_tau": 0.25
+  },
+  {
+    "action_weight": 0.01,
+    "closed_loop": false,
+    "coefficient_rms": 0.5,
+    "geometry": {
+      "normal": [
+        0.8660254037844387,
+        0.49999999999999994,
+        0.0
+      ],
+      "offset_m": -0.15,
+      "width_m": 0.15
+    },
+    "id": "p6-train-014",
+    "reference": "lissajous",
+    "root_seed": 910014,
+    "second_seed": 1910014,
+    "slice": "id",
+    "split": "train",
+    "target_tau": 0.25
+  },
+  {
+    "action_weight": 0.01,
+    "closed_loop": false,
+    "coefficient_rms": 0.5,
+    "geometry": {
+      "normal": [
+        0.8660254037844387,
+        -0.49999999999999994,
+        0.0
+      ],
+      "offset_m": 0.15,
+      "width_m": 0.15
+    },
+    "id": "p6-train-015",
+    "reference": "lissajous",
+    "root_seed": 910015,
+    "second_seed": 1910015,
+    "slice": "id",
+    "split": "train",
+    "target_tau": 0.25
+  },
+  {
+    "action_weight": 0.01,
+    "closed_loop": false,
+    "coefficient_rms": 0.5,
+    "geometry": {
+      "normal": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "offset_m": 0.15,
+      "width_m": 0.15
+    },
+    "id": "p6-train-016",
+    "reference": "lissajous",
+    "root_seed": 910016,
+    "second_seed": 1910016,
+    "slice": "id",
+    "split": "train",
+    "target_tau": 0.25
+  },
+  {
+    "action_weight": 0.01,
+    "closed_loop": false,
+    "coefficient_rms": 0.5,
+    "geometry": {
+      "normal": [
+        0.8660254037844387,
+        0.49999999999999994,
+        0.0
+      ],
+      "offset_m": 0.15,
+      "width_m": 0.15
+    },
+    "id": "p6-train-017",
+    "reference": "lissajous",
+    "root_seed": 910017,
+    "second_seed": 1910017,
+    "slice": "id",
+    "split": "train",
+    "target_tau": 0.25
+  },
+  {
+    "action_weight": 0.01,
+    "closed_loop": false,
+    "coefficient_rms": 0.5,
+    "geometry": {
+      "normal": [
+        0.8660254037844387,
+        -0.49999999999999994,
+        0.0
+      ],
+      "offset_m": -0.15,
+      "width_m": 0.15
+    },
+    "id": "p6-train-018",
+    "reference": "lissajous",
+    "root_seed": 910018,
+    "second_seed": 1910018,
+    "slice": "id",
+    "split": "train",
+    "target_tau": 0.5
+  },
+  {
+    "action_weight": 0.01,
+    "closed_loop": false,
+    "coefficient_rms": 0.5,
+    "geometry": {
+      "normal": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "offset_m": -0.15,
+      "width_m": 0.15
+    },
+    "id": "p6-train-019",
+    "reference": "lissajous",
+    "root_seed": 910019,
+    "second_seed": 1910019,
+    "slice": "id",
+    "split": "train",
+    "target_tau": 0.5
+  },
+  {
+    "action_weight": 0.01,
+    "closed_loop": false,
+    "coefficient_rms": 0.5,
+    "geometry": {
+      "normal": [
+        0.8660254037844387,
+        0.49999999999999994,
+        0.0
+      ],
+      "offset_m": -0.15,
+      "width_m": 0.15
+    },
+    "id": "p6-train-020",
+    "reference": "lissajous",
+    "root_seed": 910020,
+    "second_seed": 1910020,
+    "slice": "id",
+    "split": "train",
+    "target_tau": 0.5
+  },
+  {
+    "action_weight": 0.01,
+    "closed_loop": false,
+    "coefficient_rms": 0.5,
+    "geometry": {
+      "normal": [
+        0.8660254037844387,
+        -0.49999999999999994,
+        0.0
+      ],
+      "offset_m": 0.15,
+      "width_m": 0.15
+    },
+    "id": "p6-train-021",
+    "reference": "lissajous",
+    "root_seed": 910021,
+    "second_seed": 1910021,
+    "slice": "id",
+    "split": "train",
+    "target_tau": 0.5
+  },
+  {
+    "action_weight": 0.01,
+    "closed_loop": false,
+    "coefficient_rms": 0.5,
+    "geometry": {
+      "normal": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "offset_m": 0.15,
+      "width_m": 0.15
+    },
+    "id": "p6-train-022",
+    "reference": "lissajous",
+    "root_seed": 910022,
+    "second_seed": 1910022,
+    "slice": "id",
+    "split": "train",
+    "target_tau": 0.5
+  },
+  {
+    "action_weight": 0.01,
+    "closed_loop": false,
+    "coefficient_rms": 0.5,
+    "geometry": {
+      "normal": [
+        0.8660254037844387,
+        0.49999999999999994,
+        0.0
+      ],
+      "offset_m": 0.15,
+      "width_m": 0.15
+    },
+    "id": "p6-train-023",
+    "reference": "lissajous",
+    "root_seed": 910023,
+    "second_seed": 1910023,
+    "slice": "id",
+    "split": "train",
+    "target_tau": 0.5
+  },
+  {
+    "action_weight": 0.01,
+    "closed_loop": false,
+    "coefficient_rms": 0.5,
+    "geometry": {
+      "normal": [
+        0.8660254037844387,
+        -0.49999999999999994,
+        0.0
+      ],
+      "offset_m": -0.15,
+      "width_m": 0.15
+    },
+    "id": "p6-train-024",
+    "reference": "lissajous",
+    "root_seed": 910024,
+    "second_seed": 1910024,
+    "slice": "id",
+    "split": "train",
+    "target_tau": 0.25
+  },
+  {
+    "action_weight": 0.01,
+    "closed_loop": false,
+    "coefficient_rms": 0.5,
+    "geometry": {
+      "normal": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "offset_m": -0.15,
+      "width_m": 0.15
+    },
+    "id": "p6-train-025",
+    "reference": "lissajous",
+    "root_seed": 910025,
+    "second_seed": 1910025,
+    "slice": "id",
+    "split": "train",
+    "target_tau": 0.25
+  },
+  {
+    "action_weight": 0.01,
+    "closed_loop": false,
+    "coefficient_rms": 0.5,
+    "geometry": {
+      "normal": [
+        0.8660254037844387,
+        0.49999999999999994,
+        0.0
+      ],
+      "offset_m": -0.15,
+      "width_m": 0.15
+    },
+    "id": "p6-train-026",
+    "reference": "lissajous",
+    "root_seed": 910026,
+    "second_seed": 1910026,
+    "slice": "id",
+    "split": "train",
+    "target_tau": 0.25
+  },
+  {
+    "action_weight": 0.01,
+    "closed_loop": false,
+    "coefficient_rms": 0.5,
+    "geometry": {
+      "normal": [
+        0.8660254037844387,
+        -0.49999999999999994,
+        0.0
+      ],
+      "offset_m": 0.15,
+      "width_m": 0.15
+    },
+    "id": "p6-train-027",
+    "reference": "lissajous",
+    "root_seed": 910027,
+    "second_seed": 1910027,
+    "slice": "id",
+    "split": "train",
+    "target_tau": 0.25
+  },
+  {
+    "action_weight": 0.01,
+    "closed_loop": false,
+    "coefficient_rms": 0.5,
+    "geometry": {
+      "normal": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "offset_m": 0.15,
+      "width_m": 0.15
+    },
+    "id": "p6-train-028",
+    "reference": "lissajous",
+    "root_seed": 910028,
+    "second_seed": 1910028,
+    "slice": "id",
+    "split": "train",
+    "target_tau": 0.25
+  },
+  {
+    "action_weight": 0.01,
+    "closed_loop": false,
+    "coefficient_rms": 0.5,
+    "geometry": {
+      "normal": [
+        0.8660254037844387,
+        0.49999999999999994,
+        0.0
+      ],
+      "offset_m": 0.15,
+      "width_m": 0.15
+    },
+    "id": "p6-train-029",
+    "reference": "lissajous",
+    "root_seed": 910029,
+    "second_seed": 1910029,
+    "slice": "id",
+    "split": "train",
+    "target_tau": 0.25
+  },
+  {
+    "action_weight": 0.01,
+    "closed_loop": false,
+    "coefficient_rms": 0.5,
+    "geometry": {
+      "normal": [
+        0.8660254037844387,
+        -0.49999999999999994,
+        0.0
+      ],
+      "offset_m": -0.15,
+      "width_m": 0.15
+    },
+    "id": "p6-train-030",
+    "reference": "lissajous",
+    "root_seed": 910030,
+    "second_seed": 1910030,
+    "slice": "id",
+    "split": "train",
+    "target_tau": 0.5
+  },
+  {
+    "action_weight": 0.01,
+    "closed_loop": false,
+    "coefficient_rms": 0.5,
+    "geometry": {
+      "normal": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "offset_m": -0.15,
+      "width_m": 0.15
+    },
+    "id": "p6-train-031",
+    "reference": "lissajous",
+    "root_seed": 910031,
+    "second_seed": 1910031,
+    "slice": "id",
+    "split": "train",
+    "target_tau": 0.5
+  },
+  {
+    "action_weight": 0.01,
+    "closed_loop": false,
+    "coefficient_rms": 0.5,
+    "geometry": {
+      "normal": [
+        0.8660254037844387,
+        0.49999999999999994,
+        0.0
+      ],
+      "offset_m": -0.15,
+      "width_m": 0.15
+    },
+    "id": "p6-train-032",
+    "reference": "lissajous",
+    "root_seed": 910032,
+    "second_seed": 1910032,
+    "slice": "id",
+    "split": "train",
+    "target_tau": 0.5
+  },
+  {
+    "action_weight": 0.01,
+    "closed_loop": false,
+    "coefficient_rms": 0.5,
+    "geometry": {
+      "normal": [
+        0.8660254037844387,
+        -0.49999999999999994,
+        0.0
+      ],
+      "offset_m": 0.15,
+      "width_m": 0.15
+    },
+    "id": "p6-train-033",
+    "reference": "lissajous",
+    "root_seed": 910033,
+    "second_seed": 1910033,
+    "slice": "id",
+    "split": "train",
+    "target_tau": 0.5
+  },
+  {
+    "action_weight": 0.01,
+    "closed_loop": false,
+    "coefficient_rms": 0.5,
+    "geometry": {
+      "normal": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "offset_m": 0.15,
+      "width_m": 0.15
+    },
+    "id": "p6-train-034",
+    "reference": "lissajous",
+    "root_seed": 910034,
+    "second_seed": 1910034,
+    "slice": "id",
+    "split": "train",
+    "target_tau": 0.5
+  },
+  {
+    "action_weight": 0.01,
+    "closed_loop": false,
+    "coefficient_rms": 0.5,
+    "geometry": {
+      "normal": [
+        0.8660254037844387,
+        0.49999999999999994,
+        0.0
+      ],
+      "offset_m": 0.15,
+      "width_m": 0.15
+    },
+    "id": "p6-train-035",
+    "reference": "lissajous",
+    "root_seed": 910035,
+    "second_seed": 1910035,
+    "slice": "id",
+    "split": "train",
+    "target_tau": 0.5
+  },
+  {
+    "action_weight": 0.01,
+    "closed_loop": false,
+    "coefficient_rms": 0.5,
+    "geometry": {
+      "normal": [
+        0.8660254037844387,
+        -0.49999999999999994,
+        0.0
+      ],
+      "offset_m": -0.15,
+      "width_m": 0.15
+    },
+    "id": "p6-train-036",
+    "reference": "lissajous",
+    "root_seed": 910036,
+    "second_seed": 1910036,
+    "slice": "id",
+    "split": "train",
+    "target_tau": 0.25
+  },
+  {
+    "action_weight": 0.01,
+    "closed_loop": false,
+    "coefficient_rms": 0.5,
+    "geometry": {
+      "normal": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "offset_m": -0.15,
+      "width_m": 0.15
+    },
+    "id": "p6-train-037",
+    "reference": "lissajous",
+    "root_seed": 910037,
+    "second_seed": 1910037,
+    "slice": "id",
+    "split": "train",
+    "target_tau": 0.25
+  },
+  {
+    "action_weight": 0.01,
+    "closed_loop": false,
+    "coefficient_rms": 0.5,
+    "geometry": {
+      "normal": [
+        0.8660254037844387,
+        0.49999999999999994,
+        0.0
+      ],
+      "offset_m": -0.15,
+      "width_m": 0.15
+    },
+    "id": "p6-train-038",
+    "reference": "lissajous",
+    "root_seed": 910038,
+    "second_seed": 1910038,
+    "slice": "id",
+    "split": "train",
+    "target_tau": 0.25
+  },
+  {
+    "action_weight": 0.01,
+    "closed_loop": false,
+    "coefficient_rms": 0.5,
+    "geometry": {
+      "normal": [
+        0.8660254037844387,
+        -0.49999999999999994,
+        0.0
+      ],
+      "offset_m": 0.15,
+      "width_m": 0.15
+    },
+    "id": "p6-train-039",
+    "reference": "lissajous",
+    "root_seed": 910039,
+    "second_seed": 1910039,
+    "slice": "id",
+    "split": "train",
+    "target_tau": 0.25
+  },
+  {
+    "action_weight": 0.01,
+    "closed_loop": false,
+    "coefficient_rms": 0.5,
+    "geometry": {
+      "normal": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "offset_m": 0.15,
+      "width_m": 0.15
+    },
+    "id": "p6-train-040",
+    "reference": "lissajous",
+    "root_seed": 910040,
+    "second_seed": 1910040,
+    "slice": "id",
+    "split": "train",
+    "target_tau": 0.25
+  },
+  {
+    "action_weight": 0.01,
+    "closed_loop": false,
+    "coefficient_rms": 0.5,
+    "geometry": {
+      "normal": [
+        0.8660254037844387,
+        0.49999999999999994,
+        0.0
+      ],
+      "offset_m": 0.15,
+      "width_m": 0.15
+    },
+    "id": "p6-train-041",
+    "reference": "lissajous",
+    "root_seed": 910041,
+    "second_seed": 1910041,
+    "slice": "id",
+    "split": "train",
+    "target_tau": 0.25
+  },
+  {
+    "action_weight": 0.01,
+    "closed_loop": false,
+    "coefficient_rms": 0.5,
+    "geometry": {
+      "normal": [
+        0.8660254037844387,
+        -0.49999999999999994,
+        0.0
+      ],
+      "offset_m": -0.15,
+      "width_m": 0.15
+    },
+    "id": "p6-train-042",
+    "reference": "lissajous",
+    "root_seed": 910042,
+    "second_seed": 1910042,
+    "slice": "id",
+    "split": "train",
+    "target_tau": 0.5
+  },
+  {
+    "action_weight": 0.01,
+    "closed_loop": false,
+    "coefficient_rms": 0.5,
+    "geometry": {
+      "normal": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "offset_m": -0.15,
+      "width_m": 0.15
+    },
+    "id": "p6-train-043",
+    "reference": "lissajous",
+    "root_seed": 910043,
+    "second_seed": 1910043,
+    "slice": "id",
+    "split": "train",
+    "target_tau": 0.5
+  },
+  {
+    "action_weight": 0.01,
+    "closed_loop": false,
+    "coefficient_rms": 0.5,
+    "geometry": {
+      "normal": [
+        0.8660254037844387,
+        0.49999999999999994,
+        0.0
+      ],
+      "offset_m": -0.15,
+      "width_m": 0.15
+    },
+    "id": "p6-train-044",
+    "reference": "lissajous",
+    "root_seed": 910044,
+    "second_seed": 1910044,
+    "slice": "id",
+    "split": "train",
+    "target_tau": 0.5
+  },
+  {
+    "action_weight": 0.01,
+    "closed_loop": false,
+    "coefficient_rms": 0.5,
+    "geometry": {
+      "normal": [
+        0.8660254037844387,
+        -0.49999999999999994,
+        0.0
+      ],
+      "offset_m": 0.15,
+      "width_m": 0.15
+    },
+    "id": "p6-train-045",
+    "reference": "lissajous",
+    "root_seed": 910045,
+    "second_seed": 1910045,
+    "slice": "id",
+    "split": "train",
+    "target_tau": 0.5
+  },
+  {
+    "action_weight": 0.01,
+    "closed_loop": false,
+    "coefficient_rms": 0.5,
+    "geometry": {
+      "normal": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "offset_m": 0.15,
+      "width_m": 0.15
+    },
+    "id": "p6-train-046",
+    "reference": "lissajous",
+    "root_seed": 910046,
+    "second_seed": 1910046,
+    "slice": "id",
+    "split": "train",
+    "target_tau": 0.5
+  },
+  {
+    "action_weight": 0.01,
+    "closed_loop": false,
+    "coefficient_rms": 0.5,
+    "geometry": {
+      "normal": [
+        0.8660254037844387,
+        0.49999999999999994,
+        0.0
+      ],
+      "offset_m": 0.15,
+      "width_m": 0.15
+    },
+    "id": "p6-train-047",
+    "reference": "lissajous",
+    "root_seed": 910047,
+    "second_seed": 1910047,
+    "slice": "id",
+    "split": "train",
+    "target_tau": 0.5
+  },
+  {
+    "action_weight": 0.01,
+    "closed_loop": false,
+    "coefficient_rms": 0.5,
+    "geometry": {
+      "normal": [
+        0.8660254037844387,
+        -0.49999999999999994,
+        0.0
+      ],
+      "offset_m": -0.15,
+      "width_m": 0.15
+    },
+    "id": "p6-train-048",
+    "reference": "lissajous",
+    "root_seed": 910048,
+    "second_seed": 1910048,
+    "slice": "id",
+    "split": "train",
+    "target_tau": 0.25
+  },
+  {
+    "action_weight": 0.01,
+    "closed_loop": false,
+    "coefficient_rms": 0.5,
+    "geometry": {
+      "normal": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "offset_m": -0.15,
+      "width_m": 0.15
+    },
+    "id": "p6-train-049",
+    "reference": "lissajous",
+    "root_seed": 910049,
+    "second_seed": 1910049,
+    "slice": "id",
+    "split": "train",
+    "target_tau": 0.25
+  },
+  {
+    "action_weight": 0.01,
+    "closed_loop": false,
+    "coefficient_rms": 0.5,
+    "geometry": {
+      "normal": [
+        0.8660254037844387,
+        0.49999999999999994,
+        0.0
+      ],
+      "offset_m": -0.15,
+      "width_m": 0.15
+    },
+    "id": "p6-train-050",
+    "reference": "lissajous",
+    "root_seed": 910050,
+    "second_seed": 1910050,
+    "slice": "id",
+    "split": "train",
+    "target_tau": 0.25
+  },
+  {
+    "action_weight": 0.01,
+    "closed_loop": false,
+    "coefficient_rms": 0.5,
+    "geometry": {
+      "normal": [
+        0.8660254037844387,
+        -0.49999999999999994,
+        0.0
+      ],
+      "offset_m": 0.15,
+      "width_m": 0.15
+    },
+    "id": "p6-train-051",
+    "reference": "lissajous",
+    "root_seed": 910051,
+    "second_seed": 1910051,
+    "slice": "id",
+    "split": "train",
+    "target_tau": 0.25
+  },
+  {
+    "action_weight": 0.01,
+    "closed_loop": false,
+    "coefficient_rms": 0.5,
+    "geometry": {
+      "normal": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "offset_m": 0.15,
+      "width_m": 0.15
+    },
+    "id": "p6-train-052",
+    "reference": "lissajous",
+    "root_seed": 910052,
+    "second_seed": 1910052,
+    "slice": "id",
+    "split": "train",
+    "target_tau": 0.25
+  },
+  {
+    "action_weight": 0.01,
+    "closed_loop": false,
+    "coefficient_rms": 0.5,
+    "geometry": {
+      "normal": [
+        0.8660254037844387,
+        0.49999999999999994,
+        0.0
+      ],
+      "offset_m": 0.15,
+      "width_m": 0.15
+    },
+    "id": "p6-train-053",
+    "reference": "lissajous",
+    "root_seed": 910053,
+    "second_seed": 1910053,
+    "slice": "id",
+    "split": "train",
+    "target_tau": 0.25
+  },
+  {
+    "action_weight": 0.01,
+    "closed_loop": false,
+    "coefficient_rms": 0.5,
+    "geometry": {
+      "normal": [
+        0.8660254037844387,
+        -0.49999999999999994,
+        0.0
+      ],
+      "offset_m": -0.15,
+      "width_m": 0.15
+    },
+    "id": "p6-train-054",
+    "reference": "lissajous",
+    "root_seed": 910054,
+    "second_seed": 1910054,
+    "slice": "id",
+    "split": "train",
+    "target_tau": 0.5
+  },
+  {
+    "action_weight": 0.01,
+    "closed_loop": false,
+    "coefficient_rms": 0.5,
+    "geometry": {
+      "normal": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "offset_m": -0.15,
+      "width_m": 0.15
+    },
+    "id": "p6-train-055",
+    "reference": "lissajous",
+    "root_seed": 910055,
+    "second_seed": 1910055,
+    "slice": "id",
+    "split": "train",
+    "target_tau": 0.5
+  },
+  {
+    "action_weight": 0.01,
+    "closed_loop": false,
+    "coefficient_rms": 0.5,
+    "geometry": {
+      "normal": [
+        0.8660254037844387,
+        0.49999999999999994,
+        0.0
+      ],
+      "offset_m": -0.15,
+      "width_m": 0.15
+    },
+    "id": "p6-train-056",
+    "reference": "lissajous",
+    "root_seed": 910056,
+    "second_seed": 1910056,
+    "slice": "id",
+    "split": "train",
+    "target_tau": 0.5
+  },
+  {
+    "action_weight": 0.01,
+    "closed_loop": false,
+    "coefficient_rms": 0.5,
+    "geometry": {
+      "normal": [
+        0.8660254037844387,
+        -0.49999999999999994,
+        0.0
+      ],
+      "offset_m": 0.15,
+      "width_m": 0.15
+    },
+    "id": "p6-train-057",
+    "reference": "lissajous",
+    "root_seed": 910057,
+    "second_seed": 1910057,
+    "slice": "id",
+    "split": "train",
+    "target_tau": 0.5
+  },
+  {
+    "action_weight": 0.01,
+    "closed_loop": false,
+    "coefficient_rms": 0.5,
+    "geometry": {
+      "normal": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "offset_m": 0.15,
+      "width_m": 0.15
+    },
+    "id": "p6-train-058",
+    "reference": "lissajous",
+    "root_seed": 910058,
+    "second_seed": 1910058,
+    "slice": "id",
+    "split": "train",
+    "target_tau": 0.5
+  },
+  {
+    "action_weight": 0.01,
+    "closed_loop": false,
+    "coefficient_rms": 0.5,
+    "geometry": {
+      "normal": [
+        0.8660254037844387,
+        0.49999999999999994,
+        0.0
+      ],
+      "offset_m": 0.15,
+      "width_m": 0.15
+    },
+    "id": "p6-train-059",
+    "reference": "lissajous",
+    "root_seed": 910059,
+    "second_seed": 1910059,
+    "slice": "id",
+    "split": "train",
+    "target_tau": 0.5
+  },
+  {
+    "action_weight": 0.01,
+    "closed_loop": false,
+    "coefficient_rms": 0.5,
+    "geometry": {
+      "normal": [
+        0.8660254037844387,
+        -0.49999999999999994,
+        0.0
+      ],
+      "offset_m": -0.15,
+      "width_m": 0.15
+    },
+    "id": "p6-train-060",
+    "reference": "lissajous",
+    "root_seed": 910060,
+    "second_seed": 1910060,
+    "slice": "id",
+    "split": "train",
+    "target_tau": 0.25
+  },
+  {
+    "action_weight": 0.01,
+    "closed_loop": false,
+    "coefficient_rms": 0.5,
+    "geometry": {
+      "normal": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "offset_m": -0.15,
+      "width_m": 0.15
+    },
+    "id": "p6-train-061",
+    "reference": "lissajous",
+    "root_seed": 910061,
+    "second_seed": 1910061,
+    "slice": "id",
+    "split": "train",
+    "target_tau": 0.25
+  },
+  {
+    "action_weight": 0.01,
+    "closed_loop": false,
+    "coefficient_rms": 0.5,
+    "geometry": {
+      "normal": [
+        0.8660254037844387,
+        0.49999999999999994,
+        0.0
+      ],
+      "offset_m": -0.15,
+      "width_m": 0.15
+    },
+    "id": "p6-train-062",
+    "reference": "lissajous",
+    "root_seed": 910062,
+    "second_seed": 1910062,
+    "slice": "id",
+    "split": "train",
+    "target_tau": 0.25
+  },
+  {
+    "action_weight": 0.01,
+    "closed_loop": false,
+    "coefficient_rms": 0.5,
+    "geometry": {
+      "normal": [
+        0.8660254037844387,
+        -0.49999999999999994,
+        0.0
+      ],
+      "offset_m": 0.15,
+      "width_m": 0.15
+    },
+    "id": "p6-train-063",
+    "reference": "lissajous",
+    "root_seed": 910063,
+    "second_seed": 1910063,
+    "slice": "id",
+    "split": "train",
+    "target_tau": 0.25
+  },
+  {
+    "action_weight": 0.01,
+    "closed_loop": false,
+    "coefficient_rms": 0.5,
+    "geometry": {
+      "normal": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "offset_m": 0.15,
+      "width_m": 0.15
+    },
+    "id": "p6-train-064",
+    "reference": "lissajous",
+    "root_seed": 910064,
+    "second_seed": 1910064,
+    "slice": "id",
+    "split": "train",
+    "target_tau": 0.25
+  },
+  {
+    "action_weight": 0.01,
+    "closed_loop": false,
+    "coefficient_rms": 0.5,
+    "geometry": {
+      "normal": [
+        0.8660254037844387,
+        0.49999999999999994,
+        0.0
+      ],
+      "offset_m": 0.15,
+      "width_m": 0.15
+    },
+    "id": "p6-train-065",
+    "reference": "lissajous",
+    "root_seed": 910065,
+    "second_seed": 1910065,
+    "slice": "id",
+    "split": "train",
+    "target_tau": 0.25
+  },
+  {
+    "action_weight": 0.01,
+    "closed_loop": false,
+    "coefficient_rms": 0.5,
+    "geometry": {
+      "normal": [
+        0.8660254037844387,
+        -0.49999999999999994,
+        0.0
+      ],
+      "offset_m": -0.15,
+      "width_m": 0.15
+    },
+    "id": "p6-train-066",
+    "reference": "lissajous",
+    "root_seed": 910066,
+    "second_seed": 1910066,
+    "slice": "id",
+    "split": "train",
+    "target_tau": 0.5
+  },
+  {
+    "action_weight": 0.01,
+    "closed_loop": false,
+    "coefficient_rms": 0.5,
+    "geometry": {
+      "normal": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "offset_m": -0.15,
+      "width_m": 0.15
+    },
+    "id": "p6-train-067",
+    "reference": "lissajous",
+    "root_seed": 910067,
+    "second_seed": 1910067,
+    "slice": "id",
+    "split": "train",
+    "target_tau": 0.5
+  },
+  {
+    "action_weight": 0.01,
+    "closed_loop": false,
+    "coefficient_rms": 0.5,
+    "geometry": {
+      "normal": [
+        0.8660254037844387,
+        0.49999999999999994,
+        0.0
+      ],
+      "offset_m": -0.15,
+      "width_m": 0.15
+    },
+    "id": "p6-train-068",
+    "reference": "lissajous",
+    "root_seed": 910068,
+    "second_seed": 1910068,
+    "slice": "id",
+    "split": "train",
+    "target_tau": 0.5
+  },
+  {
+    "action_weight": 0.01,
+    "closed_loop": false,
+    "coefficient_rms": 0.5,
+    "geometry": {
+      "normal": [
+        0.8660254037844387,
+        -0.49999999999999994,
+        0.0
+      ],
+      "offset_m": 0.15,
+      "width_m": 0.15
+    },
+    "id": "p6-train-069",
+    "reference": "lissajous",
+    "root_seed": 910069,
+    "second_seed": 1910069,
+    "slice": "id",
+    "split": "train",
+    "target_tau": 0.5
+  },
+  {
+    "action_weight": 0.01,
+    "closed_loop": false,
+    "coefficient_rms": 0.5,
+    "geometry": {
+      "normal": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "offset_m": 0.15,
+      "width_m": 0.15
+    },
+    "id": "p6-train-070",
+    "reference": "lissajous",
+    "root_seed": 910070,
+    "second_seed": 1910070,
+    "slice": "id",
+    "split": "train",
+    "target_tau": 0.5
+  },
+  {
+    "action_weight": 0.01,
+    "closed_loop": false,
+    "coefficient_rms": 0.5,
+    "geometry": {
+      "normal": [
+        0.8660254037844387,
+        0.49999999999999994,
+        0.0
+      ],
+      "offset_m": 0.15,
+      "width_m": 0.15
+    },
+    "id": "p6-train-071",
+    "reference": "lissajous",
+    "root_seed": 910071,
+    "second_seed": 1910071,
+    "slice": "id",
+    "split": "train",
+    "target_tau": 0.5
+  },
+  {
+    "action_weight": 0.01,
+    "closed_loop": false,
+    "coefficient_rms": 0.5,
+    "geometry": {
+      "normal": [
+        0.8660254037844387,
+        -0.49999999999999994,
+        0.0
+      ],
+      "offset_m": -0.15,
+      "width_m": 0.15
+    },
+    "id": "p6-train-072",
+    "reference": "lissajous",
+    "root_seed": 910072,
+    "second_seed": 1910072,
+    "slice": "id",
+    "split": "train",
+    "target_tau": 0.25
+  },
+  {
+    "action_weight": 0.01,
+    "closed_loop": false,
+    "coefficient_rms": 0.5,
+    "geometry": {
+      "normal": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "offset_m": -0.15,
+      "width_m": 0.15
+    },
+    "id": "p6-train-073",
+    "reference": "lissajous",
+    "root_seed": 910073,
+    "second_seed": 1910073,
+    "slice": "id",
+    "split": "train",
+    "target_tau": 0.25
+  },
+  {
+    "action_weight": 0.01,
+    "closed_loop": false,
+    "coefficient_rms": 0.5,
+    "geometry": {
+      "normal": [
+        0.8660254037844387,
+        0.49999999999999994,
+        0.0
+      ],
+      "offset_m": -0.15,
+      "width_m": 0.15
+    },
+    "id": "p6-train-074",
+    "reference": "lissajous",
+    "root_seed": 910074,
+    "second_seed": 1910074,
+    "slice": "id",
+    "split": "train",
+    "target_tau": 0.25
+  },
+  {
+    "action_weight": 0.01,
+    "closed_loop": false,
+    "coefficient_rms": 0.5,
+    "geometry": {
+      "normal": [
+        0.8660254037844387,
+        -0.49999999999999994,
+        0.0
+      ],
+      "offset_m": 0.15,
+      "width_m": 0.15
+    },
+    "id": "p6-train-075",
+    "reference": "lissajous",
+    "root_seed": 910075,
+    "second_seed": 1910075,
+    "slice": "id",
+    "split": "train",
+    "target_tau": 0.25
+  },
+  {
+    "action_weight": 0.01,
+    "closed_loop": false,
+    "coefficient_rms": 0.5,
+    "geometry": {
+      "normal": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "offset_m": 0.15,
+      "width_m": 0.15
+    },
+    "id": "p6-train-076",
+    "reference": "lissajous",
+    "root_seed": 910076,
+    "second_seed": 1910076,
+    "slice": "id",
+    "split": "train",
+    "target_tau": 0.25
+  },
+  {
+    "action_weight": 0.01,
+    "closed_loop": false,
+    "coefficient_rms": 0.5,
+    "geometry": {
+      "normal": [
+        0.8660254037844387,
+        0.49999999999999994,
+        0.0
+      ],
+      "offset_m": 0.15,
+      "width_m": 0.15
+    },
+    "id": "p6-train-077",
+    "reference": "lissajous",
+    "root_seed": 910077,
+    "second_seed": 1910077,
+    "slice": "id",
+    "split": "train",
+    "target_tau": 0.25
+  },
+  {
+    "action_weight": 0.01,
+    "closed_loop": false,
+    "coefficient_rms": 0.5,
+    "geometry": {
+      "normal": [
+        0.8660254037844387,
+        -0.49999999999999994,
+        0.0
+      ],
+      "offset_m": -0.15,
+      "width_m": 0.15
+    },
+    "id": "p6-train-078",
+    "reference": "lissajous",
+    "root_seed": 910078,
+    "second_seed": 1910078,
+    "slice": "id",
+    "split": "train",
+    "target_tau": 0.5
+  },
+  {
+    "action_weight": 0.01,
+    "closed_loop": false,
+    "coefficient_rms": 0.5,
+    "geometry": {
+      "normal": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "offset_m": -0.15,
+      "width_m": 0.15
+    },
+    "id": "p6-train-079",
+    "reference": "lissajous",
+    "root_seed": 910079,
+    "second_seed": 1910079,
+    "slice": "id",
+    "split": "train",
+    "target_tau": 0.5
+  },
+  {
+    "action_weight": 0.01,
+    "closed_loop": false,
+    "coefficient_rms": 0.5,
+    "geometry": {
+      "normal": [
+        0.8660254037844387,
+        0.49999999999999994,
+        0.0
+      ],
+      "offset_m": -0.15,
+      "width_m": 0.15
+    },
+    "id": "p6-train-080",
+    "reference": "lissajous",
+    "root_seed": 910080,
+    "second_seed": 1910080,
+    "slice": "id",
+    "split": "train",
+    "target_tau": 0.5
+  },
+  {
+    "action_weight": 0.01,
+    "closed_loop": false,
+    "coefficient_rms": 0.5,
+    "geometry": {
+      "normal": [
+        0.8660254037844387,
+        -0.49999999999999994,
+        0.0
+      ],
+      "offset_m": 0.15,
+      "width_m": 0.15
+    },
+    "id": "p6-train-081",
+    "reference": "lissajous",
+    "root_seed": 910081,
+    "second_seed": 1910081,
+    "slice": "id",
+    "split": "train",
+    "target_tau": 0.5
+  },
+  {
+    "action_weight": 0.01,
+    "closed_loop": false,
+    "coefficient_rms": 0.5,
+    "geometry": {
+      "normal": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "offset_m": 0.15,
+      "width_m": 0.15
+    },
+    "id": "p6-train-082",
+    "reference": "lissajous",
+    "root_seed": 910082,
+    "second_seed": 1910082,
+    "slice": "id",
+    "split": "train",
+    "target_tau": 0.5
+  },
+  {
+    "action_weight": 0.01,
+    "closed_loop": false,
+    "coefficient_rms": 0.5,
+    "geometry": {
+      "normal": [
+        0.8660254037844387,
+        0.49999999999999994,
+        0.0
+      ],
+      "offset_m": 0.15,
+      "width_m": 0.15
+    },
+    "id": "p6-train-083",
+    "reference": "lissajous",
+    "root_seed": 910083,
+    "second_seed": 1910083,
+    "slice": "id",
+    "split": "train",
+    "target_tau": 0.5
+  },
+  {
+    "action_weight": 0.01,
+    "closed_loop": false,
+    "coefficient_rms": 0.5,
+    "geometry": {
+      "normal": [
+        0.8660254037844387,
+        -0.49999999999999994,
+        0.0
+      ],
+      "offset_m": -0.15,
+      "width_m": 0.15
+    },
+    "id": "p6-train-084",
+    "reference": "lissajous",
+    "root_seed": 910084,
+    "second_seed": 1910084,
+    "slice": "id",
+    "split": "train",
+    "target_tau": 0.25
+  },
+  {
+    "action_weight": 0.01,
+    "closed_loop": false,
+    "coefficient_rms": 0.5,
+    "geometry": {
+      "normal": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "offset_m": -0.15,
+      "width_m": 0.15
+    },
+    "id": "p6-train-085",
+    "reference": "lissajous",
+    "root_seed": 910085,
+    "second_seed": 1910085,
+    "slice": "id",
+    "split": "train",
+    "target_tau": 0.25
+  },
+  {
+    "action_weight": 0.01,
+    "closed_loop": false,
+    "coefficient_rms": 0.5,
+    "geometry": {
+      "normal": [
+        0.8660254037844387,
+        0.49999999999999994,
+        0.0
+      ],
+      "offset_m": -0.15,
+      "width_m": 0.15
+    },
+    "id": "p6-train-086",
+    "reference": "lissajous",
+    "root_seed": 910086,
+    "second_seed": 1910086,
+    "slice": "id",
+    "split": "train",
+    "target_tau": 0.25
+  },
+  {
+    "action_weight": 0.01,
+    "closed_loop": false,
+    "coefficient_rms": 0.5,
+    "geometry": {
+      "normal": [
+        0.8660254037844387,
+        -0.49999999999999994,
+        0.0
+      ],
+      "offset_m": 0.15,
+      "width_m": 0.15
+    },
+    "id": "p6-train-087",
+    "reference": "lissajous",
+    "root_seed": 910087,
+    "second_seed": 1910087,
+    "slice": "id",
+    "split": "train",
+    "target_tau": 0.25
+  },
+  {
+    "action_weight": 0.01,
+    "closed_loop": false,
+    "coefficient_rms": 0.5,
+    "geometry": {
+      "normal": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "offset_m": 0.15,
+      "width_m": 0.15
+    },
+    "id": "p6-train-088",
+    "reference": "lissajous",
+    "root_seed": 910088,
+    "second_seed": 1910088,
+    "slice": "id",
+    "split": "train",
+    "target_tau": 0.25
+  },
+  {
+    "action_weight": 0.01,
+    "closed_loop": false,
+    "coefficient_rms": 0.5,
+    "geometry": {
+      "normal": [
+        0.8660254037844387,
+        0.49999999999999994,
+        0.0
+      ],
+      "offset_m": 0.15,
+      "width_m": 0.15
+    },
+    "id": "p6-train-089",
+    "reference": "lissajous",
+    "root_seed": 910089,
+    "second_seed": 1910089,
+    "slice": "id",
+    "split": "train",
+    "target_tau": 0.25
+  },
+  {
+    "action_weight": 0.01,
+    "closed_loop": false,
+    "coefficient_rms": 0.5,
+    "geometry": {
+      "normal": [
+        0.8660254037844387,
+        -0.49999999999999994,
+        0.0
+      ],
+      "offset_m": -0.15,
+      "width_m": 0.15
+    },
+    "id": "p6-train-090",
+    "reference": "lissajous",
+    "root_seed": 910090,
+    "second_seed": 1910090,
+    "slice": "id",
+    "split": "train",
+    "target_tau": 0.5
+  },
+  {
+    "action_weight": 0.01,
+    "closed_loop": false,
+    "coefficient_rms": 0.5,
+    "geometry": {
+      "normal": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "offset_m": -0.15,
+      "width_m": 0.15
+    },
+    "id": "p6-train-091",
+    "reference": "lissajous",
+    "root_seed": 910091,
+    "second_seed": 1910091,
+    "slice": "id",
+    "split": "train",
+    "target_tau": 0.5
+  },
+  {
+    "action_weight": 0.01,
+    "closed_loop": false,
+    "coefficient_rms": 0.5,
+    "geometry": {
+      "normal": [
+        0.8660254037844387,
+        0.49999999999999994,
+        0.0
+      ],
+      "offset_m": -0.15,
+      "width_m": 0.15
+    },
+    "id": "p6-train-092",
+    "reference": "lissajous",
+    "root_seed": 910092,
+    "second_seed": 1910092,
+    "slice": "id",
+    "split": "train",
+    "target_tau": 0.5
+  },
+  {
+    "action_weight": 0.01,
+    "closed_loop": false,
+    "coefficient_rms": 0.5,
+    "geometry": {
+      "normal": [
+        0.8660254037844387,
+        -0.49999999999999994,
+        0.0
+      ],
+      "offset_m": 0.15,
+      "width_m": 0.15
+    },
+    "id": "p6-train-093",
+    "reference": "lissajous",
+    "root_seed": 910093,
+    "second_seed": 1910093,
+    "slice": "id",
+    "split": "train",
+    "target_tau": 0.5
+  },
+  {
+    "action_weight": 0.01,
+    "closed_loop": false,
+    "coefficient_rms": 0.5,
+    "geometry": {
+      "normal": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "offset_m": 0.15,
+      "width_m": 0.15
+    },
+    "id": "p6-train-094",
+    "reference": "lissajous",
+    "root_seed": 910094,
+    "second_seed": 1910094,
+    "slice": "id",
+    "split": "train",
+    "target_tau": 0.5
+  },
+  {
+    "action_weight": 0.01,
+    "closed_loop": false,
+    "coefficient_rms": 0.5,
+    "geometry": {
+      "normal": [
+        0.8660254037844387,
+        0.49999999999999994,
+        0.0
+      ],
+      "offset_m": 0.15,
+      "width_m": 0.15
+    },
+    "id": "p6-train-095",
+    "reference": "lissajous",
+    "root_seed": 910095,
+    "second_seed": 1910095,
+    "slice": "id",
+    "split": "train",
+    "target_tau": 0.5
+  },
+  {
+    "action_weight": 0.01,
+    "closed_loop": false,
+    "coefficient_rms": 0.5,
+    "geometry": {
+      "normal": [
+        0.8660254037844387,
+        -0.49999999999999994,
+        0.0
+      ],
+      "offset_m": -0.15,
+      "width_m": 0.15
+    },
+    "id": "p6-train-096",
+    "reference": "lissajous",
+    "root_seed": 910096,
+    "second_seed": 1910096,
+    "slice": "id",
+    "split": "train",
+    "target_tau": 0.25
+  },
+  {
+    "action_weight": 0.01,
+    "closed_loop": false,
+    "coefficient_rms": 0.5,
+    "geometry": {
+      "normal": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "offset_m": -0.15,
+      "width_m": 0.15
+    },
+    "id": "p6-train-097",
+    "reference": "lissajous",
+    "root_seed": 910097,
+    "second_seed": 1910097,
+    "slice": "id",
+    "split": "train",
+    "target_tau": 0.25
+  },
+  {
+    "action_weight": 0.01,
+    "closed_loop": false,
+    "coefficient_rms": 0.5,
+    "geometry": {
+      "normal": [
+        0.8660254037844387,
+        0.49999999999999994,
+        0.0
+      ],
+      "offset_m": -0.15,
+      "width_m": 0.15
+    },
+    "id": "p6-train-098",
+    "reference": "lissajous",
+    "root_seed": 910098,
+    "second_seed": 1910098,
+    "slice": "id",
+    "split": "train",
+    "target_tau": 0.25
+  },
+  {
+    "action_weight": 0.01,
+    "closed_loop": false,
+    "coefficient_rms": 0.5,
+    "geometry": {
+      "normal": [
+        0.8660254037844387,
+        -0.49999999999999994,
+        0.0
+      ],
+      "offset_m": 0.15,
+      "width_m": 0.15
+    },
+    "id": "p6-train-099",
+    "reference": "lissajous",
+    "root_seed": 910099,
+    "second_seed": 1910099,
+    "slice": "id",
+    "split": "train",
+    "target_tau": 0.25
+  },
+  {
+    "action_weight": 0.01,
+    "closed_loop": false,
+    "coefficient_rms": 0.5,
+    "geometry": {
+      "normal": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "offset_m": 0.15,
+      "width_m": 0.15
+    },
+    "id": "p6-train-100",
+    "reference": "lissajous",
+    "root_seed": 910100,
+    "second_seed": 1910100,
+    "slice": "id",
+    "split": "train",
+    "target_tau": 0.25
+  },
+  {
+    "action_weight": 0.01,
+    "closed_loop": false,
+    "coefficient_rms": 0.5,
+    "geometry": {
+      "normal": [
+        0.8660254037844387,
+        0.49999999999999994,
+        0.0
+      ],
+      "offset_m": 0.15,
+      "width_m": 0.15
+    },
+    "id": "p6-train-101",
+    "reference": "lissajous",
+    "root_seed": 910101,
+    "second_seed": 1910101,
+    "slice": "id",
+    "split": "train",
+    "target_tau": 0.25
+  },
+  {
+    "action_weight": 0.01,
+    "closed_loop": false,
+    "coefficient_rms": 0.5,
+    "geometry": {
+      "normal": [
+        0.8660254037844387,
+        -0.49999999999999994,
+        0.0
+      ],
+      "offset_m": -0.15,
+      "width_m": 0.15
+    },
+    "id": "p6-train-102",
+    "reference": "lissajous",
+    "root_seed": 910102,
+    "second_seed": 1910102,
+    "slice": "id",
+    "split": "train",
+    "target_tau": 0.5
+  },
+  {
+    "action_weight": 0.01,
+    "closed_loop": false,
+    "coefficient_rms": 0.5,
+    "geometry": {
+      "normal": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "offset_m": -0.15,
+      "width_m": 0.15
+    },
+    "id": "p6-train-103",
+    "reference": "lissajous",
+    "root_seed": 910103,
+    "second_seed": 1910103,
+    "slice": "id",
+    "split": "train",
+    "target_tau": 0.5
+  },
+  {
+    "action_weight": 0.01,
+    "closed_loop": false,
+    "coefficient_rms": 0.5,
+    "geometry": {
+      "normal": [
+        0.8660254037844387,
+        0.49999999999999994,
+        0.0
+      ],
+      "offset_m": -0.15,
+      "width_m": 0.15
+    },
+    "id": "p6-train-104",
+    "reference": "lissajous",
+    "root_seed": 910104,
+    "second_seed": 1910104,
+    "slice": "id",
+    "split": "train",
+    "target_tau": 0.5
+  },
+  {
+    "action_weight": 0.01,
+    "closed_loop": false,
+    "coefficient_rms": 0.5,
+    "geometry": {
+      "normal": [
+        0.8660254037844387,
+        -0.49999999999999994,
+        0.0
+      ],
+      "offset_m": 0.15,
+      "width_m": 0.15
+    },
+    "id": "p6-train-105",
+    "reference": "lissajous",
+    "root_seed": 910105,
+    "second_seed": 1910105,
+    "slice": "id",
+    "split": "train",
+    "target_tau": 0.5
+  },
+  {
+    "action_weight": 0.01,
+    "closed_loop": false,
+    "coefficient_rms": 0.5,
+    "geometry": {
+      "normal": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "offset_m": 0.15,
+      "width_m": 0.15
+    },
+    "id": "p6-train-106",
+    "reference": "lissajous",
+    "root_seed": 910106,
+    "second_seed": 1910106,
+    "slice": "id",
+    "split": "train",
+    "target_tau": 0.5
+  },
+  {
+    "action_weight": 0.01,
+    "closed_loop": false,
+    "coefficient_rms": 0.5,
+    "geometry": {
+      "normal": [
+        0.8660254037844387,
+        0.49999999999999994,
+        0.0
+      ],
+      "offset_m": 0.15,
+      "width_m": 0.15
+    },
+    "id": "p6-train-107",
+    "reference": "lissajous",
+    "root_seed": 910107,
+    "second_seed": 1910107,
+    "slice": "id",
+    "split": "train",
+    "target_tau": 0.5
+  },
+  {
+    "action_weight": 0.01,
+    "closed_loop": false,
+    "coefficient_rms": 0.5,
+    "geometry": {
+      "normal": [
+        0.8660254037844387,
+        -0.49999999999999994,
+        0.0
+      ],
+      "offset_m": -0.15,
+      "width_m": 0.15
+    },
+    "id": "p6-train-108",
+    "reference": "lissajous",
+    "root_seed": 910108,
+    "second_seed": 1910108,
+    "slice": "id",
+    "split": "train",
+    "target_tau": 0.25
+  },
+  {
+    "action_weight": 0.01,
+    "closed_loop": false,
+    "coefficient_rms": 0.5,
+    "geometry": {
+      "normal": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "offset_m": -0.15,
+      "width_m": 0.15
+    },
+    "id": "p6-train-109",
+    "reference": "lissajous",
+    "root_seed": 910109,
+    "second_seed": 1910109,
+    "slice": "id",
+    "split": "train",
+    "target_tau": 0.25
+  },
+  {
+    "action_weight": 0.01,
+    "closed_loop": false,
+    "coefficient_rms": 0.5,
+    "geometry": {
+      "normal": [
+        0.8660254037844387,
+        0.49999999999999994,
+        0.0
+      ],
+      "offset_m": -0.15,
+      "width_m": 0.15
+    },
+    "id": "p6-train-110",
+    "reference": "lissajous",
+    "root_seed": 910110,
+    "second_seed": 1910110,
+    "slice": "id",
+    "split": "train",
+    "target_tau": 0.25
+  },
+  {
+    "action_weight": 0.01,
+    "closed_loop": false,
+    "coefficient_rms": 0.5,
+    "geometry": {
+      "normal": [
+        0.8660254037844387,
+        -0.49999999999999994,
+        0.0
+      ],
+      "offset_m": 0.15,
+      "width_m": 0.15
+    },
+    "id": "p6-train-111",
+    "reference": "lissajous",
+    "root_seed": 910111,
+    "second_seed": 1910111,
+    "slice": "id",
+    "split": "train",
+    "target_tau": 0.25
+  },
+  {
+    "action_weight": 0.01,
+    "closed_loop": false,
+    "coefficient_rms": 0.5,
+    "geometry": {
+      "normal": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "offset_m": 0.15,
+      "width_m": 0.15
+    },
+    "id": "p6-train-112",
+    "reference": "lissajous",
+    "root_seed": 910112,
+    "second_seed": 1910112,
+    "slice": "id",
+    "split": "train",
+    "target_tau": 0.25
+  },
+  {
+    "action_weight": 0.01,
+    "closed_loop": false,
+    "coefficient_rms": 0.5,
+    "geometry": {
+      "normal": [
+        0.8660254037844387,
+        0.49999999999999994,
+        0.0
+      ],
+      "offset_m": 0.15,
+      "width_m": 0.15
+    },
+    "id": "p6-train-113",
+    "reference": "lissajous",
+    "root_seed": 910113,
+    "second_seed": 1910113,
+    "slice": "id",
+    "split": "train",
+    "target_tau": 0.25
+  },
+  {
+    "action_weight": 0.01,
+    "closed_loop": false,
+    "coefficient_rms": 0.5,
+    "geometry": {
+      "normal": [
+        0.8660254037844387,
+        -0.49999999999999994,
+        0.0
+      ],
+      "offset_m": -0.15,
+      "width_m": 0.15
+    },
+    "id": "p6-train-114",
+    "reference": "lissajous",
+    "root_seed": 910114,
+    "second_seed": 1910114,
+    "slice": "id",
+    "split": "train",
+    "target_tau": 0.5
+  },
+  {
+    "action_weight": 0.01,
+    "closed_loop": false,
+    "coefficient_rms": 0.5,
+    "geometry": {
+      "normal": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "offset_m": -0.15,
+      "width_m": 0.15
+    },
+    "id": "p6-train-115",
+    "reference": "lissajous",
+    "root_seed": 910115,
+    "second_seed": 1910115,
+    "slice": "id",
+    "split": "train",
+    "target_tau": 0.5
+  },
+  {
+    "action_weight": 0.01,
+    "closed_loop": false,
+    "coefficient_rms": 0.5,
+    "geometry": {
+      "normal": [
+        0.8660254037844387,
+        0.49999999999999994,
+        0.0
+      ],
+      "offset_m": -0.15,
+      "width_m": 0.15
+    },
+    "id": "p6-train-116",
+    "reference": "lissajous",
+    "root_seed": 910116,
+    "second_seed": 1910116,
+    "slice": "id",
+    "split": "train",
+    "target_tau": 0.5
+  },
+  {
+    "action_weight": 0.01,
+    "closed_loop": false,
+    "coefficient_rms": 0.5,
+    "geometry": {
+      "normal": [
+        0.8660254037844387,
+        -0.49999999999999994,
+        0.0
+      ],
+      "offset_m": 0.15,
+      "width_m": 0.15
+    },
+    "id": "p6-train-117",
+    "reference": "lissajous",
+    "root_seed": 910117,
+    "second_seed": 1910117,
+    "slice": "id",
+    "split": "train",
+    "target_tau": 0.5
+  },
+  {
+    "action_weight": 0.01,
+    "closed_loop": false,
+    "coefficient_rms": 0.5,
+    "geometry": {
+      "normal": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "offset_m": 0.15,
+      "width_m": 0.15
+    },
+    "id": "p6-train-118",
+    "reference": "lissajous",
+    "root_seed": 910118,
+    "second_seed": 1910118,
+    "slice": "id",
+    "split": "train",
+    "target_tau": 0.5
+  },
+  {
+    "action_weight": 0.01,
+    "closed_loop": false,
+    "coefficient_rms": 0.5,
+    "geometry": {
+      "normal": [
+        0.8660254037844387,
+        0.49999999999999994,
+        0.0
+      ],
+      "offset_m": 0.15,
+      "width_m": 0.15
+    },
+    "id": "p6-train-119",
+    "reference": "lissajous",
+    "root_seed": 910119,
+    "second_seed": 1910119,
+    "slice": "id",
+    "split": "train",
+    "target_tau": 0.5
+  },
+  {
+    "action_weight": 0.01,
+    "closed_loop": false,
+    "coefficient_rms": 0.5,
+    "geometry": {
+      "normal": [
+        0.8660254037844387,
+        -0.49999999999999994,
+        0.0
+      ],
+      "offset_m": -0.15,
+      "width_m": 0.15
+    },
+    "id": "p6-train-120",
+    "reference": "lissajous",
+    "root_seed": 910120,
+    "second_seed": 1910120,
+    "slice": "id",
+    "split": "train",
+    "target_tau": 0.25
+  },
+  {
+    "action_weight": 0.01,
+    "closed_loop": false,
+    "coefficient_rms": 0.5,
+    "geometry": {
+      "normal": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "offset_m": -0.15,
+      "width_m": 0.15
+    },
+    "id": "p6-train-121",
+    "reference": "lissajous",
+    "root_seed": 910121,
+    "second_seed": 1910121,
+    "slice": "id",
+    "split": "train",
+    "target_tau": 0.25
+  },
+  {
+    "action_weight": 0.01,
+    "closed_loop": false,
+    "coefficient_rms": 0.5,
+    "geometry": {
+      "normal": [
+        0.8660254037844387,
+        0.49999999999999994,
+        0.0
+      ],
+      "offset_m": -0.15,
+      "width_m": 0.15
+    },
+    "id": "p6-train-122",
+    "reference": "lissajous",
+    "root_seed": 910122,
+    "second_seed": 1910122,
+    "slice": "id",
+    "split": "train",
+    "target_tau": 0.25
+  },
+  {
+    "action_weight": 0.01,
+    "closed_loop": false,
+    "coefficient_rms": 0.5,
+    "geometry": {
+      "normal": [
+        0.8660254037844387,
+        -0.49999999999999994,
+        0.0
+      ],
+      "offset_m": 0.15,
+      "width_m": 0.15
+    },
+    "id": "p6-train-123",
+    "reference": "lissajous",
+    "root_seed": 910123,
+    "second_seed": 1910123,
+    "slice": "id",
+    "split": "train",
+    "target_tau": 0.25
+  },
+  {
+    "action_weight": 0.01,
+    "closed_loop": false,
+    "coefficient_rms": 0.5,
+    "geometry": {
+      "normal": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "offset_m": 0.15,
+      "width_m": 0.15
+    },
+    "id": "p6-train-124",
+    "reference": "lissajous",
+    "root_seed": 910124,
+    "second_seed": 1910124,
+    "slice": "id",
+    "split": "train",
+    "target_tau": 0.25
+  },
+  {
+    "action_weight": 0.01,
+    "closed_loop": false,
+    "coefficient_rms": 0.5,
+    "geometry": {
+      "normal": [
+        0.8660254037844387,
+        0.49999999999999994,
+        0.0
+      ],
+      "offset_m": 0.15,
+      "width_m": 0.15
+    },
+    "id": "p6-train-125",
+    "reference": "lissajous",
+    "root_seed": 910125,
+    "second_seed": 1910125,
+    "slice": "id",
+    "split": "train",
+    "target_tau": 0.25
+  },
+  {
+    "action_weight": 0.01,
+    "closed_loop": false,
+    "coefficient_rms": 0.5,
+    "geometry": {
+      "normal": [
+        0.8660254037844387,
+        -0.49999999999999994,
+        0.0
+      ],
+      "offset_m": -0.15,
+      "width_m": 0.15
+    },
+    "id": "p6-train-126",
+    "reference": "lissajous",
+    "root_seed": 910126,
+    "second_seed": 1910126,
+    "slice": "id",
+    "split": "train",
+    "target_tau": 0.5
+  },
+  {
+    "action_weight": 0.01,
+    "closed_loop": false,
+    "coefficient_rms": 0.5,
+    "geometry": {
+      "normal": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "offset_m": -0.15,
+      "width_m": 0.15
+    },
+    "id": "p6-train-127",
+    "reference": "lissajous",
+    "root_seed": 910127,
+    "second_seed": 1910127,
+    "slice": "id",
+    "split": "train",
+    "target_tau": 0.5
+  },
+  {
+    "action_weight": 0.01,
+    "closed_loop": false,
+    "coefficient_rms": 0.5,
+    "geometry": {
+      "normal": [
+        0.8660254037844387,
+        0.49999999999999994,
+        0.0
+      ],
+      "offset_m": -0.15,
+      "width_m": 0.15
+    },
+    "id": "p6-train-128",
+    "reference": "lissajous",
+    "root_seed": 910128,
+    "second_seed": 1910128,
+    "slice": "id",
+    "split": "train",
+    "target_tau": 0.5
+  },
+  {
+    "action_weight": 0.01,
+    "closed_loop": false,
+    "coefficient_rms": 0.5,
+    "geometry": {
+      "normal": [
+        0.8660254037844387,
+        -0.49999999999999994,
+        0.0
+      ],
+      "offset_m": 0.15,
+      "width_m": 0.15
+    },
+    "id": "p6-train-129",
+    "reference": "lissajous",
+    "root_seed": 910129,
+    "second_seed": 1910129,
+    "slice": "id",
+    "split": "train",
+    "target_tau": 0.5
+  },
+  {
+    "action_weight": 0.01,
+    "closed_loop": false,
+    "coefficient_rms": 0.5,
+    "geometry": {
+      "normal": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "offset_m": 0.15,
+      "width_m": 0.15
+    },
+    "id": "p6-train-130",
+    "reference": "lissajous",
+    "root_seed": 910130,
+    "second_seed": 1910130,
+    "slice": "id",
+    "split": "train",
+    "target_tau": 0.5
+  },
+  {
+    "action_weight": 0.01,
+    "closed_loop": false,
+    "coefficient_rms": 0.5,
+    "geometry": {
+      "normal": [
+        0.8660254037844387,
+        0.49999999999999994,
+        0.0
+      ],
+      "offset_m": 0.15,
+      "width_m": 0.15
+    },
+    "id": "p6-train-131",
+    "reference": "lissajous",
+    "root_seed": 910131,
+    "second_seed": 1910131,
+    "slice": "id",
+    "split": "train",
+    "target_tau": 0.5
+  },
+  {
+    "action_weight": 0.01,
+    "closed_loop": false,
+    "coefficient_rms": 0.5,
+    "geometry": {
+      "normal": [
+        0.8660254037844387,
+        -0.49999999999999994,
+        0.0
+      ],
+      "offset_m": -0.15,
+      "width_m": 0.15
+    },
+    "id": "p6-train-132",
+    "reference": "lissajous",
+    "root_seed": 910132,
+    "second_seed": 1910132,
+    "slice": "id",
+    "split": "train",
+    "target_tau": 0.25
+  },
+  {
+    "action_weight": 0.01,
+    "closed_loop": false,
+    "coefficient_rms": 0.5,
+    "geometry": {
+      "normal": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "offset_m": -0.15,
+      "width_m": 0.15
+    },
+    "id": "p6-train-133",
+    "reference": "lissajous",
+    "root_seed": 910133,
+    "second_seed": 1910133,
+    "slice": "id",
+    "split": "train",
+    "target_tau": 0.25
+  },
+  {
+    "action_weight": 0.01,
+    "closed_loop": false,
+    "coefficient_rms": 0.5,
+    "geometry": {
+      "normal": [
+        0.8660254037844387,
+        0.49999999999999994,
+        0.0
+      ],
+      "offset_m": -0.15,
+      "width_m": 0.15
+    },
+    "id": "p6-train-134",
+    "reference": "lissajous",
+    "root_seed": 910134,
+    "second_seed": 1910134,
+    "slice": "id",
+    "split": "train",
+    "target_tau": 0.25
+  },
+  {
+    "action_weight": 0.01,
+    "closed_loop": false,
+    "coefficient_rms": 0.5,
+    "geometry": {
+      "normal": [
+        0.8660254037844387,
+        -0.49999999999999994,
+        0.0
+      ],
+      "offset_m": 0.15,
+      "width_m": 0.15
+    },
+    "id": "p6-train-135",
+    "reference": "lissajous",
+    "root_seed": 910135,
+    "second_seed": 1910135,
+    "slice": "id",
+    "split": "train",
+    "target_tau": 0.25
+  },
+  {
+    "action_weight": 0.01,
+    "closed_loop": false,
+    "coefficient_rms": 0.5,
+    "geometry": {
+      "normal": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "offset_m": 0.15,
+      "width_m": 0.15
+    },
+    "id": "p6-train-136",
+    "reference": "lissajous",
+    "root_seed": 910136,
+    "second_seed": 1910136,
+    "slice": "id",
+    "split": "train",
+    "target_tau": 0.25
+  },
+  {
+    "action_weight": 0.01,
+    "closed_loop": false,
+    "coefficient_rms": 0.5,
+    "geometry": {
+      "normal": [
+        0.8660254037844387,
+        0.49999999999999994,
+        0.0
+      ],
+      "offset_m": 0.15,
+      "width_m": 0.15
+    },
+    "id": "p6-train-137",
+    "reference": "lissajous",
+    "root_seed": 910137,
+    "second_seed": 1910137,
+    "slice": "id",
+    "split": "train",
+    "target_tau": 0.25
+  },
+  {
+    "action_weight": 0.01,
+    "closed_loop": false,
+    "coefficient_rms": 0.5,
+    "geometry": {
+      "normal": [
+        0.8660254037844387,
+        -0.49999999999999994,
+        0.0
+      ],
+      "offset_m": -0.15,
+      "width_m": 0.15
+    },
+    "id": "p6-train-138",
+    "reference": "lissajous",
+    "root_seed": 910138,
+    "second_seed": 1910138,
+    "slice": "id",
+    "split": "train",
+    "target_tau": 0.5
+  },
+  {
+    "action_weight": 0.01,
+    "closed_loop": false,
+    "coefficient_rms": 0.5,
+    "geometry": {
+      "normal": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "offset_m": -0.15,
+      "width_m": 0.15
+    },
+    "id": "p6-train-139",
+    "reference": "lissajous",
+    "root_seed": 910139,
+    "second_seed": 1910139,
+    "slice": "id",
+    "split": "train",
+    "target_tau": 0.5
+  },
+  {
+    "action_weight": 0.01,
+    "closed_loop": false,
+    "coefficient_rms": 0.5,
+    "geometry": {
+      "normal": [
+        0.8660254037844387,
+        0.49999999999999994,
+        0.0
+      ],
+      "offset_m": -0.15,
+      "width_m": 0.15
+    },
+    "id": "p6-train-140",
+    "reference": "lissajous",
+    "root_seed": 910140,
+    "second_seed": 1910140,
+    "slice": "id",
+    "split": "train",
+    "target_tau": 0.5
+  },
+  {
+    "action_weight": 0.01,
+    "closed_loop": false,
+    "coefficient_rms": 0.5,
+    "geometry": {
+      "normal": [
+        0.8660254037844387,
+        -0.49999999999999994,
+        0.0
+      ],
+      "offset_m": 0.15,
+      "width_m": 0.15
+    },
+    "id": "p6-train-141",
+    "reference": "lissajous",
+    "root_seed": 910141,
+    "second_seed": 1910141,
+    "slice": "id",
+    "split": "train",
+    "target_tau": 0.5
+  },
+  {
+    "action_weight": 0.01,
+    "closed_loop": false,
+    "coefficient_rms": 0.5,
+    "geometry": {
+      "normal": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "offset_m": 0.15,
+      "width_m": 0.15
+    },
+    "id": "p6-train-142",
+    "reference": "lissajous",
+    "root_seed": 910142,
+    "second_seed": 1910142,
+    "slice": "id",
+    "split": "train",
+    "target_tau": 0.5
+  },
+  {
+    "action_weight": 0.01,
+    "closed_loop": false,
+    "coefficient_rms": 0.5,
+    "geometry": {
+      "normal": [
+        0.8660254037844387,
+        0.49999999999999994,
+        0.0
+      ],
+      "offset_m": 0.15,
+      "width_m": 0.15
+    },
+    "id": "p6-train-143",
+    "reference": "lissajous",
+    "root_seed": 910143,
+    "second_seed": 1910143,
+    "slice": "id",
+    "split": "train",
+    "target_tau": 0.5
+  },
+  {
+    "action_weight": 0.01,
+    "closed_loop": false,
+    "coefficient_rms": 0.5,
+    "geometry": {
+      "normal": [
+        0.8660254037844387,
+        -0.49999999999999994,
+        0.0
+      ],
+      "offset_m": -0.15,
+      "width_m": 0.15
+    },
+    "id": "p6-train-144",
+    "reference": "lissajous",
+    "root_seed": 910144,
+    "second_seed": 1910144,
+    "slice": "id",
+    "split": "train",
+    "target_tau": 0.25
+  },
+  {
+    "action_weight": 0.01,
+    "closed_loop": false,
+    "coefficient_rms": 0.5,
+    "geometry": {
+      "normal": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "offset_m": -0.15,
+      "width_m": 0.15
+    },
+    "id": "p6-train-145",
+    "reference": "lissajous",
+    "root_seed": 910145,
+    "second_seed": 1910145,
+    "slice": "id",
+    "split": "train",
+    "target_tau": 0.25
+  },
+  {
+    "action_weight": 0.01,
+    "closed_loop": false,
+    "coefficient_rms": 0.5,
+    "geometry": {
+      "normal": [
+        0.8660254037844387,
+        0.49999999999999994,
+        0.0
+      ],
+      "offset_m": -0.15,
+      "width_m": 0.15
+    },
+    "id": "p6-train-146",
+    "reference": "lissajous",
+    "root_seed": 910146,
+    "second_seed": 1910146,
+    "slice": "id",
+    "split": "train",
+    "target_tau": 0.25
+  },
+  {
+    "action_weight": 0.01,
+    "closed_loop": false,
+    "coefficient_rms": 0.5,
+    "geometry": {
+      "normal": [
+        0.8660254037844387,
+        -0.49999999999999994,
+        0.0
+      ],
+      "offset_m": 0.15,
+      "width_m": 0.15
+    },
+    "id": "p6-train-147",
+    "reference": "lissajous",
+    "root_seed": 910147,
+    "second_seed": 1910147,
+    "slice": "id",
+    "split": "train",
+    "target_tau": 0.25
+  },
+  {
+    "action_weight": 0.01,
+    "closed_loop": false,
+    "coefficient_rms": 0.5,
+    "geometry": {
+      "normal": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "offset_m": 0.15,
+      "width_m": 0.15
+    },
+    "id": "p6-train-148",
+    "reference": "lissajous",
+    "root_seed": 910148,
+    "second_seed": 1910148,
+    "slice": "id",
+    "split": "train",
+    "target_tau": 0.25
+  },
+  {
+    "action_weight": 0.01,
+    "closed_loop": false,
+    "coefficient_rms": 0.5,
+    "geometry": {
+      "normal": [
+        0.8660254037844387,
+        0.49999999999999994,
+        0.0
+      ],
+      "offset_m": 0.15,
+      "width_m": 0.15
+    },
+    "id": "p6-train-149",
+    "reference": "lissajous",
+    "root_seed": 910149,
+    "second_seed": 1910149,
+    "slice": "id",
+    "split": "train",
+    "target_tau": 0.25
+  },
+  {
+    "action_weight": 0.01,
+    "closed_loop": false,
+    "coefficient_rms": 0.5,
+    "geometry": {
+      "normal": [
+        0.8660254037844387,
+        -0.49999999999999994,
+        0.0
+      ],
+      "offset_m": -0.15,
+      "width_m": 0.15
+    },
+    "id": "p6-train-150",
+    "reference": "lissajous",
+    "root_seed": 910150,
+    "second_seed": 1910150,
+    "slice": "id",
+    "split": "train",
+    "target_tau": 0.5
+  },
+  {
+    "action_weight": 0.01,
+    "closed_loop": false,
+    "coefficient_rms": 0.5,
+    "geometry": {
+      "normal": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "offset_m": -0.15,
+      "width_m": 0.15
+    },
+    "id": "p6-train-151",
+    "reference": "lissajous",
+    "root_seed": 910151,
+    "second_seed": 1910151,
+    "slice": "id",
+    "split": "train",
+    "target_tau": 0.5
+  },
+  {
+    "action_weight": 0.01,
+    "closed_loop": false,
+    "coefficient_rms": 0.5,
+    "geometry": {
+      "normal": [
+        0.8660254037844387,
+        0.49999999999999994,
+        0.0
+      ],
+      "offset_m": -0.15,
+      "width_m": 0.15
+    },
+    "id": "p6-train-152",
+    "reference": "lissajous",
+    "root_seed": 910152,
+    "second_seed": 1910152,
+    "slice": "id",
+    "split": "train",
+    "target_tau": 0.5
+  },
+  {
+    "action_weight": 0.01,
+    "closed_loop": false,
+    "coefficient_rms": 0.5,
+    "geometry": {
+      "normal": [
+        0.8660254037844387,
+        -0.49999999999999994,
+        0.0
+      ],
+      "offset_m": 0.15,
+      "width_m": 0.15
+    },
+    "id": "p6-train-153",
+    "reference": "lissajous",
+    "root_seed": 910153,
+    "second_seed": 1910153,
+    "slice": "id",
+    "split": "train",
+    "target_tau": 0.5
+  },
+  {
+    "action_weight": 0.01,
+    "closed_loop": false,
+    "coefficient_rms": 0.5,
+    "geometry": {
+      "normal": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "offset_m": 0.15,
+      "width_m": 0.15
+    },
+    "id": "p6-train-154",
+    "reference": "lissajous",
+    "root_seed": 910154,
+    "second_seed": 1910154,
+    "slice": "id",
+    "split": "train",
+    "target_tau": 0.5
+  },
+  {
+    "action_weight": 0.01,
+    "closed_loop": false,
+    "coefficient_rms": 0.5,
+    "geometry": {
+      "normal": [
+        0.8660254037844387,
+        0.49999999999999994,
+        0.0
+      ],
+      "offset_m": 0.15,
+      "width_m": 0.15
+    },
+    "id": "p6-train-155",
+    "reference": "lissajous",
+    "root_seed": 910155,
+    "second_seed": 1910155,
+    "slice": "id",
+    "split": "train",
+    "target_tau": 0.5
+  },
+  {
+    "action_weight": 0.01,
+    "closed_loop": false,
+    "coefficient_rms": 0.5,
+    "geometry": {
+      "normal": [
+        0.8660254037844387,
+        -0.49999999999999994,
+        0.0
+      ],
+      "offset_m": -0.15,
+      "width_m": 0.15
+    },
+    "id": "p6-train-156",
+    "reference": "lissajous",
+    "root_seed": 910156,
+    "second_seed": 1910156,
+    "slice": "id",
+    "split": "train",
+    "target_tau": 0.25
+  },
+  {
+    "action_weight": 0.01,
+    "closed_loop": false,
+    "coefficient_rms": 0.5,
+    "geometry": {
+      "normal": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "offset_m": -0.15,
+      "width_m": 0.15
+    },
+    "id": "p6-train-157",
+    "reference": "lissajous",
+    "root_seed": 910157,
+    "second_seed": 1910157,
+    "slice": "id",
+    "split": "train",
+    "target_tau": 0.25
+  },
+  {
+    "action_weight": 0.01,
+    "closed_loop": false,
+    "coefficient_rms": 0.5,
+    "geometry": {
+      "normal": [
+        0.8660254037844387,
+        0.49999999999999994,
+        0.0
+      ],
+      "offset_m": -0.15,
+      "width_m": 0.15
+    },
+    "id": "p6-train-158",
+    "reference": "lissajous",
+    "root_seed": 910158,
+    "second_seed": 1910158,
+    "slice": "id",
+    "split": "train",
+    "target_tau": 0.25
+  },
+  {
+    "action_weight": 0.01,
+    "closed_loop": false,
+    "coefficient_rms": 0.5,
+    "geometry": {
+      "normal": [
+        0.8660254037844387,
+        -0.49999999999999994,
+        0.0
+      ],
+      "offset_m": 0.15,
+      "width_m": 0.15
+    },
+    "id": "p6-train-159",
+    "reference": "lissajous",
+    "root_seed": 910159,
+    "second_seed": 1910159,
+    "slice": "id",
+    "split": "train",
+    "target_tau": 0.25
+  },
+  {
+    "action_weight": 0.01,
+    "closed_loop": false,
+    "coefficient_rms": 0.5,
+    "geometry": {
+      "normal": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "offset_m": 0.15,
+      "width_m": 0.15
+    },
+    "id": "p6-train-160",
+    "reference": "lissajous",
+    "root_seed": 910160,
+    "second_seed": 1910160,
+    "slice": "id",
+    "split": "train",
+    "target_tau": 0.25
+  },
+  {
+    "action_weight": 0.01,
+    "closed_loop": false,
+    "coefficient_rms": 0.5,
+    "geometry": {
+      "normal": [
+        0.8660254037844387,
+        0.49999999999999994,
+        0.0
+      ],
+      "offset_m": 0.15,
+      "width_m": 0.15
+    },
+    "id": "p6-train-161",
+    "reference": "lissajous",
+    "root_seed": 910161,
+    "second_seed": 1910161,
+    "slice": "id",
+    "split": "train",
+    "target_tau": 0.25
+  },
+  {
+    "action_weight": 0.01,
+    "closed_loop": false,
+    "coefficient_rms": 0.5,
+    "geometry": {
+      "normal": [
+        0.8660254037844387,
+        -0.49999999999999994,
+        0.0
+      ],
+      "offset_m": -0.15,
+      "width_m": 0.15
+    },
+    "id": "p6-train-162",
+    "reference": "lissajous",
+    "root_seed": 910162,
+    "second_seed": 1910162,
+    "slice": "id",
+    "split": "train",
+    "target_tau": 0.5
+  },
+  {
+    "action_weight": 0.01,
+    "closed_loop": false,
+    "coefficient_rms": 0.5,
+    "geometry": {
+      "normal": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "offset_m": -0.15,
+      "width_m": 0.15
+    },
+    "id": "p6-train-163",
+    "reference": "lissajous",
+    "root_seed": 910163,
+    "second_seed": 1910163,
+    "slice": "id",
+    "split": "train",
+    "target_tau": 0.5
+  },
+  {
+    "action_weight": 0.01,
+    "closed_loop": false,
+    "coefficient_rms": 0.5,
+    "geometry": {
+      "normal": [
+        0.8660254037844387,
+        0.49999999999999994,
+        0.0
+      ],
+      "offset_m": -0.15,
+      "width_m": 0.15
+    },
+    "id": "p6-train-164",
+    "reference": "lissajous",
+    "root_seed": 910164,
+    "second_seed": 1910164,
+    "slice": "id",
+    "split": "train",
+    "target_tau": 0.5
+  },
+  {
+    "action_weight": 0.01,
+    "closed_loop": false,
+    "coefficient_rms": 0.5,
+    "geometry": {
+      "normal": [
+        0.8660254037844387,
+        -0.49999999999999994,
+        0.0
+      ],
+      "offset_m": 0.15,
+      "width_m": 0.15
+    },
+    "id": "p6-train-165",
+    "reference": "lissajous",
+    "root_seed": 910165,
+    "second_seed": 1910165,
+    "slice": "id",
+    "split": "train",
+    "target_tau": 0.5
+  },
+  {
+    "action_weight": 0.01,
+    "closed_loop": false,
+    "coefficient_rms": 0.5,
+    "geometry": {
+      "normal": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "offset_m": 0.15,
+      "width_m": 0.15
+    },
+    "id": "p6-train-166",
+    "reference": "lissajous",
+    "root_seed": 910166,
+    "second_seed": 1910166,
+    "slice": "id",
+    "split": "train",
+    "target_tau": 0.5
+  },
+  {
+    "action_weight": 0.01,
+    "closed_loop": false,
+    "coefficient_rms": 0.5,
+    "geometry": {
+      "normal": [
+        0.8660254037844387,
+        0.49999999999999994,
+        0.0
+      ],
+      "offset_m": 0.15,
+      "width_m": 0.15
+    },
+    "id": "p6-train-167",
+    "reference": "lissajous",
+    "root_seed": 910167,
+    "second_seed": 1910167,
+    "slice": "id",
+    "split": "train",
+    "target_tau": 0.5
+  },
+  {
+    "action_weight": 0.01,
+    "closed_loop": false,
+    "coefficient_rms": 0.5,
+    "geometry": {
+      "normal": [
+        0.8660254037844387,
+        -0.49999999999999994,
+        0.0
+      ],
+      "offset_m": -0.15,
+      "width_m": 0.15
+    },
+    "id": "p6-train-168",
+    "reference": "lissajous",
+    "root_seed": 910168,
+    "second_seed": 1910168,
+    "slice": "id",
+    "split": "train",
+    "target_tau": 0.25
+  },
+  {
+    "action_weight": 0.01,
+    "closed_loop": false,
+    "coefficient_rms": 0.5,
+    "geometry": {
+      "normal": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "offset_m": -0.15,
+      "width_m": 0.15
+    },
+    "id": "p6-train-169",
+    "reference": "lissajous",
+    "root_seed": 910169,
+    "second_seed": 1910169,
+    "slice": "id",
+    "split": "train",
+    "target_tau": 0.25
+  },
+  {
+    "action_weight": 0.01,
+    "closed_loop": false,
+    "coefficient_rms": 0.5,
+    "geometry": {
+      "normal": [
+        0.8660254037844387,
+        0.49999999999999994,
+        0.0
+      ],
+      "offset_m": -0.15,
+      "width_m": 0.15
+    },
+    "id": "p6-train-170",
+    "reference": "lissajous",
+    "root_seed": 910170,
+    "second_seed": 1910170,
+    "slice": "id",
+    "split": "train",
+    "target_tau": 0.25
+  },
+  {
+    "action_weight": 0.01,
+    "closed_loop": false,
+    "coefficient_rms": 0.5,
+    "geometry": {
+      "normal": [
+        0.8660254037844387,
+        -0.49999999999999994,
+        0.0
+      ],
+      "offset_m": 0.15,
+      "width_m": 0.15
+    },
+    "id": "p6-train-171",
+    "reference": "lissajous",
+    "root_seed": 910171,
+    "second_seed": 1910171,
+    "slice": "id",
+    "split": "train",
+    "target_tau": 0.25
+  },
+  {
+    "action_weight": 0.01,
+    "closed_loop": false,
+    "coefficient_rms": 0.5,
+    "geometry": {
+      "normal": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "offset_m": 0.15,
+      "width_m": 0.15
+    },
+    "id": "p6-train-172",
+    "reference": "lissajous",
+    "root_seed": 910172,
+    "second_seed": 1910172,
+    "slice": "id",
+    "split": "train",
+    "target_tau": 0.25
+  },
+  {
+    "action_weight": 0.01,
+    "closed_loop": false,
+    "coefficient_rms": 0.5,
+    "geometry": {
+      "normal": [
+        0.8660254037844387,
+        0.49999999999999994,
+        0.0
+      ],
+      "offset_m": 0.15,
+      "width_m": 0.15
+    },
+    "id": "p6-train-173",
+    "reference": "lissajous",
+    "root_seed": 910173,
+    "second_seed": 1910173,
+    "slice": "id",
+    "split": "train",
+    "target_tau": 0.25
+  },
+  {
+    "action_weight": 0.01,
+    "closed_loop": false,
+    "coefficient_rms": 0.5,
+    "geometry": {
+      "normal": [
+        0.8660254037844387,
+        -0.49999999999999994,
+        0.0
+      ],
+      "offset_m": -0.15,
+      "width_m": 0.15
+    },
+    "id": "p6-train-174",
+    "reference": "lissajous",
+    "root_seed": 910174,
+    "second_seed": 1910174,
+    "slice": "id",
+    "split": "train",
+    "target_tau": 0.5
+  },
+  {
+    "action_weight": 0.01,
+    "closed_loop": false,
+    "coefficient_rms": 0.5,
+    "geometry": {
+      "normal": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "offset_m": -0.15,
+      "width_m": 0.15
+    },
+    "id": "p6-train-175",
+    "reference": "lissajous",
+    "root_seed": 910175,
+    "second_seed": 1910175,
+    "slice": "id",
+    "split": "train",
+    "target_tau": 0.5
+  },
+  {
+    "action_weight": 0.01,
+    "closed_loop": false,
+    "coefficient_rms": 0.5,
+    "geometry": {
+      "normal": [
+        0.8660254037844387,
+        0.49999999999999994,
+        0.0
+      ],
+      "offset_m": -0.15,
+      "width_m": 0.15
+    },
+    "id": "p6-train-176",
+    "reference": "lissajous",
+    "root_seed": 910176,
+    "second_seed": 1910176,
+    "slice": "id",
+    "split": "train",
+    "target_tau": 0.5
+  },
+  {
+    "action_weight": 0.01,
+    "closed_loop": false,
+    "coefficient_rms": 0.5,
+    "geometry": {
+      "normal": [
+        0.8660254037844387,
+        -0.49999999999999994,
+        0.0
+      ],
+      "offset_m": 0.15,
+      "width_m": 0.15
+    },
+    "id": "p6-train-177",
+    "reference": "lissajous",
+    "root_seed": 910177,
+    "second_seed": 1910177,
+    "slice": "id",
+    "split": "train",
+    "target_tau": 0.5
+  },
+  {
+    "action_weight": 0.01,
+    "closed_loop": false,
+    "coefficient_rms": 0.5,
+    "geometry": {
+      "normal": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "offset_m": 0.15,
+      "width_m": 0.15
+    },
+    "id": "p6-train-178",
+    "reference": "lissajous",
+    "root_seed": 910178,
+    "second_seed": 1910178,
+    "slice": "id",
+    "split": "train",
+    "target_tau": 0.5
+  },
+  {
+    "action_weight": 0.01,
+    "closed_loop": false,
+    "coefficient_rms": 0.5,
+    "geometry": {
+      "normal": [
+        0.8660254037844387,
+        0.49999999999999994,
+        0.0
+      ],
+      "offset_m": 0.15,
+      "width_m": 0.15
+    },
+    "id": "p6-train-179",
+    "reference": "lissajous",
+    "root_seed": 910179,
+    "second_seed": 1910179,
+    "slice": "id",
+    "split": "train",
+    "target_tau": 0.5
+  },
+  {
+    "action_weight": 0.01,
+    "closed_loop": false,
+    "coefficient_rms": 0.5,
+    "geometry": {
+      "normal": [
+        0.8660254037844387,
+        -0.49999999999999994,
+        0.0
+      ],
+      "offset_m": -0.15,
+      "width_m": 0.15
+    },
+    "id": "p6-train-180",
+    "reference": "lissajous",
+    "root_seed": 910180,
+    "second_seed": 1910180,
+    "slice": "id",
+    "split": "train",
+    "target_tau": 0.25
+  },
+  {
+    "action_weight": 0.01,
+    "closed_loop": false,
+    "coefficient_rms": 0.5,
+    "geometry": {
+      "normal": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "offset_m": -0.15,
+      "width_m": 0.15
+    },
+    "id": "p6-train-181",
+    "reference": "lissajous",
+    "root_seed": 910181,
+    "second_seed": 1910181,
+    "slice": "id",
+    "split": "train",
+    "target_tau": 0.25
+  },
+  {
+    "action_weight": 0.01,
+    "closed_loop": false,
+    "coefficient_rms": 0.5,
+    "geometry": {
+      "normal": [
+        0.8660254037844387,
+        0.49999999999999994,
+        0.0
+      ],
+      "offset_m": -0.15,
+      "width_m": 0.15
+    },
+    "id": "p6-train-182",
+    "reference": "lissajous",
+    "root_seed": 910182,
+    "second_seed": 1910182,
+    "slice": "id",
+    "split": "train",
+    "target_tau": 0.25
+  },
+  {
+    "action_weight": 0.01,
+    "closed_loop": false,
+    "coefficient_rms": 0.5,
+    "geometry": {
+      "normal": [
+        0.8660254037844387,
+        -0.49999999999999994,
+        0.0
+      ],
+      "offset_m": 0.15,
+      "width_m": 0.15
+    },
+    "id": "p6-train-183",
+    "reference": "lissajous",
+    "root_seed": 910183,
+    "second_seed": 1910183,
+    "slice": "id",
+    "split": "train",
+    "target_tau": 0.25
+  },
+  {
+    "action_weight": 0.01,
+    "closed_loop": false,
+    "coefficient_rms": 0.5,
+    "geometry": {
+      "normal": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "offset_m": 0.15,
+      "width_m": 0.15
+    },
+    "id": "p6-train-184",
+    "reference": "lissajous",
+    "root_seed": 910184,
+    "second_seed": 1910184,
+    "slice": "id",
+    "split": "train",
+    "target_tau": 0.25
+  },
+  {
+    "action_weight": 0.01,
+    "closed_loop": false,
+    "coefficient_rms": 0.5,
+    "geometry": {
+      "normal": [
+        0.8660254037844387,
+        0.49999999999999994,
+        0.0
+      ],
+      "offset_m": 0.15,
+      "width_m": 0.15
+    },
+    "id": "p6-train-185",
+    "reference": "lissajous",
+    "root_seed": 910185,
+    "second_seed": 1910185,
+    "slice": "id",
+    "split": "train",
+    "target_tau": 0.25
+  },
+  {
+    "action_weight": 0.01,
+    "closed_loop": false,
+    "coefficient_rms": 0.5,
+    "geometry": {
+      "normal": [
+        0.8660254037844387,
+        -0.49999999999999994,
+        0.0
+      ],
+      "offset_m": -0.15,
+      "width_m": 0.15
+    },
+    "id": "p6-train-186",
+    "reference": "lissajous",
+    "root_seed": 910186,
+    "second_seed": 1910186,
+    "slice": "id",
+    "split": "train",
+    "target_tau": 0.5
+  },
+  {
+    "action_weight": 0.01,
+    "closed_loop": false,
+    "coefficient_rms": 0.5,
+    "geometry": {
+      "normal": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "offset_m": -0.15,
+      "width_m": 0.15
+    },
+    "id": "p6-train-187",
+    "reference": "lissajous",
+    "root_seed": 910187,
+    "second_seed": 1910187,
+    "slice": "id",
+    "split": "train",
+    "target_tau": 0.5
+  },
+  {
+    "action_weight": 0.01,
+    "closed_loop": false,
+    "coefficient_rms": 0.5,
+    "geometry": {
+      "normal": [
+        0.8660254037844387,
+        0.49999999999999994,
+        0.0
+      ],
+      "offset_m": -0.15,
+      "width_m": 0.15
+    },
+    "id": "p6-train-188",
+    "reference": "lissajous",
+    "root_seed": 910188,
+    "second_seed": 1910188,
+    "slice": "id",
+    "split": "train",
+    "target_tau": 0.5
+  },
+  {
+    "action_weight": 0.01,
+    "closed_loop": false,
+    "coefficient_rms": 0.5,
+    "geometry": {
+      "normal": [
+        0.8660254037844387,
+        -0.49999999999999994,
+        0.0
+      ],
+      "offset_m": 0.15,
+      "width_m": 0.15
+    },
+    "id": "p6-train-189",
+    "reference": "lissajous",
+    "root_seed": 910189,
+    "second_seed": 1910189,
+    "slice": "id",
+    "split": "train",
+    "target_tau": 0.5
+  },
+  {
+    "action_weight": 0.01,
+    "closed_loop": false,
+    "coefficient_rms": 0.5,
+    "geometry": {
+      "normal": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "offset_m": 0.15,
+      "width_m": 0.15
+    },
+    "id": "p6-train-190",
+    "reference": "lissajous",
+    "root_seed": 910190,
+    "second_seed": 1910190,
+    "slice": "id",
+    "split": "train",
+    "target_tau": 0.5
+  },
+  {
+    "action_weight": 0.01,
+    "closed_loop": false,
+    "coefficient_rms": 0.5,
+    "geometry": {
+      "normal": [
+        0.8660254037844387,
+        0.49999999999999994,
+        0.0
+      ],
+      "offset_m": 0.15,
+      "width_m": 0.15
+    },
+    "id": "p6-train-191",
+    "reference": "lissajous",
+    "root_seed": 910191,
+    "second_seed": 1910191,
+    "slice": "id",
+    "split": "train",
+    "target_tau": 0.5
+  },
+  {
+    "action_weight": 0.01,
+    "closed_loop": false,
+    "coefficient_rms": 0.5,
+    "geometry": {
+      "normal": [
+        0.8660254037844387,
+        -0.49999999999999994,
+        0.0
+      ],
+      "offset_m": -0.15,
+      "width_m": 0.15
+    },
+    "id": "p6-train-192",
+    "reference": "lissajous",
+    "root_seed": 910192,
+    "second_seed": 1910192,
+    "slice": "id",
+    "split": "train",
+    "target_tau": 0.25
+  },
+  {
+    "action_weight": 0.01,
+    "closed_loop": false,
+    "coefficient_rms": 0.5,
+    "geometry": {
+      "normal": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "offset_m": -0.15,
+      "width_m": 0.15
+    },
+    "id": "p6-train-193",
+    "reference": "lissajous",
+    "root_seed": 910193,
+    "second_seed": 1910193,
+    "slice": "id",
+    "split": "train",
+    "target_tau": 0.25
+  },
+  {
+    "action_weight": 0.01,
+    "closed_loop": false,
+    "coefficient_rms": 0.5,
+    "geometry": {
+      "normal": [
+        0.8660254037844387,
+        0.49999999999999994,
+        0.0
+      ],
+      "offset_m": -0.15,
+      "width_m": 0.15
+    },
+    "id": "p6-train-194",
+    "reference": "lissajous",
+    "root_seed": 910194,
+    "second_seed": 1910194,
+    "slice": "id",
+    "split": "train",
+    "target_tau": 0.25
+  },
+  {
+    "action_weight": 0.01,
+    "closed_loop": false,
+    "coefficient_rms": 0.5,
+    "geometry": {
+      "normal": [
+        0.8660254037844387,
+        -0.49999999999999994,
+        0.0
+      ],
+      "offset_m": 0.15,
+      "width_m": 0.15
+    },
+    "id": "p6-train-195",
+    "reference": "lissajous",
+    "root_seed": 910195,
+    "second_seed": 1910195,
+    "slice": "id",
+    "split": "train",
+    "target_tau": 0.25
+  },
+  {
+    "action_weight": 0.01,
+    "closed_loop": false,
+    "coefficient_rms": 0.5,
+    "geometry": {
+      "normal": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "offset_m": 0.15,
+      "width_m": 0.15
+    },
+    "id": "p6-train-196",
+    "reference": "lissajous",
+    "root_seed": 910196,
+    "second_seed": 1910196,
+    "slice": "id",
+    "split": "train",
+    "target_tau": 0.25
+  },
+  {
+    "action_weight": 0.01,
+    "closed_loop": false,
+    "coefficient_rms": 0.5,
+    "geometry": {
+      "normal": [
+        0.8660254037844387,
+        0.49999999999999994,
+        0.0
+      ],
+      "offset_m": 0.15,
+      "width_m": 0.15
+    },
+    "id": "p6-train-197",
+    "reference": "lissajous",
+    "root_seed": 910197,
+    "second_seed": 1910197,
+    "slice": "id",
+    "split": "train",
+    "target_tau": 0.25
+  },
+  {
+    "action_weight": 0.01,
+    "closed_loop": false,
+    "coefficient_rms": 0.5,
+    "geometry": {
+      "normal": [
+        0.8660254037844387,
+        -0.49999999999999994,
+        0.0
+      ],
+      "offset_m": -0.15,
+      "width_m": 0.15
+    },
+    "id": "p6-train-198",
+    "reference": "lissajous",
+    "root_seed": 910198,
+    "second_seed": 1910198,
+    "slice": "id",
+    "split": "train",
+    "target_tau": 0.5
+  },
+  {
+    "action_weight": 0.01,
+    "closed_loop": false,
+    "coefficient_rms": 0.5,
+    "geometry": {
+      "normal": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "offset_m": -0.15,
+      "width_m": 0.15
+    },
+    "id": "p6-train-199",
+    "reference": "lissajous",
+    "root_seed": 910199,
+    "second_seed": 1910199,
+    "slice": "id",
+    "split": "train",
+    "target_tau": 0.5
+  },
+  {
+    "action_weight": 0.01,
+    "closed_loop": false,
+    "coefficient_rms": 0.5,
+    "geometry": {
+      "normal": [
+        0.8660254037844387,
+        0.49999999999999994,
+        0.0
+      ],
+      "offset_m": -0.15,
+      "width_m": 0.15
+    },
+    "id": "p6-train-200",
+    "reference": "lissajous",
+    "root_seed": 910200,
+    "second_seed": 1910200,
+    "slice": "id",
+    "split": "train",
+    "target_tau": 0.5
+  },
+  {
+    "action_weight": 0.01,
+    "closed_loop": false,
+    "coefficient_rms": 0.5,
+    "geometry": {
+      "normal": [
+        0.8660254037844387,
+        -0.49999999999999994,
+        0.0
+      ],
+      "offset_m": 0.15,
+      "width_m": 0.15
+    },
+    "id": "p6-train-201",
+    "reference": "lissajous",
+    "root_seed": 910201,
+    "second_seed": 1910201,
+    "slice": "id",
+    "split": "train",
+    "target_tau": 0.5
+  },
+  {
+    "action_weight": 0.01,
+    "closed_loop": false,
+    "coefficient_rms": 0.5,
+    "geometry": {
+      "normal": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "offset_m": 0.15,
+      "width_m": 0.15
+    },
+    "id": "p6-train-202",
+    "reference": "lissajous",
+    "root_seed": 910202,
+    "second_seed": 1910202,
+    "slice": "id",
+    "split": "train",
+    "target_tau": 0.5
+  },
+  {
+    "action_weight": 0.01,
+    "closed_loop": false,
+    "coefficient_rms": 0.5,
+    "geometry": {
+      "normal": [
+        0.8660254037844387,
+        0.49999999999999994,
+        0.0
+      ],
+      "offset_m": 0.15,
+      "width_m": 0.15
+    },
+    "id": "p6-train-203",
+    "reference": "lissajous",
+    "root_seed": 910203,
+    "second_seed": 1910203,
+    "slice": "id",
+    "split": "train",
+    "target_tau": 0.5
+  },
+  {
+    "action_weight": 0.01,
+    "closed_loop": false,
+    "coefficient_rms": 0.5,
+    "geometry": {
+      "normal": [
+        0.8660254037844387,
+        -0.49999999999999994,
+        0.0
+      ],
+      "offset_m": -0.15,
+      "width_m": 0.15
+    },
+    "id": "p6-train-204",
+    "reference": "lissajous",
+    "root_seed": 910204,
+    "second_seed": 1910204,
+    "slice": "id",
+    "split": "train",
+    "target_tau": 0.25
+  },
+  {
+    "action_weight": 0.01,
+    "closed_loop": false,
+    "coefficient_rms": 0.5,
+    "geometry": {
+      "normal": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "offset_m": -0.15,
+      "width_m": 0.15
+    },
+    "id": "p6-train-205",
+    "reference": "lissajous",
+    "root_seed": 910205,
+    "second_seed": 1910205,
+    "slice": "id",
+    "split": "train",
+    "target_tau": 0.25
+  },
+  {
+    "action_weight": 0.01,
+    "closed_loop": false,
+    "coefficient_rms": 0.5,
+    "geometry": {
+      "normal": [
+        0.8660254037844387,
+        0.49999999999999994,
+        0.0
+      ],
+      "offset_m": -0.15,
+      "width_m": 0.15
+    },
+    "id": "p6-train-206",
+    "reference": "lissajous",
+    "root_seed": 910206,
+    "second_seed": 1910206,
+    "slice": "id",
+    "split": "train",
+    "target_tau": 0.25
+  },
+  {
+    "action_weight": 0.01,
+    "closed_loop": false,
+    "coefficient_rms": 0.5,
+    "geometry": {
+      "normal": [
+        0.8660254037844387,
+        -0.49999999999999994,
+        0.0
+      ],
+      "offset_m": 0.15,
+      "width_m": 0.15
+    },
+    "id": "p6-train-207",
+    "reference": "lissajous",
+    "root_seed": 910207,
+    "second_seed": 1910207,
+    "slice": "id",
+    "split": "train",
+    "target_tau": 0.25
+  },
+  {
+    "action_weight": 0.01,
+    "closed_loop": false,
+    "coefficient_rms": 0.5,
+    "geometry": {
+      "normal": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "offset_m": 0.15,
+      "width_m": 0.15
+    },
+    "id": "p6-train-208",
+    "reference": "lissajous",
+    "root_seed": 910208,
+    "second_seed": 1910208,
+    "slice": "id",
+    "split": "train",
+    "target_tau": 0.25
+  },
+  {
+    "action_weight": 0.01,
+    "closed_loop": false,
+    "coefficient_rms": 0.5,
+    "geometry": {
+      "normal": [
+        0.8660254037844387,
+        0.49999999999999994,
+        0.0
+      ],
+      "offset_m": 0.15,
+      "width_m": 0.15
+    },
+    "id": "p6-train-209",
+    "reference": "lissajous",
+    "root_seed": 910209,
+    "second_seed": 1910209,
+    "slice": "id",
+    "split": "train",
+    "target_tau": 0.25
+  },
+  {
+    "action_weight": 0.01,
+    "closed_loop": false,
+    "coefficient_rms": 0.5,
+    "geometry": {
+      "normal": [
+        0.8660254037844387,
+        -0.49999999999999994,
+        0.0
+      ],
+      "offset_m": -0.15,
+      "width_m": 0.15
+    },
+    "id": "p6-train-210",
+    "reference": "lissajous",
+    "root_seed": 910210,
+    "second_seed": 1910210,
+    "slice": "id",
+    "split": "train",
+    "target_tau": 0.5
+  },
+  {
+    "action_weight": 0.01,
+    "closed_loop": false,
+    "coefficient_rms": 0.5,
+    "geometry": {
+      "normal": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "offset_m": -0.15,
+      "width_m": 0.15
+    },
+    "id": "p6-train-211",
+    "reference": "lissajous",
+    "root_seed": 910211,
+    "second_seed": 1910211,
+    "slice": "id",
+    "split": "train",
+    "target_tau": 0.5
+  },
+  {
+    "action_weight": 0.01,
+    "closed_loop": false,
+    "coefficient_rms": 0.5,
+    "geometry": {
+      "normal": [
+        0.8660254037844387,
+        0.49999999999999994,
+        0.0
+      ],
+      "offset_m": -0.15,
+      "width_m": 0.15
+    },
+    "id": "p6-train-212",
+    "reference": "lissajous",
+    "root_seed": 910212,
+    "second_seed": 1910212,
+    "slice": "id",
+    "split": "train",
+    "target_tau": 0.5
+  },
+  {
+    "action_weight": 0.01,
+    "closed_loop": false,
+    "coefficient_rms": 0.5,
+    "geometry": {
+      "normal": [
+        0.8660254037844387,
+        -0.49999999999999994,
+        0.0
+      ],
+      "offset_m": 0.15,
+      "width_m": 0.15
+    },
+    "id": "p6-train-213",
+    "reference": "lissajous",
+    "root_seed": 910213,
+    "second_seed": 1910213,
+    "slice": "id",
+    "split": "train",
+    "target_tau": 0.5
+  },
+  {
+    "action_weight": 0.01,
+    "closed_loop": false,
+    "coefficient_rms": 0.5,
+    "geometry": {
+      "normal": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "offset_m": 0.15,
+      "width_m": 0.15
+    },
+    "id": "p6-train-214",
+    "reference": "lissajous",
+    "root_seed": 910214,
+    "second_seed": 1910214,
+    "slice": "id",
+    "split": "train",
+    "target_tau": 0.5
+  },
+  {
+    "action_weight": 0.01,
+    "closed_loop": false,
+    "coefficient_rms": 0.5,
+    "geometry": {
+      "normal": [
+        0.8660254037844387,
+        0.49999999999999994,
+        0.0
+      ],
+      "offset_m": 0.15,
+      "width_m": 0.15
+    },
+    "id": "p6-train-215",
+    "reference": "lissajous",
+    "root_seed": 910215,
+    "second_seed": 1910215,
+    "slice": "id",
+    "split": "train",
+    "target_tau": 0.5
+  },
+  {
+    "action_weight": 0.01,
+    "closed_loop": false,
+    "coefficient_rms": 0.5,
+    "geometry": {
+      "normal": [
+        0.8660254037844387,
+        -0.49999999999999994,
+        0.0
+      ],
+      "offset_m": -0.15,
+      "width_m": 0.15
+    },
+    "id": "p6-train-216",
+    "reference": "lissajous",
+    "root_seed": 910216,
+    "second_seed": 1910216,
+    "slice": "id",
+    "split": "train",
+    "target_tau": 0.25
+  },
+  {
+    "action_weight": 0.01,
+    "closed_loop": false,
+    "coefficient_rms": 0.5,
+    "geometry": {
+      "normal": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "offset_m": -0.15,
+      "width_m": 0.15
+    },
+    "id": "p6-train-217",
+    "reference": "lissajous",
+    "root_seed": 910217,
+    "second_seed": 1910217,
+    "slice": "id",
+    "split": "train",
+    "target_tau": 0.25
+  },
+  {
+    "action_weight": 0.01,
+    "closed_loop": false,
+    "coefficient_rms": 0.5,
+    "geometry": {
+      "normal": [
+        0.8660254037844387,
+        0.49999999999999994,
+        0.0
+      ],
+      "offset_m": -0.15,
+      "width_m": 0.15
+    },
+    "id": "p6-train-218",
+    "reference": "lissajous",
+    "root_seed": 910218,
+    "second_seed": 1910218,
+    "slice": "id",
+    "split": "train",
+    "target_tau": 0.25
+  },
+  {
+    "action_weight": 0.01,
+    "closed_loop": false,
+    "coefficient_rms": 0.5,
+    "geometry": {
+      "normal": [
+        0.8660254037844387,
+        -0.49999999999999994,
+        0.0
+      ],
+      "offset_m": 0.15,
+      "width_m": 0.15
+    },
+    "id": "p6-train-219",
+    "reference": "lissajous",
+    "root_seed": 910219,
+    "second_seed": 1910219,
+    "slice": "id",
+    "split": "train",
+    "target_tau": 0.25
+  },
+  {
+    "action_weight": 0.01,
+    "closed_loop": false,
+    "coefficient_rms": 0.5,
+    "geometry": {
+      "normal": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "offset_m": 0.15,
+      "width_m": 0.15
+    },
+    "id": "p6-train-220",
+    "reference": "lissajous",
+    "root_seed": 910220,
+    "second_seed": 1910220,
+    "slice": "id",
+    "split": "train",
+    "target_tau": 0.25
+  },
+  {
+    "action_weight": 0.01,
+    "closed_loop": false,
+    "coefficient_rms": 0.5,
+    "geometry": {
+      "normal": [
+        0.8660254037844387,
+        0.49999999999999994,
+        0.0
+      ],
+      "offset_m": 0.15,
+      "width_m": 0.15
+    },
+    "id": "p6-train-221",
+    "reference": "lissajous",
+    "root_seed": 910221,
+    "second_seed": 1910221,
+    "slice": "id",
+    "split": "train",
+    "target_tau": 0.25
+  },
+  {
+    "action_weight": 0.01,
+    "closed_loop": false,
+    "coefficient_rms": 0.5,
+    "geometry": {
+      "normal": [
+        0.8660254037844387,
+        -0.49999999999999994,
+        0.0
+      ],
+      "offset_m": -0.15,
+      "width_m": 0.15
+    },
+    "id": "p6-train-222",
+    "reference": "lissajous",
+    "root_seed": 910222,
+    "second_seed": 1910222,
+    "slice": "id",
+    "split": "train",
+    "target_tau": 0.5
+  },
+  {
+    "action_weight": 0.01,
+    "closed_loop": false,
+    "coefficient_rms": 0.5,
+    "geometry": {
+      "normal": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "offset_m": -0.15,
+      "width_m": 0.15
+    },
+    "id": "p6-train-223",
+    "reference": "lissajous",
+    "root_seed": 910223,
+    "second_seed": 1910223,
+    "slice": "id",
+    "split": "train",
+    "target_tau": 0.5
+  },
+  {
+    "action_weight": 0.01,
+    "closed_loop": false,
+    "coefficient_rms": 0.5,
+    "geometry": {
+      "normal": [
+        0.8660254037844387,
+        0.49999999999999994,
+        0.0
+      ],
+      "offset_m": -0.15,
+      "width_m": 0.15
+    },
+    "id": "p6-train-224",
+    "reference": "lissajous",
+    "root_seed": 910224,
+    "second_seed": 1910224,
+    "slice": "id",
+    "split": "train",
+    "target_tau": 0.5
+  },
+  {
+    "action_weight": 0.01,
+    "closed_loop": false,
+    "coefficient_rms": 0.5,
+    "geometry": {
+      "normal": [
+        0.8660254037844387,
+        -0.49999999999999994,
+        0.0
+      ],
+      "offset_m": 0.15,
+      "width_m": 0.15
+    },
+    "id": "p6-train-225",
+    "reference": "lissajous",
+    "root_seed": 910225,
+    "second_seed": 1910225,
+    "slice": "id",
+    "split": "train",
+    "target_tau": 0.5
+  },
+  {
+    "action_weight": 0.01,
+    "closed_loop": false,
+    "coefficient_rms": 0.5,
+    "geometry": {
+      "normal": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "offset_m": 0.15,
+      "width_m": 0.15
+    },
+    "id": "p6-train-226",
+    "reference": "lissajous",
+    "root_seed": 910226,
+    "second_seed": 1910226,
+    "slice": "id",
+    "split": "train",
+    "target_tau": 0.5
+  },
+  {
+    "action_weight": 0.01,
+    "closed_loop": false,
+    "coefficient_rms": 0.5,
+    "geometry": {
+      "normal": [
+        0.8660254037844387,
+        0.49999999999999994,
+        0.0
+      ],
+      "offset_m": 0.15,
+      "width_m": 0.15
+    },
+    "id": "p6-train-227",
+    "reference": "lissajous",
+    "root_seed": 910227,
+    "second_seed": 1910227,
+    "slice": "id",
+    "split": "train",
+    "target_tau": 0.5
+  },
+  {
+    "action_weight": 0.01,
+    "closed_loop": false,
+    "coefficient_rms": 0.5,
+    "geometry": {
+      "normal": [
+        0.8660254037844387,
+        -0.49999999999999994,
+        0.0
+      ],
+      "offset_m": -0.15,
+      "width_m": 0.15
+    },
+    "id": "p6-train-228",
+    "reference": "lissajous",
+    "root_seed": 910228,
+    "second_seed": 1910228,
+    "slice": "id",
+    "split": "train",
+    "target_tau": 0.25
+  },
+  {
+    "action_weight": 0.01,
+    "closed_loop": false,
+    "coefficient_rms": 0.5,
+    "geometry": {
+      "normal": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "offset_m": -0.15,
+      "width_m": 0.15
+    },
+    "id": "p6-train-229",
+    "reference": "lissajous",
+    "root_seed": 910229,
+    "second_seed": 1910229,
+    "slice": "id",
+    "split": "train",
+    "target_tau": 0.25
+  },
+  {
+    "action_weight": 0.01,
+    "closed_loop": false,
+    "coefficient_rms": 0.5,
+    "geometry": {
+      "normal": [
+        0.8660254037844387,
+        0.49999999999999994,
+        0.0
+      ],
+      "offset_m": -0.15,
+      "width_m": 0.15
+    },
+    "id": "p6-train-230",
+    "reference": "lissajous",
+    "root_seed": 910230,
+    "second_seed": 1910230,
+    "slice": "id",
+    "split": "train",
+    "target_tau": 0.25
+  },
+  {
+    "action_weight": 0.01,
+    "closed_loop": false,
+    "coefficient_rms": 0.5,
+    "geometry": {
+      "normal": [
+        0.8660254037844387,
+        -0.49999999999999994,
+        0.0
+      ],
+      "offset_m": 0.15,
+      "width_m": 0.15
+    },
+    "id": "p6-train-231",
+    "reference": "lissajous",
+    "root_seed": 910231,
+    "second_seed": 1910231,
+    "slice": "id",
+    "split": "train",
+    "target_tau": 0.25
+  },
+  {
+    "action_weight": 0.01,
+    "closed_loop": false,
+    "coefficient_rms": 0.5,
+    "geometry": {
+      "normal": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "offset_m": 0.15,
+      "width_m": 0.15
+    },
+    "id": "p6-train-232",
+    "reference": "lissajous",
+    "root_seed": 910232,
+    "second_seed": 1910232,
+    "slice": "id",
+    "split": "train",
+    "target_tau": 0.25
+  },
+  {
+    "action_weight": 0.01,
+    "closed_loop": false,
+    "coefficient_rms": 0.5,
+    "geometry": {
+      "normal": [
+        0.8660254037844387,
+        0.49999999999999994,
+        0.0
+      ],
+      "offset_m": 0.15,
+      "width_m": 0.15
+    },
+    "id": "p6-train-233",
+    "reference": "lissajous",
+    "root_seed": 910233,
+    "second_seed": 1910233,
+    "slice": "id",
+    "split": "train",
+    "target_tau": 0.25
+  },
+  {
+    "action_weight": 0.01,
+    "closed_loop": false,
+    "coefficient_rms": 0.5,
+    "geometry": {
+      "normal": [
+        0.8660254037844387,
+        -0.49999999999999994,
+        0.0
+      ],
+      "offset_m": -0.15,
+      "width_m": 0.15
+    },
+    "id": "p6-train-234",
+    "reference": "lissajous",
+    "root_seed": 910234,
+    "second_seed": 1910234,
+    "slice": "id",
+    "split": "train",
+    "target_tau": 0.5
+  },
+  {
+    "action_weight": 0.01,
+    "closed_loop": false,
+    "coefficient_rms": 0.5,
+    "geometry": {
+      "normal": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "offset_m": -0.15,
+      "width_m": 0.15
+    },
+    "id": "p6-train-235",
+    "reference": "lissajous",
+    "root_seed": 910235,
+    "second_seed": 1910235,
+    "slice": "id",
+    "split": "train",
+    "target_tau": 0.5
+  },
+  {
+    "action_weight": 0.01,
+    "closed_loop": false,
+    "coefficient_rms": 0.5,
+    "geometry": {
+      "normal": [
+        0.8660254037844387,
+        0.49999999999999994,
+        0.0
+      ],
+      "offset_m": -0.15,
+      "width_m": 0.15
+    },
+    "id": "p6-train-236",
+    "reference": "lissajous",
+    "root_seed": 910236,
+    "second_seed": 1910236,
+    "slice": "id",
+    "split": "train",
+    "target_tau": 0.5
+  },
+  {
+    "action_weight": 0.01,
+    "closed_loop": false,
+    "coefficient_rms": 0.5,
+    "geometry": {
+      "normal": [
+        0.8660254037844387,
+        -0.49999999999999994,
+        0.0
+      ],
+      "offset_m": 0.15,
+      "width_m": 0.15
+    },
+    "id": "p6-train-237",
+    "reference": "lissajous",
+    "root_seed": 910237,
+    "second_seed": 1910237,
+    "slice": "id",
+    "split": "train",
+    "target_tau": 0.5
+  },
+  {
+    "action_weight": 0.01,
+    "closed_loop": false,
+    "coefficient_rms": 0.5,
+    "geometry": {
+      "normal": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "offset_m": 0.15,
+      "width_m": 0.15
+    },
+    "id": "p6-train-238",
+    "reference": "lissajous",
+    "root_seed": 910238,
+    "second_seed": 1910238,
+    "slice": "id",
+    "split": "train",
+    "target_tau": 0.5
+  },
+  {
+    "action_weight": 0.01,
+    "closed_loop": false,
+    "coefficient_rms": 0.5,
+    "geometry": {
+      "normal": [
+        0.8660254037844387,
+        0.49999999999999994,
+        0.0
+      ],
+      "offset_m": 0.15,
+      "width_m": 0.15
+    },
+    "id": "p6-train-239",
+    "reference": "lissajous",
+    "root_seed": 910239,
+    "second_seed": 1910239,
+    "slice": "id",
+    "split": "train",
+    "target_tau": 0.5
+  },
+  {
+    "action_weight": 0.01,
+    "closed_loop": false,
+    "coefficient_rms": 0.5,
+    "geometry": {
+      "normal": [
+        0.8660254037844387,
+        -0.49999999999999994,
+        0.0
+      ],
+      "offset_m": -0.15,
+      "width_m": 0.15
+    },
+    "id": "p6-dev-000",
+    "reference": "lissajous",
+    "root_seed": 920000,
+    "second_seed": 1920000,
+    "slice": "id",
+    "split": "dev",
+    "target_tau": 0.25
+  },
+  {
+    "action_weight": 0.01,
+    "closed_loop": false,
+    "coefficient_rms": 0.5,
+    "geometry": {
+      "normal": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "offset_m": -0.15,
+      "width_m": 0.15
+    },
+    "id": "p6-dev-001",
+    "reference": "lissajous",
+    "root_seed": 920001,
+    "second_seed": 1920001,
+    "slice": "id",
+    "split": "dev",
+    "target_tau": 0.25
+  },
+  {
+    "action_weight": 0.01,
+    "closed_loop": false,
+    "coefficient_rms": 0.5,
+    "geometry": {
+      "normal": [
+        0.8660254037844387,
+        0.49999999999999994,
+        0.0
+      ],
+      "offset_m": -0.15,
+      "width_m": 0.15
+    },
+    "id": "p6-dev-002",
+    "reference": "lissajous",
+    "root_seed": 920002,
+    "second_seed": 1920002,
+    "slice": "id",
+    "split": "dev",
+    "target_tau": 0.25
+  },
+  {
+    "action_weight": 0.01,
+    "closed_loop": false,
+    "coefficient_rms": 0.5,
+    "geometry": {
+      "normal": [
+        0.8660254037844387,
+        -0.49999999999999994,
+        0.0
+      ],
+      "offset_m": 0.15,
+      "width_m": 0.15
+    },
+    "id": "p6-dev-003",
+    "reference": "lissajous",
+    "root_seed": 920003,
+    "second_seed": 1920003,
+    "slice": "id",
+    "split": "dev",
+    "target_tau": 0.25
+  },
+  {
+    "action_weight": 0.01,
+    "closed_loop": false,
+    "coefficient_rms": 0.5,
+    "geometry": {
+      "normal": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "offset_m": 0.15,
+      "width_m": 0.15
+    },
+    "id": "p6-dev-004",
+    "reference": "lissajous",
+    "root_seed": 920004,
+    "second_seed": 1920004,
+    "slice": "id",
+    "split": "dev",
+    "target_tau": 0.25
+  },
+  {
+    "action_weight": 0.01,
+    "closed_loop": false,
+    "coefficient_rms": 0.5,
+    "geometry": {
+      "normal": [
+        0.8660254037844387,
+        0.49999999999999994,
+        0.0
+      ],
+      "offset_m": 0.15,
+      "width_m": 0.15
+    },
+    "id": "p6-dev-005",
+    "reference": "lissajous",
+    "root_seed": 920005,
+    "second_seed": 1920005,
+    "slice": "id",
+    "split": "dev",
+    "target_tau": 0.25
+  },
+  {
+    "action_weight": 0.01,
+    "closed_loop": false,
+    "coefficient_rms": 0.5,
+    "geometry": {
+      "normal": [
+        0.8660254037844387,
+        -0.49999999999999994,
+        0.0
+      ],
+      "offset_m": -0.15,
+      "width_m": 0.15
+    },
+    "id": "p6-dev-006",
+    "reference": "lissajous",
+    "root_seed": 920006,
+    "second_seed": 1920006,
+    "slice": "id",
+    "split": "dev",
+    "target_tau": 0.5
+  },
+  {
+    "action_weight": 0.01,
+    "closed_loop": false,
+    "coefficient_rms": 0.5,
+    "geometry": {
+      "normal": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "offset_m": -0.15,
+      "width_m": 0.15
+    },
+    "id": "p6-dev-007",
+    "reference": "lissajous",
+    "root_seed": 920007,
+    "second_seed": 1920007,
+    "slice": "id",
+    "split": "dev",
+    "target_tau": 0.5
+  },
+  {
+    "action_weight": 0.01,
+    "closed_loop": false,
+    "coefficient_rms": 0.5,
+    "geometry": {
+      "normal": [
+        0.8660254037844387,
+        0.49999999999999994,
+        0.0
+      ],
+      "offset_m": -0.15,
+      "width_m": 0.15
+    },
+    "id": "p6-dev-008",
+    "reference": "lissajous",
+    "root_seed": 920008,
+    "second_seed": 1920008,
+    "slice": "id",
+    "split": "dev",
+    "target_tau": 0.5
+  },
+  {
+    "action_weight": 0.01,
+    "closed_loop": false,
+    "coefficient_rms": 0.5,
+    "geometry": {
+      "normal": [
+        0.8660254037844387,
+        -0.49999999999999994,
+        0.0
+      ],
+      "offset_m": 0.15,
+      "width_m": 0.15
+    },
+    "id": "p6-dev-009",
+    "reference": "lissajous",
+    "root_seed": 920009,
+    "second_seed": 1920009,
+    "slice": "id",
+    "split": "dev",
+    "target_tau": 0.5
+  },
+  {
+    "action_weight": 0.01,
+    "closed_loop": false,
+    "coefficient_rms": 0.5,
+    "geometry": {
+      "normal": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "offset_m": 0.15,
+      "width_m": 0.15
+    },
+    "id": "p6-dev-010",
+    "reference": "lissajous",
+    "root_seed": 920010,
+    "second_seed": 1920010,
+    "slice": "id",
+    "split": "dev",
+    "target_tau": 0.5
+  },
+  {
+    "action_weight": 0.01,
+    "closed_loop": false,
+    "coefficient_rms": 0.5,
+    "geometry": {
+      "normal": [
+        0.8660254037844387,
+        0.49999999999999994,
+        0.0
+      ],
+      "offset_m": 0.15,
+      "width_m": 0.15
+    },
+    "id": "p6-dev-011",
+    "reference": "lissajous",
+    "root_seed": 920011,
+    "second_seed": 1920011,
+    "slice": "id",
+    "split": "dev",
+    "target_tau": 0.5
+  },
+  {
+    "action_weight": 0.01,
+    "closed_loop": false,
+    "coefficient_rms": 0.5,
+    "geometry": {
+      "normal": [
+        0.8660254037844387,
+        -0.49999999999999994,
+        0.0
+      ],
+      "offset_m": -0.15,
+      "width_m": 0.15
+    },
+    "id": "p6-dev-012",
+    "reference": "lissajous",
+    "root_seed": 920012,
+    "second_seed": 1920012,
+    "slice": "id",
+    "split": "dev",
+    "target_tau": 0.25
+  },
+  {
+    "action_weight": 0.01,
+    "closed_loop": false,
+    "coefficient_rms": 0.5,
+    "geometry": {
+      "normal": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "offset_m": -0.15,
+      "width_m": 0.15
+    },
+    "id": "p6-dev-013",
+    "reference": "lissajous",
+    "root_seed": 920013,
+    "second_seed": 1920013,
+    "slice": "id",
+    "split": "dev",
+    "target_tau": 0.25
+  },
+  {
+    "action_weight": 0.01,
+    "closed_loop": false,
+    "coefficient_rms": 0.5,
+    "geometry": {
+      "normal": [
+        0.8660254037844387,
+        0.49999999999999994,
+        0.0
+      ],
+      "offset_m": -0.15,
+      "width_m": 0.15
+    },
+    "id": "p6-dev-014",
+    "reference": "lissajous",
+    "root_seed": 920014,
+    "second_seed": 1920014,
+    "slice": "id",
+    "split": "dev",
+    "target_tau": 0.25
+  },
+  {
+    "action_weight": 0.01,
+    "closed_loop": false,
+    "coefficient_rms": 0.5,
+    "geometry": {
+      "normal": [
+        0.8660254037844387,
+        -0.49999999999999994,
+        0.0
+      ],
+      "offset_m": 0.15,
+      "width_m": 0.15
+    },
+    "id": "p6-dev-015",
+    "reference": "lissajous",
+    "root_seed": 920015,
+    "second_seed": 1920015,
+    "slice": "id",
+    "split": "dev",
+    "target_tau": 0.25
+  },
+  {
+    "action_weight": 0.01,
+    "closed_loop": false,
+    "coefficient_rms": 0.5,
+    "geometry": {
+      "normal": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "offset_m": 0.15,
+      "width_m": 0.15
+    },
+    "id": "p6-dev-016",
+    "reference": "lissajous",
+    "root_seed": 920016,
+    "second_seed": 1920016,
+    "slice": "id",
+    "split": "dev",
+    "target_tau": 0.25
+  },
+  {
+    "action_weight": 0.01,
+    "closed_loop": false,
+    "coefficient_rms": 0.5,
+    "geometry": {
+      "normal": [
+        0.8660254037844387,
+        0.49999999999999994,
+        0.0
+      ],
+      "offset_m": 0.15,
+      "width_m": 0.15
+    },
+    "id": "p6-dev-017",
+    "reference": "lissajous",
+    "root_seed": 920017,
+    "second_seed": 1920017,
+    "slice": "id",
+    "split": "dev",
+    "target_tau": 0.25
+  },
+  {
+    "action_weight": 0.01,
+    "closed_loop": false,
+    "coefficient_rms": 0.5,
+    "geometry": {
+      "normal": [
+        0.8660254037844387,
+        -0.49999999999999994,
+        0.0
+      ],
+      "offset_m": -0.15,
+      "width_m": 0.15
+    },
+    "id": "p6-dev-018",
+    "reference": "lissajous",
+    "root_seed": 920018,
+    "second_seed": 1920018,
+    "slice": "id",
+    "split": "dev",
+    "target_tau": 0.5
+  },
+  {
+    "action_weight": 0.01,
+    "closed_loop": false,
+    "coefficient_rms": 0.5,
+    "geometry": {
+      "normal": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "offset_m": -0.15,
+      "width_m": 0.15
+    },
+    "id": "p6-dev-019",
+    "reference": "lissajous",
+    "root_seed": 920019,
+    "second_seed": 1920019,
+    "slice": "id",
+    "split": "dev",
+    "target_tau": 0.5
+  },
+  {
+    "action_weight": 0.01,
+    "closed_loop": false,
+    "coefficient_rms": 0.5,
+    "geometry": {
+      "normal": [
+        0.8660254037844387,
+        0.49999999999999994,
+        0.0
+      ],
+      "offset_m": -0.15,
+      "width_m": 0.15
+    },
+    "id": "p6-dev-020",
+    "reference": "lissajous",
+    "root_seed": 920020,
+    "second_seed": 1920020,
+    "slice": "id",
+    "split": "dev",
+    "target_tau": 0.5
+  },
+  {
+    "action_weight": 0.01,
+    "closed_loop": false,
+    "coefficient_rms": 0.5,
+    "geometry": {
+      "normal": [
+        0.8660254037844387,
+        -0.49999999999999994,
+        0.0
+      ],
+      "offset_m": 0.15,
+      "width_m": 0.15
+    },
+    "id": "p6-dev-021",
+    "reference": "lissajous",
+    "root_seed": 920021,
+    "second_seed": 1920021,
+    "slice": "id",
+    "split": "dev",
+    "target_tau": 0.5
+  },
+  {
+    "action_weight": 0.01,
+    "closed_loop": false,
+    "coefficient_rms": 0.5,
+    "geometry": {
+      "normal": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "offset_m": 0.15,
+      "width_m": 0.15
+    },
+    "id": "p6-dev-022",
+    "reference": "lissajous",
+    "root_seed": 920022,
+    "second_seed": 1920022,
+    "slice": "id",
+    "split": "dev",
+    "target_tau": 0.5
+  },
+  {
+    "action_weight": 0.01,
+    "closed_loop": false,
+    "coefficient_rms": 0.5,
+    "geometry": {
+      "normal": [
+        0.8660254037844387,
+        0.49999999999999994,
+        0.0
+      ],
+      "offset_m": 0.15,
+      "width_m": 0.15
+    },
+    "id": "p6-dev-023",
+    "reference": "lissajous",
+    "root_seed": 920023,
+    "second_seed": 1920023,
+    "slice": "id",
+    "split": "dev",
+    "target_tau": 0.5
+  },
+  {
+    "action_weight": 0.01,
+    "closed_loop": false,
+    "coefficient_rms": 0.5,
+    "geometry": {
+      "normal": [
+        0.8660254037844387,
+        -0.49999999999999994,
+        0.0
+      ],
+      "offset_m": -0.15,
+      "width_m": 0.15
+    },
+    "id": "p6-dev-024",
+    "reference": "lissajous",
+    "root_seed": 920024,
+    "second_seed": 1920024,
+    "slice": "id",
+    "split": "dev",
+    "target_tau": 0.25
+  },
+  {
+    "action_weight": 0.01,
+    "closed_loop": false,
+    "coefficient_rms": 0.5,
+    "geometry": {
+      "normal": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "offset_m": -0.15,
+      "width_m": 0.15
+    },
+    "id": "p6-dev-025",
+    "reference": "lissajous",
+    "root_seed": 920025,
+    "second_seed": 1920025,
+    "slice": "id",
+    "split": "dev",
+    "target_tau": 0.25
+  },
+  {
+    "action_weight": 0.01,
+    "closed_loop": false,
+    "coefficient_rms": 0.5,
+    "geometry": {
+      "normal": [
+        0.8660254037844387,
+        0.49999999999999994,
+        0.0
+      ],
+      "offset_m": -0.15,
+      "width_m": 0.15
+    },
+    "id": "p6-dev-026",
+    "reference": "lissajous",
+    "root_seed": 920026,
+    "second_seed": 1920026,
+    "slice": "id",
+    "split": "dev",
+    "target_tau": 0.25
+  },
+  {
+    "action_weight": 0.01,
+    "closed_loop": false,
+    "coefficient_rms": 0.5,
+    "geometry": {
+      "normal": [
+        0.8660254037844387,
+        -0.49999999999999994,
+        0.0
+      ],
+      "offset_m": 0.15,
+      "width_m": 0.15
+    },
+    "id": "p6-dev-027",
+    "reference": "lissajous",
+    "root_seed": 920027,
+    "second_seed": 1920027,
+    "slice": "id",
+    "split": "dev",
+    "target_tau": 0.25
+  },
+  {
+    "action_weight": 0.01,
+    "closed_loop": false,
+    "coefficient_rms": 0.5,
+    "geometry": {
+      "normal": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "offset_m": 0.15,
+      "width_m": 0.15
+    },
+    "id": "p6-dev-028",
+    "reference": "lissajous",
+    "root_seed": 920028,
+    "second_seed": 1920028,
+    "slice": "id",
+    "split": "dev",
+    "target_tau": 0.25
+  },
+  {
+    "action_weight": 0.01,
+    "closed_loop": false,
+    "coefficient_rms": 0.5,
+    "geometry": {
+      "normal": [
+        0.8660254037844387,
+        0.49999999999999994,
+        0.0
+      ],
+      "offset_m": 0.15,
+      "width_m": 0.15
+    },
+    "id": "p6-dev-029",
+    "reference": "lissajous",
+    "root_seed": 920029,
+    "second_seed": 1920029,
+    "slice": "id",
+    "split": "dev",
+    "target_tau": 0.25
+  },
+  {
+    "action_weight": 0.01,
+    "closed_loop": false,
+    "coefficient_rms": 0.5,
+    "geometry": {
+      "normal": [
+        0.8660254037844387,
+        -0.49999999999999994,
+        0.0
+      ],
+      "offset_m": -0.15,
+      "width_m": 0.15
+    },
+    "id": "p6-dev-030",
+    "reference": "lissajous",
+    "root_seed": 920030,
+    "second_seed": 1920030,
+    "slice": "id",
+    "split": "dev",
+    "target_tau": 0.5
+  },
+  {
+    "action_weight": 0.01,
+    "closed_loop": false,
+    "coefficient_rms": 0.5,
+    "geometry": {
+      "normal": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "offset_m": -0.15,
+      "width_m": 0.15
+    },
+    "id": "p6-dev-031",
+    "reference": "lissajous",
+    "root_seed": 920031,
+    "second_seed": 1920031,
+    "slice": "id",
+    "split": "dev",
+    "target_tau": 0.5
+  },
+  {
+    "action_weight": 0.01,
+    "closed_loop": false,
+    "coefficient_rms": 0.5,
+    "geometry": {
+      "normal": [
+        0.8660254037844387,
+        0.49999999999999994,
+        0.0
+      ],
+      "offset_m": -0.15,
+      "width_m": 0.15
+    },
+    "id": "p6-dev-032",
+    "reference": "lissajous",
+    "root_seed": 920032,
+    "second_seed": 1920032,
+    "slice": "id",
+    "split": "dev",
+    "target_tau": 0.5
+  },
+  {
+    "action_weight": 0.01,
+    "closed_loop": false,
+    "coefficient_rms": 0.5,
+    "geometry": {
+      "normal": [
+        0.8660254037844387,
+        -0.49999999999999994,
+        0.0
+      ],
+      "offset_m": 0.15,
+      "width_m": 0.15
+    },
+    "id": "p6-dev-033",
+    "reference": "lissajous",
+    "root_seed": 920033,
+    "second_seed": 1920033,
+    "slice": "id",
+    "split": "dev",
+    "target_tau": 0.5
+  },
+  {
+    "action_weight": 0.01,
+    "closed_loop": false,
+    "coefficient_rms": 0.5,
+    "geometry": {
+      "normal": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "offset_m": 0.15,
+      "width_m": 0.15
+    },
+    "id": "p6-dev-034",
+    "reference": "lissajous",
+    "root_seed": 920034,
+    "second_seed": 1920034,
+    "slice": "id",
+    "split": "dev",
+    "target_tau": 0.5
+  },
+  {
+    "action_weight": 0.01,
+    "closed_loop": false,
+    "coefficient_rms": 0.5,
+    "geometry": {
+      "normal": [
+        0.8660254037844387,
+        0.49999999999999994,
+        0.0
+      ],
+      "offset_m": 0.15,
+      "width_m": 0.15
+    },
+    "id": "p6-dev-035",
+    "reference": "lissajous",
+    "root_seed": 920035,
+    "second_seed": 1920035,
+    "slice": "id",
+    "split": "dev",
+    "target_tau": 0.5
+  },
+  {
+    "action_weight": 0.01,
+    "closed_loop": false,
+    "coefficient_rms": 0.5,
+    "geometry": {
+      "normal": [
+        0.8660254037844387,
+        -0.49999999999999994,
+        0.0
+      ],
+      "offset_m": -0.15,
+      "width_m": 0.15
+    },
+    "id": "p6-dev-036",
+    "reference": "lissajous",
+    "root_seed": 920036,
+    "second_seed": 1920036,
+    "slice": "id",
+    "split": "dev",
+    "target_tau": 0.25
+  },
+  {
+    "action_weight": 0.01,
+    "closed_loop": false,
+    "coefficient_rms": 0.5,
+    "geometry": {
+      "normal": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "offset_m": -0.15,
+      "width_m": 0.15
+    },
+    "id": "p6-dev-037",
+    "reference": "lissajous",
+    "root_seed": 920037,
+    "second_seed": 1920037,
+    "slice": "id",
+    "split": "dev",
+    "target_tau": 0.25
+  },
+  {
+    "action_weight": 0.01,
+    "closed_loop": false,
+    "coefficient_rms": 0.5,
+    "geometry": {
+      "normal": [
+        0.8660254037844387,
+        0.49999999999999994,
+        0.0
+      ],
+      "offset_m": -0.15,
+      "width_m": 0.15
+    },
+    "id": "p6-dev-038",
+    "reference": "lissajous",
+    "root_seed": 920038,
+    "second_seed": 1920038,
+    "slice": "id",
+    "split": "dev",
+    "target_tau": 0.25
+  },
+  {
+    "action_weight": 0.01,
+    "closed_loop": false,
+    "coefficient_rms": 0.5,
+    "geometry": {
+      "normal": [
+        0.8660254037844387,
+        -0.49999999999999994,
+        0.0
+      ],
+      "offset_m": 0.15,
+      "width_m": 0.15
+    },
+    "id": "p6-dev-039",
+    "reference": "lissajous",
+    "root_seed": 920039,
+    "second_seed": 1920039,
+    "slice": "id",
+    "split": "dev",
+    "target_tau": 0.25
+  },
+  {
+    "action_weight": 0.01,
+    "closed_loop": false,
+    "coefficient_rms": 0.5,
+    "geometry": {
+      "normal": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "offset_m": 0.15,
+      "width_m": 0.15
+    },
+    "id": "p6-dev-040",
+    "reference": "lissajous",
+    "root_seed": 920040,
+    "second_seed": 1920040,
+    "slice": "id",
+    "split": "dev",
+    "target_tau": 0.25
+  },
+  {
+    "action_weight": 0.01,
+    "closed_loop": false,
+    "coefficient_rms": 0.5,
+    "geometry": {
+      "normal": [
+        0.8660254037844387,
+        0.49999999999999994,
+        0.0
+      ],
+      "offset_m": 0.15,
+      "width_m": 0.15
+    },
+    "id": "p6-dev-041",
+    "reference": "lissajous",
+    "root_seed": 920041,
+    "second_seed": 1920041,
+    "slice": "id",
+    "split": "dev",
+    "target_tau": 0.25
+  },
+  {
+    "action_weight": 0.01,
+    "closed_loop": false,
+    "coefficient_rms": 0.5,
+    "geometry": {
+      "normal": [
+        0.8660254037844387,
+        -0.49999999999999994,
+        0.0
+      ],
+      "offset_m": -0.15,
+      "width_m": 0.15
+    },
+    "id": "p6-dev-042",
+    "reference": "lissajous",
+    "root_seed": 920042,
+    "second_seed": 1920042,
+    "slice": "id",
+    "split": "dev",
+    "target_tau": 0.5
+  },
+  {
+    "action_weight": 0.01,
+    "closed_loop": false,
+    "coefficient_rms": 0.5,
+    "geometry": {
+      "normal": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "offset_m": -0.15,
+      "width_m": 0.15
+    },
+    "id": "p6-dev-043",
+    "reference": "lissajous",
+    "root_seed": 920043,
+    "second_seed": 1920043,
+    "slice": "id",
+    "split": "dev",
+    "target_tau": 0.5
+  },
+  {
+    "action_weight": 0.01,
+    "closed_loop": false,
+    "coefficient_rms": 0.5,
+    "geometry": {
+      "normal": [
+        0.8660254037844387,
+        0.49999999999999994,
+        0.0
+      ],
+      "offset_m": -0.15,
+      "width_m": 0.15
+    },
+    "id": "p6-dev-044",
+    "reference": "lissajous",
+    "root_seed": 920044,
+    "second_seed": 1920044,
+    "slice": "id",
+    "split": "dev",
+    "target_tau": 0.5
+  },
+  {
+    "action_weight": 0.01,
+    "closed_loop": false,
+    "coefficient_rms": 0.5,
+    "geometry": {
+      "normal": [
+        0.8660254037844387,
+        -0.49999999999999994,
+        0.0
+      ],
+      "offset_m": 0.15,
+      "width_m": 0.15
+    },
+    "id": "p6-dev-045",
+    "reference": "lissajous",
+    "root_seed": 920045,
+    "second_seed": 1920045,
+    "slice": "id",
+    "split": "dev",
+    "target_tau": 0.5
+  },
+  {
+    "action_weight": 0.01,
+    "closed_loop": false,
+    "coefficient_rms": 0.5,
+    "geometry": {
+      "normal": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "offset_m": 0.15,
+      "width_m": 0.15
+    },
+    "id": "p6-dev-046",
+    "reference": "lissajous",
+    "root_seed": 920046,
+    "second_seed": 1920046,
+    "slice": "id",
+    "split": "dev",
+    "target_tau": 0.5
+  },
+  {
+    "action_weight": 0.01,
+    "closed_loop": false,
+    "coefficient_rms": 0.5,
+    "geometry": {
+      "normal": [
+        0.8660254037844387,
+        0.49999999999999994,
+        0.0
+      ],
+      "offset_m": 0.15,
+      "width_m": 0.15
+    },
+    "id": "p6-dev-047",
+    "reference": "lissajous",
+    "root_seed": 920047,
+    "second_seed": 1920047,
+    "slice": "id",
+    "split": "dev",
+    "target_tau": 0.5
+  },
+  {
+    "action_weight": 0.01,
+    "closed_loop": false,
+    "coefficient_rms": 0.5,
+    "geometry": {
+      "normal": [
+        0.8660254037844387,
+        -0.49999999999999994,
+        0.0
+      ],
+      "offset_m": -0.15,
+      "width_m": 0.15
+    },
+    "id": "p6-dev-048",
+    "reference": "lissajous",
+    "root_seed": 920048,
+    "second_seed": 1920048,
+    "slice": "id",
+    "split": "dev",
+    "target_tau": 0.25
+  },
+  {
+    "action_weight": 0.01,
+    "closed_loop": false,
+    "coefficient_rms": 0.5,
+    "geometry": {
+      "normal": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "offset_m": -0.15,
+      "width_m": 0.15
+    },
+    "id": "p6-dev-049",
+    "reference": "lissajous",
+    "root_seed": 920049,
+    "second_seed": 1920049,
+    "slice": "id",
+    "split": "dev",
+    "target_tau": 0.25
+  },
+  {
+    "action_weight": 0.01,
+    "closed_loop": false,
+    "coefficient_rms": 0.5,
+    "geometry": {
+      "normal": [
+        0.8660254037844387,
+        0.49999999999999994,
+        0.0
+      ],
+      "offset_m": -0.15,
+      "width_m": 0.15
+    },
+    "id": "p6-dev-050",
+    "reference": "lissajous",
+    "root_seed": 920050,
+    "second_seed": 1920050,
+    "slice": "id",
+    "split": "dev",
+    "target_tau": 0.25
+  },
+  {
+    "action_weight": 0.01,
+    "closed_loop": false,
+    "coefficient_rms": 0.5,
+    "geometry": {
+      "normal": [
+        0.8660254037844387,
+        -0.49999999999999994,
+        0.0
+      ],
+      "offset_m": 0.15,
+      "width_m": 0.15
+    },
+    "id": "p6-dev-051",
+    "reference": "lissajous",
+    "root_seed": 920051,
+    "second_seed": 1920051,
+    "slice": "id",
+    "split": "dev",
+    "target_tau": 0.25
+  },
+  {
+    "action_weight": 0.01,
+    "closed_loop": false,
+    "coefficient_rms": 0.5,
+    "geometry": {
+      "normal": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "offset_m": 0.15,
+      "width_m": 0.15
+    },
+    "id": "p6-dev-052",
+    "reference": "lissajous",
+    "root_seed": 920052,
+    "second_seed": 1920052,
+    "slice": "id",
+    "split": "dev",
+    "target_tau": 0.25
+  },
+  {
+    "action_weight": 0.01,
+    "closed_loop": false,
+    "coefficient_rms": 0.5,
+    "geometry": {
+      "normal": [
+        0.8660254037844387,
+        0.49999999999999994,
+        0.0
+      ],
+      "offset_m": 0.15,
+      "width_m": 0.15
+    },
+    "id": "p6-dev-053",
+    "reference": "lissajous",
+    "root_seed": 920053,
+    "second_seed": 1920053,
+    "slice": "id",
+    "split": "dev",
+    "target_tau": 0.25
+  },
+  {
+    "action_weight": 0.01,
+    "closed_loop": false,
+    "coefficient_rms": 0.5,
+    "geometry": {
+      "normal": [
+        0.8660254037844387,
+        -0.49999999999999994,
+        0.0
+      ],
+      "offset_m": -0.15,
+      "width_m": 0.15
+    },
+    "id": "p6-dev-054",
+    "reference": "lissajous",
+    "root_seed": 920054,
+    "second_seed": 1920054,
+    "slice": "id",
+    "split": "dev",
+    "target_tau": 0.5
+  },
+  {
+    "action_weight": 0.01,
+    "closed_loop": false,
+    "coefficient_rms": 0.5,
+    "geometry": {
+      "normal": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "offset_m": -0.15,
+      "width_m": 0.15
+    },
+    "id": "p6-dev-055",
+    "reference": "lissajous",
+    "root_seed": 920055,
+    "second_seed": 1920055,
+    "slice": "id",
+    "split": "dev",
+    "target_tau": 0.5
+  },
+  {
+    "action_weight": 0.01,
+    "closed_loop": false,
+    "coefficient_rms": 0.5,
+    "geometry": {
+      "normal": [
+        0.8660254037844387,
+        0.49999999999999994,
+        0.0
+      ],
+      "offset_m": -0.15,
+      "width_m": 0.15
+    },
+    "id": "p6-dev-056",
+    "reference": "lissajous",
+    "root_seed": 920056,
+    "second_seed": 1920056,
+    "slice": "id",
+    "split": "dev",
+    "target_tau": 0.5
+  },
+  {
+    "action_weight": 0.01,
+    "closed_loop": false,
+    "coefficient_rms": 0.5,
+    "geometry": {
+      "normal": [
+        0.8660254037844387,
+        -0.49999999999999994,
+        0.0
+      ],
+      "offset_m": 0.15,
+      "width_m": 0.15
+    },
+    "id": "p6-dev-057",
+    "reference": "lissajous",
+    "root_seed": 920057,
+    "second_seed": 1920057,
+    "slice": "id",
+    "split": "dev",
+    "target_tau": 0.5
+  },
+  {
+    "action_weight": 0.01,
+    "closed_loop": false,
+    "coefficient_rms": 0.5,
+    "geometry": {
+      "normal": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "offset_m": 0.15,
+      "width_m": 0.15
+    },
+    "id": "p6-dev-058",
+    "reference": "lissajous",
+    "root_seed": 920058,
+    "second_seed": 1920058,
+    "slice": "id",
+    "split": "dev",
+    "target_tau": 0.5
+  },
+  {
+    "action_weight": 0.01,
+    "closed_loop": false,
+    "coefficient_rms": 0.5,
+    "geometry": {
+      "normal": [
+        0.8660254037844387,
+        0.49999999999999994,
+        0.0
+      ],
+      "offset_m": 0.15,
+      "width_m": 0.15
+    },
+    "id": "p6-dev-059",
+    "reference": "lissajous",
+    "root_seed": 920059,
+    "second_seed": 1920059,
+    "slice": "id",
+    "split": "dev",
+    "target_tau": 0.5
+  },
+  {
+    "action_weight": 0.01,
+    "closed_loop": true,
+    "coefficient_rms": 0.5,
+    "geometry": {
+      "normal": [
+        0.8660254037844387,
+        -0.49999999999999994,
+        0.0
+      ],
+      "offset_m": 0.15,
+      "width_m": 0.15
+    },
+    "id": "p6-test-000",
+    "reference": "lissajous",
+    "root_seed": 930000,
+    "second_seed": 1930000,
+    "slice": "id",
+    "split": "test",
+    "target_tau": 0.25
+  },
+  {
+    "action_weight": 0.01,
+    "closed_loop": true,
+    "coefficient_rms": 0.5,
+    "geometry": {
+      "normal": [
+        0.8660254037844387,
+        -0.49999999999999994,
+        0.0
+      ],
+      "offset_m": -0.15,
+      "width_m": 0.15
+    },
+    "id": "p6-test-001",
+    "reference": "lissajous",
+    "root_seed": 930001,
+    "second_seed": 1930001,
+    "slice": "id",
+    "split": "test",
+    "target_tau": 0.5
+  },
+  {
+    "action_weight": 0.01,
+    "closed_loop": true,
+    "coefficient_rms": 0.5,
+    "geometry": {
+      "normal": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "offset_m": 0.15,
+      "width_m": 0.15
+    },
+    "id": "p6-test-002",
+    "reference": "lissajous",
+    "root_seed": 930002,
+    "second_seed": 1930002,
+    "slice": "id",
+    "split": "test",
+    "target_tau": 0.25
+  },
+  {
+    "action_weight": 0.01,
+    "closed_loop": true,
+    "coefficient_rms": 0.5,
+    "geometry": {
+      "normal": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "offset_m": -0.15,
+      "width_m": 0.15
+    },
+    "id": "p6-test-003",
+    "reference": "lissajous",
+    "root_seed": 930003,
+    "second_seed": 1930003,
+    "slice": "id",
+    "split": "test",
+    "target_tau": 0.5
+  },
+  {
+    "action_weight": 0.01,
+    "closed_loop": true,
+    "coefficient_rms": 0.5,
+    "geometry": {
+      "normal": [
+        0.8660254037844387,
+        0.49999999999999994,
+        0.0
+      ],
+      "offset_m": 0.15,
+      "width_m": 0.15
+    },
+    "id": "p6-test-004",
+    "reference": "lissajous",
+    "root_seed": 930004,
+    "second_seed": 1930004,
+    "slice": "id",
+    "split": "test",
+    "target_tau": 0.25
+  },
+  {
+    "action_weight": 0.01,
+    "closed_loop": true,
+    "coefficient_rms": 0.5,
+    "geometry": {
+      "normal": [
+        0.8660254037844387,
+        0.49999999999999994,
+        0.0
+      ],
+      "offset_m": -0.15,
+      "width_m": 0.15
+    },
+    "id": "p6-test-005",
+    "reference": "lissajous",
+    "root_seed": 930005,
+    "second_seed": 1930005,
+    "slice": "id",
+    "split": "test",
+    "target_tau": 0.5
+  },
+  {
+    "action_weight": 0.01,
+    "closed_loop": true,
+    "coefficient_rms": 0.5,
+    "geometry": {
+      "normal": [
+        0.8660254037844387,
+        -0.49999999999999994,
+        0.0
+      ],
+      "offset_m": -0.15,
+      "width_m": 0.15
+    },
+    "id": "p6-test-006",
+    "reference": "lissajous",
+    "root_seed": 930006,
+    "second_seed": 1930006,
+    "slice": "id",
+    "split": "test",
+    "target_tau": 0.25
+  },
+  {
+    "action_weight": 0.01,
+    "closed_loop": true,
+    "coefficient_rms": 0.5,
+    "geometry": {
+      "normal": [
+        0.8660254037844387,
+        -0.49999999999999994,
+        0.0
+      ],
+      "offset_m": 0.15,
+      "width_m": 0.15
+    },
+    "id": "p6-test-007",
+    "reference": "lissajous",
+    "root_seed": 930007,
+    "second_seed": 1930007,
+    "slice": "id",
+    "split": "test",
+    "target_tau": 0.5
+  },
+  {
+    "action_weight": 0.01,
+    "closed_loop": true,
+    "coefficient_rms": 0.5,
+    "geometry": {
+      "normal": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "offset_m": -0.15,
+      "width_m": 0.15
+    },
+    "id": "p6-test-008",
+    "reference": "lissajous",
+    "root_seed": 930008,
+    "second_seed": 1930008,
+    "slice": "id",
+    "split": "test",
+    "target_tau": 0.25
+  },
+  {
+    "action_weight": 0.01,
+    "closed_loop": false,
+    "coefficient_rms": 0.5,
+    "geometry": {
+      "normal": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "offset_m": 0.15,
+      "width_m": 0.15
+    },
+    "id": "p6-test-009",
+    "reference": "lissajous",
+    "root_seed": 930009,
+    "second_seed": 1930009,
+    "slice": "id",
+    "split": "test",
+    "target_tau": 0.5
+  },
+  {
+    "action_weight": 0.01,
+    "closed_loop": false,
+    "coefficient_rms": 0.5,
+    "geometry": {
+      "normal": [
+        0.8660254037844387,
+        0.49999999999999994,
+        0.0
+      ],
+      "offset_m": -0.15,
+      "width_m": 0.15
+    },
+    "id": "p6-test-010",
+    "reference": "lissajous",
+    "root_seed": 930010,
+    "second_seed": 1930010,
+    "slice": "id",
+    "split": "test",
+    "target_tau": 0.25
+  },
+  {
+    "action_weight": 0.01,
+    "closed_loop": false,
+    "coefficient_rms": 0.5,
+    "geometry": {
+      "normal": [
+        0.8660254037844387,
+        0.49999999999999994,
+        0.0
+      ],
+      "offset_m": 0.15,
+      "width_m": 0.15
+    },
+    "id": "p6-test-011",
+    "reference": "lissajous",
+    "root_seed": 930011,
+    "second_seed": 1930011,
+    "slice": "id",
+    "split": "test",
+    "target_tau": 0.5
+  },
+  {
+    "action_weight": 0.01,
+    "closed_loop": false,
+    "coefficient_rms": 0.5,
+    "geometry": {
+      "normal": [
+        0.8660254037844387,
+        -0.49999999999999994,
+        0.0
+      ],
+      "offset_m": 0.15,
+      "width_m": 0.15
+    },
+    "id": "p6-test-012",
+    "reference": "lissajous",
+    "root_seed": 930012,
+    "second_seed": 1930012,
+    "slice": "id",
+    "split": "test",
+    "target_tau": 0.25
+  },
+  {
+    "action_weight": 0.01,
+    "closed_loop": false,
+    "coefficient_rms": 0.5,
+    "geometry": {
+      "normal": [
+        0.8660254037844387,
+        -0.49999999999999994,
+        0.0
+      ],
+      "offset_m": -0.15,
+      "width_m": 0.15
+    },
+    "id": "p6-test-013",
+    "reference": "lissajous",
+    "root_seed": 930013,
+    "second_seed": 1930013,
+    "slice": "id",
+    "split": "test",
+    "target_tau": 0.5
+  },
+  {
+    "action_weight": 0.01,
+    "closed_loop": false,
+    "coefficient_rms": 0.5,
+    "geometry": {
+      "normal": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "offset_m": 0.15,
+      "width_m": 0.15
+    },
+    "id": "p6-test-014",
+    "reference": "lissajous",
+    "root_seed": 930014,
+    "second_seed": 1930014,
+    "slice": "id",
+    "split": "test",
+    "target_tau": 0.25
+  },
+  {
+    "action_weight": 0.01,
+    "closed_loop": false,
+    "coefficient_rms": 0.5,
+    "geometry": {
+      "normal": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "offset_m": -0.15,
+      "width_m": 0.15
+    },
+    "id": "p6-test-015",
+    "reference": "lissajous",
+    "root_seed": 930015,
+    "second_seed": 1930015,
+    "slice": "id",
+    "split": "test",
+    "target_tau": 0.5
+  },
+  {
+    "action_weight": 0.01,
+    "closed_loop": false,
+    "coefficient_rms": 0.5,
+    "geometry": {
+      "normal": [
+        0.8660254037844387,
+        0.49999999999999994,
+        0.0
+      ],
+      "offset_m": 0.15,
+      "width_m": 0.15
+    },
+    "id": "p6-test-016",
+    "reference": "lissajous",
+    "root_seed": 930016,
+    "second_seed": 1930016,
+    "slice": "id",
+    "split": "test",
+    "target_tau": 0.25
+  },
+  {
+    "action_weight": 0.01,
+    "closed_loop": false,
+    "coefficient_rms": 0.5,
+    "geometry": {
+      "normal": [
+        0.8660254037844387,
+        0.49999999999999994,
+        0.0
+      ],
+      "offset_m": -0.15,
+      "width_m": 0.15
+    },
+    "id": "p6-test-017",
+    "reference": "lissajous",
+    "root_seed": 930017,
+    "second_seed": 1930017,
+    "slice": "id",
+    "split": "test",
+    "target_tau": 0.5
+  },
+  {
+    "action_weight": 0.01,
+    "closed_loop": false,
+    "coefficient_rms": 0.5,
+    "geometry": {
+      "normal": [
+        0.8660254037844387,
+        -0.49999999999999994,
+        0.0
+      ],
+      "offset_m": -0.15,
+      "width_m": 0.15
+    },
+    "id": "p6-test-018",
+    "reference": "lissajous",
+    "root_seed": 930018,
+    "second_seed": 1930018,
+    "slice": "id",
+    "split": "test",
+    "target_tau": 0.25
+  },
+  {
+    "action_weight": 0.01,
+    "closed_loop": false,
+    "coefficient_rms": 0.5,
+    "geometry": {
+      "normal": [
+        0.8660254037844387,
+        -0.49999999999999994,
+        0.0
+      ],
+      "offset_m": 0.15,
+      "width_m": 0.15
+    },
+    "id": "p6-test-019",
+    "reference": "lissajous",
+    "root_seed": 930019,
+    "second_seed": 1930019,
+    "slice": "id",
+    "split": "test",
+    "target_tau": 0.5
+  },
+  {
+    "action_weight": 0.01,
+    "closed_loop": false,
+    "coefficient_rms": 0.5,
+    "geometry": {
+      "normal": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "offset_m": -0.15,
+      "width_m": 0.15
+    },
+    "id": "p6-test-020",
+    "reference": "lissajous",
+    "root_seed": 930020,
+    "second_seed": 1930020,
+    "slice": "id",
+    "split": "test",
+    "target_tau": 0.25
+  },
+  {
+    "action_weight": 0.01,
+    "closed_loop": false,
+    "coefficient_rms": 0.5,
+    "geometry": {
+      "normal": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "offset_m": 0.15,
+      "width_m": 0.15
+    },
+    "id": "p6-test-021",
+    "reference": "lissajous",
+    "root_seed": 930021,
+    "second_seed": 1930021,
+    "slice": "id",
+    "split": "test",
+    "target_tau": 0.5
+  },
+  {
+    "action_weight": 0.01,
+    "closed_loop": false,
+    "coefficient_rms": 0.5,
+    "geometry": {
+      "normal": [
+        0.8660254037844387,
+        0.49999999999999994,
+        0.0
+      ],
+      "offset_m": -0.15,
+      "width_m": 0.15
+    },
+    "id": "p6-test-022",
+    "reference": "lissajous",
+    "root_seed": 930022,
+    "second_seed": 1930022,
+    "slice": "id",
+    "split": "test",
+    "target_tau": 0.25
+  },
+  {
+    "action_weight": 0.01,
+    "closed_loop": false,
+    "coefficient_rms": 0.5,
+    "geometry": {
+      "normal": [
+        0.8660254037844387,
+        0.49999999999999994,
+        0.0
+      ],
+      "offset_m": 0.15,
+      "width_m": 0.15
+    },
+    "id": "p6-test-023",
+    "reference": "lissajous",
+    "root_seed": 930023,
+    "second_seed": 1930023,
+    "slice": "id",
+    "split": "test",
+    "target_tau": 0.5
+  },
+  {
+    "action_weight": 0.01,
+    "closed_loop": false,
+    "coefficient_rms": 0.5,
+    "geometry": {
+      "normal": [
+        0.8660254037844387,
+        -0.49999999999999994,
+        0.0
+      ],
+      "offset_m": 0.15,
+      "width_m": 0.15
+    },
+    "id": "p6-test-024",
+    "reference": "lissajous",
+    "root_seed": 930024,
+    "second_seed": 1930024,
+    "slice": "id",
+    "split": "test",
+    "target_tau": 0.25
+  },
+  {
+    "action_weight": 0.01,
+    "closed_loop": false,
+    "coefficient_rms": 0.5,
+    "geometry": {
+      "normal": [
+        0.8660254037844387,
+        -0.49999999999999994,
+        0.0
+      ],
+      "offset_m": -0.15,
+      "width_m": 0.15
+    },
+    "id": "p6-test-025",
+    "reference": "lissajous",
+    "root_seed": 930025,
+    "second_seed": 1930025,
+    "slice": "id",
+    "split": "test",
+    "target_tau": 0.5
+  },
+  {
+    "action_weight": 0.01,
+    "closed_loop": false,
+    "coefficient_rms": 0.5,
+    "geometry": {
+      "normal": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "offset_m": 0.15,
+      "width_m": 0.15
+    },
+    "id": "p6-test-026",
+    "reference": "lissajous",
+    "root_seed": 930026,
+    "second_seed": 1930026,
+    "slice": "id",
+    "split": "test",
+    "target_tau": 0.25
+  },
+  {
+    "action_weight": 0.01,
+    "closed_loop": false,
+    "coefficient_rms": 0.5,
+    "geometry": {
+      "normal": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "offset_m": -0.15,
+      "width_m": 0.15
+    },
+    "id": "p6-test-027",
+    "reference": "lissajous",
+    "root_seed": 930027,
+    "second_seed": 1930027,
+    "slice": "id",
+    "split": "test",
+    "target_tau": 0.5
+  },
+  {
+    "action_weight": 0.01,
+    "closed_loop": false,
+    "coefficient_rms": 0.5,
+    "geometry": {
+      "normal": [
+        0.8660254037844387,
+        0.49999999999999994,
+        0.0
+      ],
+      "offset_m": 0.15,
+      "width_m": 0.15
+    },
+    "id": "p6-test-028",
+    "reference": "lissajous",
+    "root_seed": 930028,
+    "second_seed": 1930028,
+    "slice": "id",
+    "split": "test",
+    "target_tau": 0.25
+  },
+  {
+    "action_weight": 0.01,
+    "closed_loop": false,
+    "coefficient_rms": 0.5,
+    "geometry": {
+      "normal": [
+        0.8660254037844387,
+        0.49999999999999994,
+        0.0
+      ],
+      "offset_m": -0.15,
+      "width_m": 0.15
+    },
+    "id": "p6-test-029",
+    "reference": "lissajous",
+    "root_seed": 930029,
+    "second_seed": 1930029,
+    "slice": "id",
+    "split": "test",
+    "target_tau": 0.5
+  },
+  {
+    "action_weight": 0.01,
+    "closed_loop": true,
+    "coefficient_rms": 0.5,
+    "geometry": {
+      "normal": [
+        0.5000000000000001,
+        0.8660254037844386,
+        0.0
+      ],
+      "offset_m": 0.15,
+      "width_m": 0.15
+    },
+    "id": "p6-test-030",
+    "reference": "lissajous",
+    "root_seed": 930030,
+    "second_seed": 1930030,
+    "slice": "space",
+    "split": "test",
+    "target_tau": 0.25
+  },
+  {
+    "action_weight": 0.01,
+    "closed_loop": true,
+    "coefficient_rms": 0.5,
+    "geometry": {
+      "normal": [
+        0.5000000000000001,
+        0.8660254037844386,
+        0.0
+      ],
+      "offset_m": -0.15,
+      "width_m": 0.15
+    },
+    "id": "p6-test-031",
+    "reference": "lissajous",
+    "root_seed": 930031,
+    "second_seed": 1930031,
+    "slice": "space",
+    "split": "test",
+    "target_tau": 0.5
+  },
+  {
+    "action_weight": 0.01,
+    "closed_loop": true,
+    "coefficient_rms": 0.5,
+    "geometry": {
+      "normal": [
+        0.5000000000000001,
+        0.8660254037844386,
+        0.0
+      ],
+      "offset_m": 0.15,
+      "width_m": 0.15
+    },
+    "id": "p6-test-032",
+    "reference": "lissajous",
+    "root_seed": 930032,
+    "second_seed": 1930032,
+    "slice": "space",
+    "split": "test",
+    "target_tau": 0.25
+  },
+  {
+    "action_weight": 0.01,
+    "closed_loop": true,
+    "coefficient_rms": 0.5,
+    "geometry": {
+      "normal": [
+        0.5000000000000001,
+        0.8660254037844386,
+        0.0
+      ],
+      "offset_m": -0.15,
+      "width_m": 0.15
+    },
+    "id": "p6-test-033",
+    "reference": "lissajous",
+    "root_seed": 930033,
+    "second_seed": 1930033,
+    "slice": "space",
+    "split": "test",
+    "target_tau": 0.5
+  },
+  {
+    "action_weight": 0.01,
+    "closed_loop": true,
+    "coefficient_rms": 0.5,
+    "geometry": {
+      "normal": [
+        0.5000000000000001,
+        0.8660254037844386,
+        0.0
+      ],
+      "offset_m": 0.15,
+      "width_m": 0.15
+    },
+    "id": "p6-test-034",
+    "reference": "lissajous",
+    "root_seed": 930034,
+    "second_seed": 1930034,
+    "slice": "space",
+    "split": "test",
+    "target_tau": 0.25
+  },
+  {
+    "action_weight": 0.01,
+    "closed_loop": true,
+    "coefficient_rms": 0.5,
+    "geometry": {
+      "normal": [
+        0.5000000000000001,
+        0.8660254037844386,
+        0.0
+      ],
+      "offset_m": -0.15,
+      "width_m": 0.15
+    },
+    "id": "p6-test-035",
+    "reference": "lissajous",
+    "root_seed": 930035,
+    "second_seed": 1930035,
+    "slice": "space",
+    "split": "test",
+    "target_tau": 0.5
+  },
+  {
+    "action_weight": 0.01,
+    "closed_loop": true,
+    "coefficient_rms": 0.5,
+    "geometry": {
+      "normal": [
+        0.5000000000000001,
+        0.8660254037844386,
+        0.0
+      ],
+      "offset_m": -0.15,
+      "width_m": 0.15
+    },
+    "id": "p6-test-036",
+    "reference": "lissajous",
+    "root_seed": 930036,
+    "second_seed": 1930036,
+    "slice": "space",
+    "split": "test",
+    "target_tau": 0.25
+  },
+  {
+    "action_weight": 0.01,
+    "closed_loop": true,
+    "coefficient_rms": 0.5,
+    "geometry": {
+      "normal": [
+        0.5000000000000001,
+        0.8660254037844386,
+        0.0
+      ],
+      "offset_m": 0.15,
+      "width_m": 0.15
+    },
+    "id": "p6-test-037",
+    "reference": "lissajous",
+    "root_seed": 930037,
+    "second_seed": 1930037,
+    "slice": "space",
+    "split": "test",
+    "target_tau": 0.5
+  },
+  {
+    "action_weight": 0.01,
+    "closed_loop": true,
+    "coefficient_rms": 0.5,
+    "geometry": {
+      "normal": [
+        0.5000000000000001,
+        0.8660254037844386,
+        0.0
+      ],
+      "offset_m": -0.15,
+      "width_m": 0.15
+    },
+    "id": "p6-test-038",
+    "reference": "lissajous",
+    "root_seed": 930038,
+    "second_seed": 1930038,
+    "slice": "space",
+    "split": "test",
+    "target_tau": 0.25
+  },
+  {
+    "action_weight": 0.01,
+    "closed_loop": false,
+    "coefficient_rms": 0.5,
+    "geometry": {
+      "normal": [
+        0.5000000000000001,
+        0.8660254037844386,
+        0.0
+      ],
+      "offset_m": 0.15,
+      "width_m": 0.15
+    },
+    "id": "p6-test-039",
+    "reference": "lissajous",
+    "root_seed": 930039,
+    "second_seed": 1930039,
+    "slice": "space",
+    "split": "test",
+    "target_tau": 0.5
+  },
+  {
+    "action_weight": 0.01,
+    "closed_loop": false,
+    "coefficient_rms": 0.5,
+    "geometry": {
+      "normal": [
+        0.5000000000000001,
+        0.8660254037844386,
+        0.0
+      ],
+      "offset_m": -0.15,
+      "width_m": 0.15
+    },
+    "id": "p6-test-040",
+    "reference": "lissajous",
+    "root_seed": 930040,
+    "second_seed": 1930040,
+    "slice": "space",
+    "split": "test",
+    "target_tau": 0.25
+  },
+  {
+    "action_weight": 0.01,
+    "closed_loop": false,
+    "coefficient_rms": 0.5,
+    "geometry": {
+      "normal": [
+        0.5000000000000001,
+        0.8660254037844386,
+        0.0
+      ],
+      "offset_m": 0.15,
+      "width_m": 0.15
+    },
+    "id": "p6-test-041",
+    "reference": "lissajous",
+    "root_seed": 930041,
+    "second_seed": 1930041,
+    "slice": "space",
+    "split": "test",
+    "target_tau": 0.5
+  },
+  {
+    "action_weight": 0.01,
+    "closed_loop": false,
+    "coefficient_rms": 0.5,
+    "geometry": {
+      "normal": [
+        0.5000000000000001,
+        0.8660254037844386,
+        0.0
+      ],
+      "offset_m": 0.15,
+      "width_m": 0.15
+    },
+    "id": "p6-test-042",
+    "reference": "lissajous",
+    "root_seed": 930042,
+    "second_seed": 1930042,
+    "slice": "space",
+    "split": "test",
+    "target_tau": 0.25
+  },
+  {
+    "action_weight": 0.01,
+    "closed_loop": false,
+    "coefficient_rms": 0.5,
+    "geometry": {
+      "normal": [
+        0.5000000000000001,
+        0.8660254037844386,
+        0.0
+      ],
+      "offset_m": -0.15,
+      "width_m": 0.15
+    },
+    "id": "p6-test-043",
+    "reference": "lissajous",
+    "root_seed": 930043,
+    "second_seed": 1930043,
+    "slice": "space",
+    "split": "test",
+    "target_tau": 0.5
+  },
+  {
+    "action_weight": 0.01,
+    "closed_loop": false,
+    "coefficient_rms": 0.5,
+    "geometry": {
+      "normal": [
+        0.5000000000000001,
+        0.8660254037844386,
+        0.0
+      ],
+      "offset_m": 0.15,
+      "width_m": 0.15
+    },
+    "id": "p6-test-044",
+    "reference": "lissajous",
+    "root_seed": 930044,
+    "second_seed": 1930044,
+    "slice": "space",
+    "split": "test",
+    "target_tau": 0.25
+  },
+  {
+    "action_weight": 0.01,
+    "closed_loop": false,
+    "coefficient_rms": 0.5,
+    "geometry": {
+      "normal": [
+        0.5000000000000001,
+        0.8660254037844386,
+        0.0
+      ],
+      "offset_m": -0.15,
+      "width_m": 0.15
+    },
+    "id": "p6-test-045",
+    "reference": "lissajous",
+    "root_seed": 930045,
+    "second_seed": 1930045,
+    "slice": "space",
+    "split": "test",
+    "target_tau": 0.5
+  },
+  {
+    "action_weight": 0.01,
+    "closed_loop": false,
+    "coefficient_rms": 0.5,
+    "geometry": {
+      "normal": [
+        0.5000000000000001,
+        0.8660254037844386,
+        0.0
+      ],
+      "offset_m": 0.15,
+      "width_m": 0.15
+    },
+    "id": "p6-test-046",
+    "reference": "lissajous",
+    "root_seed": 930046,
+    "second_seed": 1930046,
+    "slice": "space",
+    "split": "test",
+    "target_tau": 0.25
+  },
+  {
+    "action_weight": 0.01,
+    "closed_loop": false,
+    "coefficient_rms": 0.5,
+    "geometry": {
+      "normal": [
+        0.5000000000000001,
+        0.8660254037844386,
+        0.0
+      ],
+      "offset_m": -0.15,
+      "width_m": 0.15
+    },
+    "id": "p6-test-047",
+    "reference": "lissajous",
+    "root_seed": 930047,
+    "second_seed": 1930047,
+    "slice": "space",
+    "split": "test",
+    "target_tau": 0.5
+  },
+  {
+    "action_weight": 0.01,
+    "closed_loop": false,
+    "coefficient_rms": 0.5,
+    "geometry": {
+      "normal": [
+        0.5000000000000001,
+        0.8660254037844386,
+        0.0
+      ],
+      "offset_m": -0.15,
+      "width_m": 0.15
+    },
+    "id": "p6-test-048",
+    "reference": "lissajous",
+    "root_seed": 930048,
+    "second_seed": 1930048,
+    "slice": "space",
+    "split": "test",
+    "target_tau": 0.25
+  },
+  {
+    "action_weight": 0.01,
+    "closed_loop": false,
+    "coefficient_rms": 0.5,
+    "geometry": {
+      "normal": [
+        0.5000000000000001,
+        0.8660254037844386,
+        0.0
+      ],
+      "offset_m": 0.15,
+      "width_m": 0.15
+    },
+    "id": "p6-test-049",
+    "reference": "lissajous",
+    "root_seed": 930049,
+    "second_seed": 1930049,
+    "slice": "space",
+    "split": "test",
+    "target_tau": 0.5
+  },
+  {
+    "action_weight": 0.01,
+    "closed_loop": false,
+    "coefficient_rms": 0.5,
+    "geometry": {
+      "normal": [
+        0.5000000000000001,
+        0.8660254037844386,
+        0.0
+      ],
+      "offset_m": -0.15,
+      "width_m": 0.15
+    },
+    "id": "p6-test-050",
+    "reference": "lissajous",
+    "root_seed": 930050,
+    "second_seed": 1930050,
+    "slice": "space",
+    "split": "test",
+    "target_tau": 0.25
+  },
+  {
+    "action_weight": 0.01,
+    "closed_loop": false,
+    "coefficient_rms": 0.5,
+    "geometry": {
+      "normal": [
+        0.5000000000000001,
+        0.8660254037844386,
+        0.0
+      ],
+      "offset_m": 0.15,
+      "width_m": 0.15
+    },
+    "id": "p6-test-051",
+    "reference": "lissajous",
+    "root_seed": 930051,
+    "second_seed": 1930051,
+    "slice": "space",
+    "split": "test",
+    "target_tau": 0.5
+  },
+  {
+    "action_weight": 0.01,
+    "closed_loop": false,
+    "coefficient_rms": 0.5,
+    "geometry": {
+      "normal": [
+        0.5000000000000001,
+        0.8660254037844386,
+        0.0
+      ],
+      "offset_m": -0.15,
+      "width_m": 0.15
+    },
+    "id": "p6-test-052",
+    "reference": "lissajous",
+    "root_seed": 930052,
+    "second_seed": 1930052,
+    "slice": "space",
+    "split": "test",
+    "target_tau": 0.25
+  },
+  {
+    "action_weight": 0.01,
+    "closed_loop": false,
+    "coefficient_rms": 0.5,
+    "geometry": {
+      "normal": [
+        0.5000000000000001,
+        0.8660254037844386,
+        0.0
+      ],
+      "offset_m": 0.15,
+      "width_m": 0.15
+    },
+    "id": "p6-test-053",
+    "reference": "lissajous",
+    "root_seed": 930053,
+    "second_seed": 1930053,
+    "slice": "space",
+    "split": "test",
+    "target_tau": 0.5
+  },
+  {
+    "action_weight": 0.01,
+    "closed_loop": false,
+    "coefficient_rms": 0.5,
+    "geometry": {
+      "normal": [
+        0.5000000000000001,
+        0.8660254037844386,
+        0.0
+      ],
+      "offset_m": 0.15,
+      "width_m": 0.15
+    },
+    "id": "p6-test-054",
+    "reference": "lissajous",
+    "root_seed": 930054,
+    "second_seed": 1930054,
+    "slice": "space",
+    "split": "test",
+    "target_tau": 0.25
+  },
+  {
+    "action_weight": 0.01,
+    "closed_loop": false,
+    "coefficient_rms": 0.5,
+    "geometry": {
+      "normal": [
+        0.5000000000000001,
+        0.8660254037844386,
+        0.0
+      ],
+      "offset_m": -0.15,
+      "width_m": 0.15
+    },
+    "id": "p6-test-055",
+    "reference": "lissajous",
+    "root_seed": 930055,
+    "second_seed": 1930055,
+    "slice": "space",
+    "split": "test",
+    "target_tau": 0.5
+  },
+  {
+    "action_weight": 0.01,
+    "closed_loop": false,
+    "coefficient_rms": 0.5,
+    "geometry": {
+      "normal": [
+        0.5000000000000001,
+        0.8660254037844386,
+        0.0
+      ],
+      "offset_m": 0.15,
+      "width_m": 0.15
+    },
+    "id": "p6-test-056",
+    "reference": "lissajous",
+    "root_seed": 930056,
+    "second_seed": 1930056,
+    "slice": "space",
+    "split": "test",
+    "target_tau": 0.25
+  },
+  {
+    "action_weight": 0.01,
+    "closed_loop": false,
+    "coefficient_rms": 0.5,
+    "geometry": {
+      "normal": [
+        0.5000000000000001,
+        0.8660254037844386,
+        0.0
+      ],
+      "offset_m": -0.15,
+      "width_m": 0.15
+    },
+    "id": "p6-test-057",
+    "reference": "lissajous",
+    "root_seed": 930057,
+    "second_seed": 1930057,
+    "slice": "space",
+    "split": "test",
+    "target_tau": 0.5
+  },
+  {
+    "action_weight": 0.01,
+    "closed_loop": false,
+    "coefficient_rms": 0.5,
+    "geometry": {
+      "normal": [
+        0.5000000000000001,
+        0.8660254037844386,
+        0.0
+      ],
+      "offset_m": 0.15,
+      "width_m": 0.15
+    },
+    "id": "p6-test-058",
+    "reference": "lissajous",
+    "root_seed": 930058,
+    "second_seed": 1930058,
+    "slice": "space",
+    "split": "test",
+    "target_tau": 0.25
+  },
+  {
+    "action_weight": 0.01,
+    "closed_loop": false,
+    "coefficient_rms": 0.5,
+    "geometry": {
+      "normal": [
+        0.5000000000000001,
+        0.8660254037844386,
+        0.0
+      ],
+      "offset_m": -0.15,
+      "width_m": 0.15
+    },
+    "id": "p6-test-059",
+    "reference": "lissajous",
+    "root_seed": 930059,
+    "second_seed": 1930059,
+    "slice": "space",
+    "split": "test",
+    "target_tau": 0.5
+  },
+  {
+    "action_weight": 0.01,
+    "closed_loop": true,
+    "coefficient_rms": 0.5,
+    "geometry": {
+      "normal": [
+        0.8660254037844387,
+        -0.49999999999999994,
+        0.0
+      ],
+      "offset_m": 0.15,
+      "width_m": 0.15
+    },
+    "id": "p6-test-060",
+    "reference": "circle",
+    "root_seed": 930060,
+    "second_seed": 1930060,
+    "slice": "task",
+    "split": "test",
+    "target_tau": 0.25
+  },
+  {
+    "action_weight": 0.01,
+    "closed_loop": true,
+    "coefficient_rms": 0.5,
+    "geometry": {
+      "normal": [
+        0.8660254037844387,
+        -0.49999999999999994,
+        0.0
+      ],
+      "offset_m": -0.15,
+      "width_m": 0.15
+    },
+    "id": "p6-test-061",
+    "reference": "circle",
+    "root_seed": 930061,
+    "second_seed": 1930061,
+    "slice": "task",
+    "split": "test",
+    "target_tau": 0.5
+  },
+  {
+    "action_weight": 0.01,
+    "closed_loop": true,
+    "coefficient_rms": 0.5,
+    "geometry": {
+      "normal": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "offset_m": 0.15,
+      "width_m": 0.15
+    },
+    "id": "p6-test-062",
+    "reference": "circle",
+    "root_seed": 930062,
+    "second_seed": 1930062,
+    "slice": "task",
+    "split": "test",
+    "target_tau": 0.25
+  },
+  {
+    "action_weight": 0.01,
+    "closed_loop": true,
+    "coefficient_rms": 0.5,
+    "geometry": {
+      "normal": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "offset_m": -0.15,
+      "width_m": 0.15
+    },
+    "id": "p6-test-063",
+    "reference": "circle",
+    "root_seed": 930063,
+    "second_seed": 1930063,
+    "slice": "task",
+    "split": "test",
+    "target_tau": 0.5
+  },
+  {
+    "action_weight": 0.01,
+    "closed_loop": true,
+    "coefficient_rms": 0.5,
+    "geometry": {
+      "normal": [
+        0.8660254037844387,
+        0.49999999999999994,
+        0.0
+      ],
+      "offset_m": 0.15,
+      "width_m": 0.15
+    },
+    "id": "p6-test-064",
+    "reference": "circle",
+    "root_seed": 930064,
+    "second_seed": 1930064,
+    "slice": "task",
+    "split": "test",
+    "target_tau": 0.25
+  },
+  {
+    "action_weight": 0.01,
+    "closed_loop": true,
+    "coefficient_rms": 0.5,
+    "geometry": {
+      "normal": [
+        0.8660254037844387,
+        0.49999999999999994,
+        0.0
+      ],
+      "offset_m": -0.15,
+      "width_m": 0.15
+    },
+    "id": "p6-test-065",
+    "reference": "circle",
+    "root_seed": 930065,
+    "second_seed": 1930065,
+    "slice": "task",
+    "split": "test",
+    "target_tau": 0.5
+  },
+  {
+    "action_weight": 0.01,
+    "closed_loop": true,
+    "coefficient_rms": 0.5,
+    "geometry": {
+      "normal": [
+        0.8660254037844387,
+        -0.49999999999999994,
+        0.0
+      ],
+      "offset_m": -0.15,
+      "width_m": 0.15
+    },
+    "id": "p6-test-066",
+    "reference": "circle",
+    "root_seed": 930066,
+    "second_seed": 1930066,
+    "slice": "task",
+    "split": "test",
+    "target_tau": 0.25
+  },
+  {
+    "action_weight": 0.01,
+    "closed_loop": true,
+    "coefficient_rms": 0.5,
+    "geometry": {
+      "normal": [
+        0.8660254037844387,
+        -0.49999999999999994,
+        0.0
+      ],
+      "offset_m": 0.15,
+      "width_m": 0.15
+    },
+    "id": "p6-test-067",
+    "reference": "circle",
+    "root_seed": 930067,
+    "second_seed": 1930067,
+    "slice": "task",
+    "split": "test",
+    "target_tau": 0.5
+  },
+  {
+    "action_weight": 0.01,
+    "closed_loop": true,
+    "coefficient_rms": 0.5,
+    "geometry": {
+      "normal": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "offset_m": -0.15,
+      "width_m": 0.15
+    },
+    "id": "p6-test-068",
+    "reference": "circle",
+    "root_seed": 930068,
+    "second_seed": 1930068,
+    "slice": "task",
+    "split": "test",
+    "target_tau": 0.25
+  },
+  {
+    "action_weight": 0.01,
+    "closed_loop": false,
+    "coefficient_rms": 0.5,
+    "geometry": {
+      "normal": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "offset_m": 0.15,
+      "width_m": 0.15
+    },
+    "id": "p6-test-069",
+    "reference": "circle",
+    "root_seed": 930069,
+    "second_seed": 1930069,
+    "slice": "task",
+    "split": "test",
+    "target_tau": 0.5
+  },
+  {
+    "action_weight": 0.01,
+    "closed_loop": false,
+    "coefficient_rms": 0.5,
+    "geometry": {
+      "normal": [
+        0.8660254037844387,
+        0.49999999999999994,
+        0.0
+      ],
+      "offset_m": -0.15,
+      "width_m": 0.15
+    },
+    "id": "p6-test-070",
+    "reference": "circle",
+    "root_seed": 930070,
+    "second_seed": 1930070,
+    "slice": "task",
+    "split": "test",
+    "target_tau": 0.25
+  },
+  {
+    "action_weight": 0.01,
+    "closed_loop": false,
+    "coefficient_rms": 0.5,
+    "geometry": {
+      "normal": [
+        0.8660254037844387,
+        0.49999999999999994,
+        0.0
+      ],
+      "offset_m": 0.15,
+      "width_m": 0.15
+    },
+    "id": "p6-test-071",
+    "reference": "circle",
+    "root_seed": 930071,
+    "second_seed": 1930071,
+    "slice": "task",
+    "split": "test",
+    "target_tau": 0.5
+  },
+  {
+    "action_weight": 0.01,
+    "closed_loop": false,
+    "coefficient_rms": 0.5,
+    "geometry": {
+      "normal": [
+        0.8660254037844387,
+        -0.49999999999999994,
+        0.0
+      ],
+      "offset_m": 0.15,
+      "width_m": 0.15
+    },
+    "id": "p6-test-072",
+    "reference": "circle",
+    "root_seed": 930072,
+    "second_seed": 1930072,
+    "slice": "task",
+    "split": "test",
+    "target_tau": 0.25
+  },
+  {
+    "action_weight": 0.01,
+    "closed_loop": false,
+    "coefficient_rms": 0.5,
+    "geometry": {
+      "normal": [
+        0.8660254037844387,
+        -0.49999999999999994,
+        0.0
+      ],
+      "offset_m": -0.15,
+      "width_m": 0.15
+    },
+    "id": "p6-test-073",
+    "reference": "circle",
+    "root_seed": 930073,
+    "second_seed": 1930073,
+    "slice": "task",
+    "split": "test",
+    "target_tau": 0.5
+  },
+  {
+    "action_weight": 0.01,
+    "closed_loop": false,
+    "coefficient_rms": 0.5,
+    "geometry": {
+      "normal": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "offset_m": 0.15,
+      "width_m": 0.15
+    },
+    "id": "p6-test-074",
+    "reference": "circle",
+    "root_seed": 930074,
+    "second_seed": 1930074,
+    "slice": "task",
+    "split": "test",
+    "target_tau": 0.25
+  },
+  {
+    "action_weight": 0.03,
+    "closed_loop": false,
+    "coefficient_rms": 0.5,
+    "geometry": {
+      "normal": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "offset_m": -0.15,
+      "width_m": 0.15
+    },
+    "id": "p6-test-075",
+    "reference": "lissajous",
+    "root_seed": 930075,
+    "second_seed": 1930075,
+    "slice": "task",
+    "split": "test",
+    "target_tau": 0.5
+  },
+  {
+    "action_weight": 0.03,
+    "closed_loop": false,
+    "coefficient_rms": 0.5,
+    "geometry": {
+      "normal": [
+        0.8660254037844387,
+        0.49999999999999994,
+        0.0
+      ],
+      "offset_m": 0.15,
+      "width_m": 0.15
+    },
+    "id": "p6-test-076",
+    "reference": "lissajous",
+    "root_seed": 930076,
+    "second_seed": 1930076,
+    "slice": "task",
+    "split": "test",
+    "target_tau": 0.25
+  },
+  {
+    "action_weight": 0.03,
+    "closed_loop": false,
+    "coefficient_rms": 0.5,
+    "geometry": {
+      "normal": [
+        0.8660254037844387,
+        0.49999999999999994,
+        0.0
+      ],
+      "offset_m": -0.15,
+      "width_m": 0.15
+    },
+    "id": "p6-test-077",
+    "reference": "lissajous",
+    "root_seed": 930077,
+    "second_seed": 1930077,
+    "slice": "task",
+    "split": "test",
+    "target_tau": 0.5
+  },
+  {
+    "action_weight": 0.03,
+    "closed_loop": false,
+    "coefficient_rms": 0.5,
+    "geometry": {
+      "normal": [
+        0.8660254037844387,
+        -0.49999999999999994,
+        0.0
+      ],
+      "offset_m": -0.15,
+      "width_m": 0.15
+    },
+    "id": "p6-test-078",
+    "reference": "lissajous",
+    "root_seed": 930078,
+    "second_seed": 1930078,
+    "slice": "task",
+    "split": "test",
+    "target_tau": 0.25
+  },
+  {
+    "action_weight": 0.03,
+    "closed_loop": false,
+    "coefficient_rms": 0.5,
+    "geometry": {
+      "normal": [
+        0.8660254037844387,
+        -0.49999999999999994,
+        0.0
+      ],
+      "offset_m": 0.15,
+      "width_m": 0.15
+    },
+    "id": "p6-test-079",
+    "reference": "lissajous",
+    "root_seed": 930079,
+    "second_seed": 1930079,
+    "slice": "task",
+    "split": "test",
+    "target_tau": 0.5
+  },
+  {
+    "action_weight": 0.03,
+    "closed_loop": false,
+    "coefficient_rms": 0.5,
+    "geometry": {
+      "normal": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "offset_m": -0.15,
+      "width_m": 0.15
+    },
+    "id": "p6-test-080",
+    "reference": "lissajous",
+    "root_seed": 930080,
+    "second_seed": 1930080,
+    "slice": "task",
+    "split": "test",
+    "target_tau": 0.25
+  },
+  {
+    "action_weight": 0.03,
+    "closed_loop": false,
+    "coefficient_rms": 0.5,
+    "geometry": {
+      "normal": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "offset_m": 0.15,
+      "width_m": 0.15
+    },
+    "id": "p6-test-081",
+    "reference": "lissajous",
+    "root_seed": 930081,
+    "second_seed": 1930081,
+    "slice": "task",
+    "split": "test",
+    "target_tau": 0.5
+  },
+  {
+    "action_weight": 0.03,
+    "closed_loop": false,
+    "coefficient_rms": 0.5,
+    "geometry": {
+      "normal": [
+        0.8660254037844387,
+        0.49999999999999994,
+        0.0
+      ],
+      "offset_m": -0.15,
+      "width_m": 0.15
+    },
+    "id": "p6-test-082",
+    "reference": "lissajous",
+    "root_seed": 930082,
+    "second_seed": 1930082,
+    "slice": "task",
+    "split": "test",
+    "target_tau": 0.25
+  },
+  {
+    "action_weight": 0.03,
+    "closed_loop": false,
+    "coefficient_rms": 0.5,
+    "geometry": {
+      "normal": [
+        0.8660254037844387,
+        0.49999999999999994,
+        0.0
+      ],
+      "offset_m": 0.15,
+      "width_m": 0.15
+    },
+    "id": "p6-test-083",
+    "reference": "lissajous",
+    "root_seed": 930083,
+    "second_seed": 1930083,
+    "slice": "task",
+    "split": "test",
+    "target_tau": 0.5
+  },
+  {
+    "action_weight": 0.03,
+    "closed_loop": false,
+    "coefficient_rms": 0.5,
+    "geometry": {
+      "normal": [
+        0.8660254037844387,
+        -0.49999999999999994,
+        0.0
+      ],
+      "offset_m": 0.15,
+      "width_m": 0.15
+    },
+    "id": "p6-test-084",
+    "reference": "lissajous",
+    "root_seed": 930084,
+    "second_seed": 1930084,
+    "slice": "task",
+    "split": "test",
+    "target_tau": 0.25
+  },
+  {
+    "action_weight": 0.03,
+    "closed_loop": false,
+    "coefficient_rms": 0.5,
+    "geometry": {
+      "normal": [
+        0.8660254037844387,
+        -0.49999999999999994,
+        0.0
+      ],
+      "offset_m": -0.15,
+      "width_m": 0.15
+    },
+    "id": "p6-test-085",
+    "reference": "lissajous",
+    "root_seed": 930085,
+    "second_seed": 1930085,
+    "slice": "task",
+    "split": "test",
+    "target_tau": 0.5
+  },
+  {
+    "action_weight": 0.03,
+    "closed_loop": false,
+    "coefficient_rms": 0.5,
+    "geometry": {
+      "normal": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "offset_m": 0.15,
+      "width_m": 0.15
+    },
+    "id": "p6-test-086",
+    "reference": "lissajous",
+    "root_seed": 930086,
+    "second_seed": 1930086,
+    "slice": "task",
+    "split": "test",
+    "target_tau": 0.25
+  },
+  {
+    "action_weight": 0.03,
+    "closed_loop": false,
+    "coefficient_rms": 0.5,
+    "geometry": {
+      "normal": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "offset_m": -0.15,
+      "width_m": 0.15
+    },
+    "id": "p6-test-087",
+    "reference": "lissajous",
+    "root_seed": 930087,
+    "second_seed": 1930087,
+    "slice": "task",
+    "split": "test",
+    "target_tau": 0.5
+  },
+  {
+    "action_weight": 0.03,
+    "closed_loop": false,
+    "coefficient_rms": 0.5,
+    "geometry": {
+      "normal": [
+        0.8660254037844387,
+        0.49999999999999994,
+        0.0
+      ],
+      "offset_m": 0.15,
+      "width_m": 0.15
+    },
+    "id": "p6-test-088",
+    "reference": "lissajous",
+    "root_seed": 930088,
+    "second_seed": 1930088,
+    "slice": "task",
+    "split": "test",
+    "target_tau": 0.25
+  },
+  {
+    "action_weight": 0.03,
+    "closed_loop": false,
+    "coefficient_rms": 0.5,
+    "geometry": {
+      "normal": [
+        0.8660254037844387,
+        0.49999999999999994,
+        0.0
+      ],
+      "offset_m": -0.15,
+      "width_m": 0.15
+    },
+    "id": "p6-test-089",
+    "reference": "lissajous",
+    "root_seed": 930089,
+    "second_seed": 1930089,
+    "slice": "task",
+    "split": "test",
+    "target_tau": 0.5
+  },
+  {
+    "action_weight": 0.01,
+    "closed_loop": true,
+    "coefficient_rms": 0.5,
+    "geometry": {
+      "normal": [
+        0.8660254037844387,
+        -0.49999999999999994,
+        0.0
+      ],
+      "offset_m": 0.15,
+      "width_m": 0.15
+    },
+    "id": "p6-test-090",
+    "reference": "lissajous",
+    "root_seed": 930090,
+    "second_seed": 1930090,
+    "slice": "time",
+    "split": "test",
+    "target_tau": 1.0
+  },
+  {
+    "action_weight": 0.01,
+    "closed_loop": true,
+    "coefficient_rms": 0.5,
+    "geometry": {
+      "normal": [
+        0.8660254037844387,
+        -0.49999999999999994,
+        0.0
+      ],
+      "offset_m": -0.15,
+      "width_m": 0.15
+    },
+    "id": "p6-test-091",
+    "reference": "lissajous",
+    "root_seed": 930091,
+    "second_seed": 1930091,
+    "slice": "time",
+    "split": "test",
+    "target_tau": 1.0
+  },
+  {
+    "action_weight": 0.01,
+    "closed_loop": true,
+    "coefficient_rms": 0.5,
+    "geometry": {
+      "normal": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "offset_m": 0.15,
+      "width_m": 0.15
+    },
+    "id": "p6-test-092",
+    "reference": "lissajous",
+    "root_seed": 930092,
+    "second_seed": 1930092,
+    "slice": "time",
+    "split": "test",
+    "target_tau": 1.0
+  },
+  {
+    "action_weight": 0.01,
+    "closed_loop": true,
+    "coefficient_rms": 0.5,
+    "geometry": {
+      "normal": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "offset_m": -0.15,
+      "width_m": 0.15
+    },
+    "id": "p6-test-093",
+    "reference": "lissajous",
+    "root_seed": 930093,
+    "second_seed": 1930093,
+    "slice": "time",
+    "split": "test",
+    "target_tau": 1.0
+  },
+  {
+    "action_weight": 0.01,
+    "closed_loop": true,
+    "coefficient_rms": 0.5,
+    "geometry": {
+      "normal": [
+        0.8660254037844387,
+        0.49999999999999994,
+        0.0
+      ],
+      "offset_m": 0.15,
+      "width_m": 0.15
+    },
+    "id": "p6-test-094",
+    "reference": "lissajous",
+    "root_seed": 930094,
+    "second_seed": 1930094,
+    "slice": "time",
+    "split": "test",
+    "target_tau": 1.0
+  },
+  {
+    "action_weight": 0.01,
+    "closed_loop": true,
+    "coefficient_rms": 0.5,
+    "geometry": {
+      "normal": [
+        0.8660254037844387,
+        0.49999999999999994,
+        0.0
+      ],
+      "offset_m": -0.15,
+      "width_m": 0.15
+    },
+    "id": "p6-test-095",
+    "reference": "lissajous",
+    "root_seed": 930095,
+    "second_seed": 1930095,
+    "slice": "time",
+    "split": "test",
+    "target_tau": 1.0
+  },
+  {
+    "action_weight": 0.01,
+    "closed_loop": true,
+    "coefficient_rms": 0.5,
+    "geometry": {
+      "normal": [
+        0.8660254037844387,
+        -0.49999999999999994,
+        0.0
+      ],
+      "offset_m": -0.15,
+      "width_m": 0.15
+    },
+    "id": "p6-test-096",
+    "reference": "lissajous",
+    "root_seed": 930096,
+    "second_seed": 1930096,
+    "slice": "time",
+    "split": "test",
+    "target_tau": 1.0
+  },
+  {
+    "action_weight": 0.01,
+    "closed_loop": true,
+    "coefficient_rms": 0.5,
+    "geometry": {
+      "normal": [
+        0.8660254037844387,
+        -0.49999999999999994,
+        0.0
+      ],
+      "offset_m": 0.15,
+      "width_m": 0.15
+    },
+    "id": "p6-test-097",
+    "reference": "lissajous",
+    "root_seed": 930097,
+    "second_seed": 1930097,
+    "slice": "time",
+    "split": "test",
+    "target_tau": 1.0
+  },
+  {
+    "action_weight": 0.01,
+    "closed_loop": true,
+    "coefficient_rms": 0.5,
+    "geometry": {
+      "normal": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "offset_m": -0.15,
+      "width_m": 0.15
+    },
+    "id": "p6-test-098",
+    "reference": "lissajous",
+    "root_seed": 930098,
+    "second_seed": 1930098,
+    "slice": "time",
+    "split": "test",
+    "target_tau": 1.0
+  },
+  {
+    "action_weight": 0.01,
+    "closed_loop": false,
+    "coefficient_rms": 0.5,
+    "geometry": {
+      "normal": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "offset_m": 0.15,
+      "width_m": 0.15
+    },
+    "id": "p6-test-099",
+    "reference": "lissajous",
+    "root_seed": 930099,
+    "second_seed": 1930099,
+    "slice": "time",
+    "split": "test",
+    "target_tau": 1.0
+  },
+  {
+    "action_weight": 0.01,
+    "closed_loop": false,
+    "coefficient_rms": 0.5,
+    "geometry": {
+      "normal": [
+        0.8660254037844387,
+        0.49999999999999994,
+        0.0
+      ],
+      "offset_m": -0.15,
+      "width_m": 0.15
+    },
+    "id": "p6-test-100",
+    "reference": "lissajous",
+    "root_seed": 930100,
+    "second_seed": 1930100,
+    "slice": "time",
+    "split": "test",
+    "target_tau": 1.0
+  },
+  {
+    "action_weight": 0.01,
+    "closed_loop": false,
+    "coefficient_rms": 0.5,
+    "geometry": {
+      "normal": [
+        0.8660254037844387,
+        0.49999999999999994,
+        0.0
+      ],
+      "offset_m": 0.15,
+      "width_m": 0.15
+    },
+    "id": "p6-test-101",
+    "reference": "lissajous",
+    "root_seed": 930101,
+    "second_seed": 1930101,
+    "slice": "time",
+    "split": "test",
+    "target_tau": 1.0
+  },
+  {
+    "action_weight": 0.01,
+    "closed_loop": false,
+    "coefficient_rms": 0.5,
+    "geometry": {
+      "normal": [
+        0.8660254037844387,
+        -0.49999999999999994,
+        0.0
+      ],
+      "offset_m": 0.15,
+      "width_m": 0.15
+    },
+    "id": "p6-test-102",
+    "reference": "lissajous",
+    "root_seed": 930102,
+    "second_seed": 1930102,
+    "slice": "time",
+    "split": "test",
+    "target_tau": 1.0
+  },
+  {
+    "action_weight": 0.01,
+    "closed_loop": false,
+    "coefficient_rms": 0.5,
+    "geometry": {
+      "normal": [
+        0.8660254037844387,
+        -0.49999999999999994,
+        0.0
+      ],
+      "offset_m": -0.15,
+      "width_m": 0.15
+    },
+    "id": "p6-test-103",
+    "reference": "lissajous",
+    "root_seed": 930103,
+    "second_seed": 1930103,
+    "slice": "time",
+    "split": "test",
+    "target_tau": 1.0
+  },
+  {
+    "action_weight": 0.01,
+    "closed_loop": false,
+    "coefficient_rms": 0.5,
+    "geometry": {
+      "normal": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "offset_m": 0.15,
+      "width_m": 0.15
+    },
+    "id": "p6-test-104",
+    "reference": "lissajous",
+    "root_seed": 930104,
+    "second_seed": 1930104,
+    "slice": "time",
+    "split": "test",
+    "target_tau": 1.0
+  },
+  {
+    "action_weight": 0.01,
+    "closed_loop": false,
+    "coefficient_rms": 0.5,
+    "geometry": {
+      "normal": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "offset_m": -0.15,
+      "width_m": 0.15
+    },
+    "id": "p6-test-105",
+    "reference": "lissajous",
+    "root_seed": 930105,
+    "second_seed": 1930105,
+    "slice": "time",
+    "split": "test",
+    "target_tau": 1.0
+  },
+  {
+    "action_weight": 0.01,
+    "closed_loop": false,
+    "coefficient_rms": 0.5,
+    "geometry": {
+      "normal": [
+        0.8660254037844387,
+        0.49999999999999994,
+        0.0
+      ],
+      "offset_m": 0.15,
+      "width_m": 0.15
+    },
+    "id": "p6-test-106",
+    "reference": "lissajous",
+    "root_seed": 930106,
+    "second_seed": 1930106,
+    "slice": "time",
+    "split": "test",
+    "target_tau": 1.0
+  },
+  {
+    "action_weight": 0.01,
+    "closed_loop": false,
+    "coefficient_rms": 0.5,
+    "geometry": {
+      "normal": [
+        0.8660254037844387,
+        0.49999999999999994,
+        0.0
+      ],
+      "offset_m": -0.15,
+      "width_m": 0.15
+    },
+    "id": "p6-test-107",
+    "reference": "lissajous",
+    "root_seed": 930107,
+    "second_seed": 1930107,
+    "slice": "time",
+    "split": "test",
+    "target_tau": 1.0
+  },
+  {
+    "action_weight": 0.01,
+    "closed_loop": false,
+    "coefficient_rms": 0.5,
+    "geometry": {
+      "normal": [
+        0.8660254037844387,
+        -0.49999999999999994,
+        0.0
+      ],
+      "offset_m": -0.15,
+      "width_m": 0.15
+    },
+    "id": "p6-test-108",
+    "reference": "lissajous",
+    "root_seed": 930108,
+    "second_seed": 1930108,
+    "slice": "time",
+    "split": "test",
+    "target_tau": 1.0
+  },
+  {
+    "action_weight": 0.01,
+    "closed_loop": false,
+    "coefficient_rms": 0.5,
+    "geometry": {
+      "normal": [
+        0.8660254037844387,
+        -0.49999999999999994,
+        0.0
+      ],
+      "offset_m": 0.15,
+      "width_m": 0.15
+    },
+    "id": "p6-test-109",
+    "reference": "lissajous",
+    "root_seed": 930109,
+    "second_seed": 1930109,
+    "slice": "time",
+    "split": "test",
+    "target_tau": 1.0
+  },
+  {
+    "action_weight": 0.01,
+    "closed_loop": false,
+    "coefficient_rms": 0.5,
+    "geometry": {
+      "normal": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "offset_m": -0.15,
+      "width_m": 0.15
+    },
+    "id": "p6-test-110",
+    "reference": "lissajous",
+    "root_seed": 930110,
+    "second_seed": 1930110,
+    "slice": "time",
+    "split": "test",
+    "target_tau": 1.0
+  },
+  {
+    "action_weight": 0.01,
+    "closed_loop": false,
+    "coefficient_rms": 0.5,
+    "geometry": {
+      "normal": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "offset_m": 0.15,
+      "width_m": 0.15
+    },
+    "id": "p6-test-111",
+    "reference": "lissajous",
+    "root_seed": 930111,
+    "second_seed": 1930111,
+    "slice": "time",
+    "split": "test",
+    "target_tau": 1.0
+  },
+  {
+    "action_weight": 0.01,
+    "closed_loop": false,
+    "coefficient_rms": 0.5,
+    "geometry": {
+      "normal": [
+        0.8660254037844387,
+        0.49999999999999994,
+        0.0
+      ],
+      "offset_m": -0.15,
+      "width_m": 0.15
+    },
+    "id": "p6-test-112",
+    "reference": "lissajous",
+    "root_seed": 930112,
+    "second_seed": 1930112,
+    "slice": "time",
+    "split": "test",
+    "target_tau": 1.0
+  },
+  {
+    "action_weight": 0.01,
+    "closed_loop": false,
+    "coefficient_rms": 0.5,
+    "geometry": {
+      "normal": [
+        0.8660254037844387,
+        0.49999999999999994,
+        0.0
+      ],
+      "offset_m": 0.15,
+      "width_m": 0.15
+    },
+    "id": "p6-test-113",
+    "reference": "lissajous",
+    "root_seed": 930113,
+    "second_seed": 1930113,
+    "slice": "time",
+    "split": "test",
+    "target_tau": 1.0
+  },
+  {
+    "action_weight": 0.01,
+    "closed_loop": false,
+    "coefficient_rms": 0.5,
+    "geometry": {
+      "normal": [
+        0.8660254037844387,
+        -0.49999999999999994,
+        0.0
+      ],
+      "offset_m": 0.15,
+      "width_m": 0.15
+    },
+    "id": "p6-test-114",
+    "reference": "lissajous",
+    "root_seed": 930114,
+    "second_seed": 1930114,
+    "slice": "time",
+    "split": "test",
+    "target_tau": 1.0
+  },
+  {
+    "action_weight": 0.01,
+    "closed_loop": false,
+    "coefficient_rms": 0.5,
+    "geometry": {
+      "normal": [
+        0.8660254037844387,
+        -0.49999999999999994,
+        0.0
+      ],
+      "offset_m": -0.15,
+      "width_m": 0.15
+    },
+    "id": "p6-test-115",
+    "reference": "lissajous",
+    "root_seed": 930115,
+    "second_seed": 1930115,
+    "slice": "time",
+    "split": "test",
+    "target_tau": 1.0
+  },
+  {
+    "action_weight": 0.01,
+    "closed_loop": false,
+    "coefficient_rms": 0.5,
+    "geometry": {
+      "normal": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "offset_m": 0.15,
+      "width_m": 0.15
+    },
+    "id": "p6-test-116",
+    "reference": "lissajous",
+    "root_seed": 930116,
+    "second_seed": 1930116,
+    "slice": "time",
+    "split": "test",
+    "target_tau": 1.0
+  },
+  {
+    "action_weight": 0.01,
+    "closed_loop": false,
+    "coefficient_rms": 0.5,
+    "geometry": {
+      "normal": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "offset_m": -0.15,
+      "width_m": 0.15
+    },
+    "id": "p6-test-117",
+    "reference": "lissajous",
+    "root_seed": 930117,
+    "second_seed": 1930117,
+    "slice": "time",
+    "split": "test",
+    "target_tau": 1.0
+  },
+  {
+    "action_weight": 0.01,
+    "closed_loop": false,
+    "coefficient_rms": 0.5,
+    "geometry": {
+      "normal": [
+        0.8660254037844387,
+        0.49999999999999994,
+        0.0
+      ],
+      "offset_m": 0.15,
+      "width_m": 0.15
+    },
+    "id": "p6-test-118",
+    "reference": "lissajous",
+    "root_seed": 930118,
+    "second_seed": 1930118,
+    "slice": "time",
+    "split": "test",
+    "target_tau": 1.0
+  },
+  {
+    "action_weight": 0.01,
+    "closed_loop": false,
+    "coefficient_rms": 0.5,
+    "geometry": {
+      "normal": [
+        0.8660254037844387,
+        0.49999999999999994,
+        0.0
+      ],
+      "offset_m": -0.15,
+      "width_m": 0.15
+    },
+    "id": "p6-test-119",
+    "reference": "lissajous",
+    "root_seed": 930119,
+    "second_seed": 1930119,
+    "slice": "time",
+    "split": "test",
+    "target_tau": 1.0
+  }
+]

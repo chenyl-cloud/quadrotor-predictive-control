@@ -1,0 +1,41 @@
+{
+  "baseline": "clip known pending to action bounds before linear state prediction, then queue update; never feed true future state",
+  "causality": "x[k+1] uses pending[k]; pending[k+1]=issued[k]; issued is causally redundant for one-step physical state",
+  "dtype": "float64 physical units, integer episode_id/k",
+  "force_units": "N per rotor",
+  "heldout_policy": "test prediction performance NOT_SCORED until future learning method frozen; only structural integrity checked",
+  "normalization": "not fitted here; later train-only mean/std with scale=max(std,1e-8); no test fitting",
+  "recording_caveat": "trajectory.npz action is applied raw action; issued MUST come from control_trace/timing_events",
+  "state_labels": [
+    "x",
+    "x_dot",
+    "z",
+    "z_dot",
+    "theta",
+    "theta_dot"
+  ],
+  "state_units": [
+    "m",
+    "m/s",
+    "m",
+    "m/s",
+    "rad",
+    "rad/s"
+  ],
+  "transition": {
+    "delta_state": "state[k+1]-state[k] (6)",
+    "features": [
+      "state[k] (6)",
+      "pending_raw[k] (2)",
+      "issued[k] (2)"
+    ],
+    "identifiers": "episode_id zero-based frozen case index; k control-step index"
+  },
+  "version": 1,
+  "window": {
+    "features": "same origin 10D",
+    "future_issued": "issued[k:k+h], shape(h,2), offline condition schedule; not online foresight",
+    "target_states": "state[k+1:k+h+1], shape(h,6), labels only",
+    "valid_origins": "0 <= k <= actual_steps-h; count max(actual_steps-h+1,0); no padding/cross-episode"
+  }
+}

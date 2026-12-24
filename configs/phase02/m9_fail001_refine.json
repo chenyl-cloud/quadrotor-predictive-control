@@ -1,0 +1,9 @@
+{
+  "reason": "noncertifying1e-15 fixedrow caused conservative unresolved; seek full original inequalities dual, preserve allpriorresults",
+  "scope": "onlythree conservativelyunresolved QPs; one phaseI each, sameallrows/tols/options; no new simulation",
+  "targets": [
+    "confirm_019__causal50__d018",
+    "confirm_033__causal50__d013",
+    "confirm_051__causal50__d013"
+  ]
+}

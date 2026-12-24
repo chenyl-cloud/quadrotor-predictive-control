@@ -1,0 +1,109 @@
+{
+  "files": [
+    {
+      "bytes": 239687,
+      "path": "models/weights/gru-h1-n120-seed7101.pt",
+      "sha256": "734f1af3436f6b0ffc080489e531c63b570edd6bc9e925f549dd4a2576b4bbc8"
+    },
+    {
+      "bytes": 239687,
+      "path": "models/weights/gru-h1-n120-seed7102.pt",
+      "sha256": "63cb0415a323344e85b489e9f54fcf8dfbf79fc0030654a37229176ac048a792"
+    },
+    {
+      "bytes": 239687,
+      "path": "models/weights/gru-h1-n120-seed7103.pt",
+      "sha256": "fd76039744459872d8b2e8eba399d86353190b892b86f4173578ae24e89104d9"
+    },
+    {
+      "bytes": 239708,
+      "path": "models/weights/gru-h100-n30-seed7101.pt",
+      "sha256": "524b334eb7105c54c89bb2c05d9a88ed54e7b95f18f21acb24cd40df9cb59f4c"
+    },
+    {
+      "bytes": 239708,
+      "path": "models/weights/gru-h100-n30-seed7102.pt",
+      "sha256": "f07085d804e41b6245a9636b65c6230149b6d87861320d527bba17242e4dbfd2"
+    },
+    {
+      "bytes": 239708,
+      "path": "models/weights/gru-h100-n30-seed7103.pt",
+      "sha256": "29406c16db88e98da7c50c05b6437b7355e20d22938a0c6eac8f4f87472d08dc"
+    },
+    {
+      "bytes": 239708,
+      "path": "models/weights/gru-h100-n60-seed7101.pt",
+      "sha256": "fe0c4daac24871ab17c7e863ef0dcc7944ffd6cd2b253ad187cf8312c0d7d4f0"
+    },
+    {
+      "bytes": 239708,
+      "path": "models/weights/gru-h100-n60-seed7102.pt",
+      "sha256": "4f6872fe222fcf5cf6577cbbb29f9da379f11ed12990b048b23b4059c2288feb"
+    },
+    {
+      "bytes": 239708,
+      "path": "models/weights/gru-h100-n60-seed7103.pt",
+      "sha256": "2056f98ac0fb268eb4a90ad76ee91e4f1b1c15ad61d807bcbecbde0de3e3c204"
+    },
+    {
+      "bytes": 239708,
+      "path": "models/weights/gru-h20-n120-seed7101.pt",
+      "sha256": "ac0c14d15035aae64e15ca544e2206adc853f53082797ae1000a8893d9c7d235"
+    },
+    {
+      "bytes": 239708,
+      "path": "models/weights/gru-h20-n120-seed7102.pt",
+      "sha256": "76a58d347fedee83cf2c0f1ebb2cde0370f3fe996e14955393829122bc1c483a"
+    },
+    {
+      "bytes": 239708,
+      "path": "models/weights/gru-h20-n120-seed7103.pt",
+      "sha256": "d227d2942682181dca9fa53490fd196d49823ae03350e6d83a3f6efb8483a095"
+    },
+    {
+      "bytes": 239519,
+      "path": "models/weights/gru-seed7101.pt",
+      "sha256": "75c8d6be37d277707333937cfc8846af33614c9de725934f59cf51fe41af8cbb"
+    },
+    {
+      "bytes": 239519,
+      "path": "models/weights/gru-seed7102.pt",
+      "sha256": "ab3b80028cb9e4cbfda0b9a6022206c8c09da4e679bd2f9179c9d033ae4438b2"
+    },
+    {
+      "bytes": 239519,
+      "path": "models/weights/gru-seed7103.pt",
+      "sha256": "486a80178390e51f81d1fe3c52b35d9d7b72cb569f23226acd3acd684649daab"
+    },
+    {
+      "bytes": 485639,
+      "path": "models/weights/history_mlp-seed7101.pt",
+      "sha256": "a5c7363f38b8215328d537b2584df6beddd4eaf8318393077db129ee9edcab82"
+    },
+    {
+      "bytes": 485639,
+      "path": "models/weights/history_mlp-seed7102.pt",
+      "sha256": "4f34119c8ebd62f487879a28a727dadb8a90023073fb334992b13bd041386410"
+    },
+    {
+      "bytes": 485639,
+      "path": "models/weights/history_mlp-seed7103.pt",
+      "sha256": "2a13b9587b09e892e0af14a76a920f8800fb16869870b9b38c7e13552aefde89"
+    },
+    {
+      "bytes": 70491,
+      "path": "models/weights/instant-seed7101.pt",
+      "sha256": "7d6838bdf31b8df1280a297fdb935adb109e8ed6a532688dc2d5c33a7b0da1a2"
+    },
+    {
+      "bytes": 70491,
+      "path": "models/weights/instant-seed7102.pt",
+      "sha256": "d465d1e4226394ae9c2036a803cbc7dec5771f12b0c72aea2f5661781c0078b7"
+    },
+    {
+      "bytes": 70491,
+      "path": "models/weights/instant-seed7103.pt",
+      "sha256": "8c57045c5d2134fbf3380a964ab9b6859d1304de91f4d9d7a5b5ff28701d09f5"
+    }
+  ]
+}

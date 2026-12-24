@@ -1,0 +1,236 @@
+{
+  "models": [
+    {
+      "architecture": "gru",
+      "bytes": 239519,
+      "history_steps": 100,
+      "id": "gru-seed7101",
+      "original_sha256": "a19f88f31ee6316d54b8749254e7040542fa277015b12f30cf71ae8649e87cde",
+      "path": "models/weights/gru-seed7101.pt",
+      "seed": 7101,
+      "sha256": "75c8d6be37d277707333937cfc8846af33614c9de725934f59cf51fe41af8cbb",
+      "training_roots": 120
+    },
+    {
+      "architecture": "gru",
+      "bytes": 239519,
+      "history_steps": 100,
+      "id": "gru-seed7102",
+      "original_sha256": "31bbd49ac49e82715cbccb97c1045a3ec2716aca6277b9290771e9eb94b06508",
+      "path": "models/weights/gru-seed7102.pt",
+      "seed": 7102,
+      "sha256": "ab3b80028cb9e4cbfda0b9a6022206c8c09da4e679bd2f9179c9d033ae4438b2",
+      "training_roots": 120
+    },
+    {
+      "architecture": "gru",
+      "bytes": 239519,
+      "history_steps": 100,
+      "id": "gru-seed7103",
+      "original_sha256": "8107d0a505d0da5cd1962bfd347970be329c9a67166c83ea2157027ca702a134",
+      "path": "models/weights/gru-seed7103.pt",
+      "seed": 7103,
+      "sha256": "486a80178390e51f81d1fe3c52b35d9d7b72cb569f23226acd3acd684649daab",
+      "training_roots": 120
+    },
+    {
+      "architecture": "history_mlp",
+      "bytes": 485639,
+      "history_steps": 100,
+      "id": "history_mlp-seed7101",
+      "original_sha256": "070f346ad9ab5fe94c36fad300b58ac7c3fe7c408fd67c61569c67b5afa267b0",
+      "path": "models/weights/history_mlp-seed7101.pt",
+      "seed": 7101,
+      "sha256": "a5c7363f38b8215328d537b2584df6beddd4eaf8318393077db129ee9edcab82",
+      "training_roots": 120
+    },
+    {
+      "architecture": "history_mlp",
+      "bytes": 485639,
+      "history_steps": 100,
+      "id": "history_mlp-seed7102",
+      "original_sha256": "c4775386505993b327928cfe9a17f058feaac291c423dfcfe16584452a812c30",
+      "path": "models/weights/history_mlp-seed7102.pt",
+      "seed": 7102,
+      "sha256": "4f34119c8ebd62f487879a28a727dadb8a90023073fb334992b13bd041386410",
+      "training_roots": 120
+    },
+    {
+      "architecture": "history_mlp",
+      "bytes": 485639,
+      "history_steps": 100,
+      "id": "history_mlp-seed7103",
+      "original_sha256": "20e0bf83565b37821fc7d66ebe1221ac002ec9d0efebbc2f7bdb831e7464215f",
+      "path": "models/weights/history_mlp-seed7103.pt",
+      "seed": 7103,
+      "sha256": "2a13b9587b09e892e0af14a76a920f8800fb16869870b9b38c7e13552aefde89",
+      "training_roots": 120
+    },
+    {
+      "architecture": "instant",
+      "bytes": 70491,
+      "history_steps": 100,
+      "id": "instant-seed7101",
+      "original_sha256": "2b5cc9af7db01db9ff3463d255bb57ea268e4b779af2acc1f0d70ab2c8548bd9",
+      "path": "models/weights/instant-seed7101.pt",
+      "seed": 7101,
+      "sha256": "7d6838bdf31b8df1280a297fdb935adb109e8ed6a532688dc2d5c33a7b0da1a2",
+      "training_roots": 120
+    },
+    {
+      "architecture": "instant",
+      "bytes": 70491,
+      "history_steps": 100,
+      "id": "instant-seed7102",
+      "original_sha256": "d4288ae9a138698e3db1c8ad5b6812a1e492f42c08c703dc73a71aeefbd3bc65",
+      "path": "models/weights/instant-seed7102.pt",
+      "seed": 7102,
+      "sha256": "d465d1e4226394ae9c2036a803cbc7dec5771f12b0c72aea2f5661781c0078b7",
+      "training_roots": 120
+    },
+    {
+      "architecture": "instant",
+      "bytes": 70491,
+      "history_steps": 100,
+      "id": "instant-seed7103",
+      "original_sha256": "b983774f6defb5b7abc873f1b51bfaa42a57b5ce22be1af13ac00e48e97f70e5",
+      "path": "models/weights/instant-seed7103.pt",
+      "seed": 7103,
+      "sha256": "8c57045c5d2134fbf3380a964ab9b6859d1304de91f4d9d7a5b5ff28701d09f5",
+      "training_roots": 120
+    },
+    {
+      "architecture": "gru",
+      "bytes": 239687,
+      "history_steps": 1,
+      "id": "gru-h1-n120-seed7101",
+      "original_sha256": "530f3e385ba8a0e6aaf794d4c977db602facca0df3e1b0f936a456c3356e5dcf",
+      "path": "models/weights/gru-h1-n120-seed7101.pt",
+      "seed": 7101,
+      "sha256": "734f1af3436f6b0ffc080489e531c63b570edd6bc9e925f549dd4a2576b4bbc8",
+      "training_roots": 120
+    },
+    {
+      "architecture": "gru",
+      "bytes": 239687,
+      "history_steps": 1,
+      "id": "gru-h1-n120-seed7102",
+      "original_sha256": "5b7e0e6f7c27e35c95358ccfad45d5d970283c2ea87b837a11da8e3c87e31915",
+      "path": "models/weights/gru-h1-n120-seed7102.pt",
+      "seed": 7102,
+      "sha256": "63cb0415a323344e85b489e9f54fcf8dfbf79fc0030654a37229176ac048a792",
+      "training_roots": 120
+    },
+    {
+      "architecture": "gru",
+      "bytes": 239687,
+      "history_steps": 1,
+      "id": "gru-h1-n120-seed7103",
+      "original_sha256": "c813f05ef9b77a1ed91351b4d7d9f9b31819b9d12120e81c8a52ccc1731e10ee",
+      "path": "models/weights/gru-h1-n120-seed7103.pt",
+      "seed": 7103,
+      "sha256": "fd76039744459872d8b2e8eba399d86353190b892b86f4173578ae24e89104d9",
+      "training_roots": 120
+    },
+    {
+      "architecture": "gru",
+      "bytes": 239708,
+      "history_steps": 100,
+      "id": "gru-h100-n30-seed7101",
+      "original_sha256": "156f866254a0ff3a34cdcc2cfe0a0b3cb8879bd1ef596ec28e55974ceb8b289b",
+      "path": "models/weights/gru-h100-n30-seed7101.pt",
+      "seed": 7101,
+      "sha256": "524b334eb7105c54c89bb2c05d9a88ed54e7b95f18f21acb24cd40df9cb59f4c",
+      "training_roots": 30
+    },
+    {
+      "architecture": "gru",
+      "bytes": 239708,
+      "history_steps": 100,
+      "id": "gru-h100-n30-seed7102",
+      "original_sha256": "31ae06724b100cdd97a854432d54b6687ebbc418f11f74a0b8085fe0a79bff7c",
+      "path": "models/weights/gru-h100-n30-seed7102.pt",
+      "seed": 7102,
+      "sha256": "f07085d804e41b6245a9636b65c6230149b6d87861320d527bba17242e4dbfd2",
+      "training_roots": 30
+    },
+    {
+      "architecture": "gru",
+      "bytes": 239708,
+      "history_steps": 100,
+      "id": "gru-h100-n30-seed7103",
+      "original_sha256": "e9edef84c69ae1c9e9881a6e0f54e1c4bbe61a5538ff152ba06e7d56b586e76c",
+      "path": "models/weights/gru-h100-n30-seed7103.pt",
+      "seed": 7103,
+      "sha256": "29406c16db88e98da7c50c05b6437b7355e20d22938a0c6eac8f4f87472d08dc",
+      "training_roots": 30
+    },
+    {
+      "architecture": "gru",
+      "bytes": 239708,
+      "history_steps": 100,
+      "id": "gru-h100-n60-seed7101",
+      "original_sha256": "90603cf0d773c9b55440c6fa218a2742ef5ac5168b90acb59e19af66dd29707a",
+      "path": "models/weights/gru-h100-n60-seed7101.pt",
+      "seed": 7101,
+      "sha256": "fe0c4daac24871ab17c7e863ef0dcc7944ffd6cd2b253ad187cf8312c0d7d4f0",
+      "training_roots": 60
+    },
+    {
+      "architecture": "gru",
+      "bytes": 239708,
+      "history_steps": 100,
+      "id": "gru-h100-n60-seed7102",
+      "original_sha256": "617b8d0269954fcd15d3613693576d62406d9c9339d5f3d2421a2f39c83a1c55",
+      "path": "models/weights/gru-h100-n60-seed7102.pt",
+      "seed": 7102,
+      "sha256": "4f6872fe222fcf5cf6577cbbb29f9da379f11ed12990b048b23b4059c2288feb",
+      "training_roots": 60
+    },
+    {
+      "architecture": "gru",
+      "bytes": 239708,
+      "history_steps": 100,
+      "id": "gru-h100-n60-seed7103",
+      "original_sha256": "ab3e48ef7c5ea8598f4ba25bcafd7010f71afb974aef1fb4b06765cfdfcec512",
+      "path": "models/weights/gru-h100-n60-seed7103.pt",
+      "seed": 7103,
+      "sha256": "2056f98ac0fb268eb4a90ad76ee91e4f1b1c15ad61d807bcbecbde0de3e3c204",
+      "training_roots": 60
+    },
+    {
+      "architecture": "gru",
+      "bytes": 239708,
+      "history_steps": 20,
+      "id": "gru-h20-n120-seed7101",
+      "original_sha256": "fe82df8696c83eea0be510b7415c8482972b631d3a4edad1c7cd0095ba849097",
+      "path": "models/weights/gru-h20-n120-seed7101.pt",
+      "seed": 7101,
+      "sha256": "ac0c14d15035aae64e15ca544e2206adc853f53082797ae1000a8893d9c7d235",
+      "training_roots": 120
+    },
+    {
+      "architecture": "gru",
+      "bytes": 239708,
+      "history_steps": 20,
+      "id": "gru-h20-n120-seed7102",
+      "original_sha256": "f3de4264afb79dd1bc81cfc8d30835e91ffc33fbcc3d8a5e81c5cfa5efbfc2b1",
+      "path": "models/weights/gru-h20-n120-seed7102.pt",
+      "seed": 7102,
+      "sha256": "76a58d347fedee83cf2c0f1ebb2cde0370f3fe996e14955393829122bc1c483a",
+      "training_roots": 120
+    },
+    {
+      "architecture": "gru",
+      "bytes": 239708,
+      "history_steps": 20,
+      "id": "gru-h20-n120-seed7103",
+      "original_sha256": "2d4f993528f08e6ac9642189782c5ccdffc7529daaf9b8d69793ef707cf4bd70",
+      "path": "models/weights/gru-h20-n120-seed7103.pt",
+      "seed": 7103,
+      "sha256": "d227d2942682181dca9fa53490fd196d49823ae03350e6d83a3f6efb8483a095",
+      "training_roots": 120
+    }
+  ],
+  "version": "1.0.0"
+}

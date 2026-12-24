@@ -1,0 +1,33 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "quadrotor-predictive-control"
+version = "1.0.0"
+description = "Action-conditioned dynamics prediction and closed-loop control for quadrotors"
+requires-python = ">=3.10"
+license = "MIT"
+license-files = ["LICENSE", "THIRD_PARTY_NOTICES.md", "third_party/licenses/*.txt"]
+readme = "README.md"
+authors = [{name = "chenyl-cloud"}]
+dependencies = ["numpy>=2.2,<2.3", "scipy>=1.15,<1.16"]
+
+[project.optional-dependencies]
+p5 = ["torch>=2.8,<2.9"]
+figures = ["matplotlib>=3.10,<3.11"]
+dev = ["pytest>=8,<9", "build>=1,<2"]
+
+[project.scripts]
+uavpc = "uavpc.cli:main"
+
+[project.urls]
+Repository = "https://github.com/chenyl-cloud/quadrotor-predictive-control"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-ra"
+markers = ["p5: optional PyTorch checkpoint regression"]

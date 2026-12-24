@@ -1,0 +1,52 @@
+{
+  "phase01_03": {
+    "state": [
+      "x",
+      "vx",
+      "z",
+      "vz",
+      "theta",
+      "omega"
+    ],
+    "units": [
+      "m",
+      "m/s",
+      "m",
+      "m/s",
+      "rad",
+      "rad/s"
+    ],
+    "command": "paired-rotor thrust N; timing differs per freeze"
+  },
+  "phase04_05": {
+    "position": [
+      0,
+      3
+    ],
+    "world_velocity": [
+      3,
+      6
+    ],
+    "quaternion_xyzw": [
+      6,
+      10
+    ],
+    "body_rate": [
+      10,
+      13
+    ],
+    "actual_motor_rad_s": [
+      13,
+      17
+    ],
+    "command": "4motor rad/s",
+    "dt_s": 0.01
+  },
+  "phase05_history": {
+    "width": 33,
+    "state": 17,
+    "issued": 4,
+    "completed_error": 12,
+    "future_features": false
+  }
+}

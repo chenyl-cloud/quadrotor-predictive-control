@@ -1,0 +1,9 @@
+{
+  "root": "test-000",
+  "origin_index": 0,
+  "method": "b-instant-seed7101",
+  "mean_endpoint_m": 0.008152459600904691,
+  "prediction_source_sha256": "4b282ae3020be9434425edb546f23ff2b8f9b3a3e31e640f9a7d816ce2365907",
+  "truth_source_sha256": "056851abf2696322a4603a4ca349e5ba5d3b6d2e53e41a1605a749c42d0eaf33",
+  "scope": "a single archived origin from the temporal wind test set"
+}

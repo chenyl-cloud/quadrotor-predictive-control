@@ -1,0 +1,13 @@
+{
+  "p5_prediction.npz": {
+    "prediction": "(9,50,17)",
+    "truth": "(9,50,17)"
+  },
+  "p5_inference.npz": {
+    "current": "(17,)",
+    "commands": "(9,50,4)",
+    "history": "(100,33)",
+    "expected_prediction": "(9,50,17) regression label ONLY"
+  },
+  "allow_pickle": false
+}

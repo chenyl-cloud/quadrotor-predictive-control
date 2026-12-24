@@ -1,0 +1,10 @@
+{
+  "a3_timing_path": {
+    "ar4_50ms_minus_measured": 0.0015345200994220755,
+    "equal_50ms_difference": 0.005391756743018283,
+    "equal_delay_fraction": 0.7784494997342017,
+    "matched_root_costs": 48,
+    "measured_learned_minus_ar4": 0.006926276842440358,
+    "timing_fraction": 0.22155050026579834
+  }
+}

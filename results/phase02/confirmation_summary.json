@@ -1,0 +1,124 @@
+{
+  "instances": 60,
+  "episodes": 192,
+  "valid_episodes": 192,
+  "total_steps": 39003,
+  "primary_passed": false,
+  "counts": {
+    "known": 60,
+    "causal50": 44,
+    "no_update": 0
+  },
+  "statistics": {
+    "primary": {
+      "successes": 44,
+      "n": 60,
+      "pvalue": 0.9999999962823087,
+      "null": "p_clean<=0.95",
+      "passed": false,
+      "lower_one_sided_95": 0.6235711326425346,
+      "two_sided_95": [
+        0.6033896599745044,
+        0.8392535484095847
+      ],
+      "all_causal_valid": true
+    },
+    "paired_clean_improvement": {
+      "causal_only": 44,
+      "nominal_only": 0,
+      "discordant": 44,
+      "formal_test_permitted": false,
+      "pvalue": null,
+      "passed": false,
+      "effect": 0.7333333333333333,
+      "note": "hierarchical confirmatory test gated by primary; if gate closed discordant counts descriptive only"
+    },
+    "all_main_infrastructure_valid": true,
+    "methods": {
+      "known": {
+        "clean": 60,
+        "n": 60,
+        "lower_one_sided_95": 0.9512970866899025,
+        "two_sided_95": [
+          0.9403705077138331,
+          1.0
+        ]
+      },
+      "causal50": {
+        "clean": 44,
+        "n": 60,
+        "lower_one_sided_95": 0.6235711326425346,
+        "two_sided_95": [
+          0.6033896599745044,
+          0.8392535484095847
+        ]
+      },
+      "no_update": {
+        "clean": 0,
+        "n": 60,
+        "lower_one_sided_95": 0.0,
+        "two_sided_95": [
+          0.0,
+          0.059629492286166916
+        ]
+      }
+    },
+    "first_event_difference_causal_minus_nominal_s": {
+      "mean": 3.7683333333333335,
+      "percentile95": [
+        3.170975,
+        4.329366666666666
+      ],
+      "B": 10000,
+      "seed": 2026101912,
+      "descriptive": true,
+      "unit": "paired full instance"
+    },
+    "strata_descriptive": {
+      "seen_values": {
+        "known": {
+          "successes": 30,
+          "n": 30
+        },
+        "causal50": {
+          "successes": 24,
+          "n": 30
+        },
+        "no_update": {
+          "successes": 0,
+          "n": 30
+        }
+      },
+      "new_interpolated_values": {
+        "known": {
+          "successes": 30,
+          "n": 30
+        },
+        "causal50": {
+          "successes": 20,
+          "n": 30
+        },
+        "no_update": {
+          "successes": 0,
+          "n": 30
+        }
+      }
+    },
+    "pressure_descriptive": {
+      "clean": 8,
+      "n": 12,
+      "valid": 12,
+      "paired_causal_clean": 9
+    },
+    "decision": "preregistered reliability threshold NOT confirmed; do not tune on this cohort",
+    "limitations": [
+      "60 iid parameter-initialstate instances, not192 independent trajectories",
+      "The additional time constants interpolate between the development endpoints.",
+      "exact binomial model assumes fixed execution setting; measured CPU schedule dependence may limit iid interpretation, no OS stationarity/hard realtime proof",
+      "seen/unseen/known/pressure not powered confirmatory subgroups, no equivalence/noninferiority claim",
+      "rejected solves/deadlines remain included; RMSE only per-trajectory or jointly-successful descriptive pairs",
+      "if primary fails, paired hypothesis test gate closed; discordant counts descriptive only",
+      "infrastructure missing never a success, no resample/retry; formal positive claim disabled when needed"
+    ]
+  }
+}
